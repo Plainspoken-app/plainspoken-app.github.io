@@ -1,0 +1,132 @@
+{
+  "_readme": "Explainer videos, drawn in code (no video files). Each scene shows its caption for [start, end) seconds. 'visual' picks the drawing in lib/widgets/explainer_scenes.dart. Every caption must repeat a claim from the content drafts doc and list its sources. No new claims.",
+  "videos": [
+    {
+      "id": "v1",
+      "title": "What is autism?",
+      "summary": "A one-minute introduction, with captions.",
+      "relatedArticle": "1.1",
+      "scenes": [
+        {
+          "start": 0,
+          "end": 9,
+          "visual": "early",
+          "caption": "Autism is a difference in how the brain develops. Signs start in early childhood, even if no one notices until later.",
+          "sources": [4]
+        },
+        {
+          "start": 9,
+          "end": 20,
+          "visual": "social",
+          "caption": "Clinicians look at two areas. First, social communication: back-and-forth conversation, gestures and facial expressions, and building relationships.",
+          "sources": [4]
+        },
+        {
+          "start": 20,
+          "end": 33,
+          "visual": "patterns",
+          "caption": "Second, repetitive patterns: repeated movements, a strong need for routine, very focused interests, and being more or less sensitive to sound, light, touch, or other senses.",
+          "sources": [4, 80]
+        },
+        {
+          "start": 33,
+          "end": 40,
+          "visual": "support",
+          "caption": "These differences affect daily life, and support needs range from some to very substantial.",
+          "sources": [4, 80]
+        },
+        {
+          "start": 40,
+          "end": 49,
+          "visual": "family",
+          "caption": "Autism is a neurodevelopmental condition with no cure. It isn't contagious, and it isn't caused by anything a parent did.",
+          "sources": [2, 11, 72, 73]
+        },
+        {
+          "start": 49,
+          "end": 57,
+          "visual": "growing",
+          "caption": "Some children diagnosed very young no longer meet the criteria later, and researchers debate why.",
+          "sources": [74]
+        },
+        {
+          "start": 57,
+          "end": 62,
+          "visual": "professional",
+          "caption": "Only a qualified professional can diagnose autism.",
+          "sources": [4]
+        }
+      ]
+    },
+    {
+      "id": "v2",
+      "title": "Sensory overload",
+      "summary": "What overload is, what it can feel like, and what helps.",
+      "scenes": [
+        {
+          "start": 0,
+          "end": 11,
+          "visual": "senses",
+          "caption": "Being more or less sensitive to things like sound, light, and touch is one of the signs clinicians look for in autism.",
+          "sources": [4, 80]
+        },
+        {
+          "start": 11,
+          "end": 23,
+          "visual": "threeWays",
+          "caption": "It can show up three ways: input feels too intense, barely registers, or is something the person seeks out. One person can have all three.",
+          "sources": [4, 31, 80]
+        },
+        {
+          "start": 23,
+          "end": 33,
+          "visual": "triggers",
+          "caption": "Autistic adults name loud or busy sounds, strong smells, and bright or flickering lights among their most common triggers.",
+          "sources": [33, 34]
+        },
+        {
+          "start": 33,
+          "end": 41,
+          "visual": "buildup",
+          "caption": "When input builds up faster than a person can process it, they can become overloaded.",
+          "sources": [34]
+        },
+        {
+          "start": 41,
+          "end": 49,
+          "visual": "overwhelm",
+          "caption": "Autistic adults describe feeling anxious and overwhelmed, and needing to leave or shut down.",
+          "sources": [34]
+        },
+        {
+          "start": 49,
+          "end": 62,
+          "visual": "meltdownShutdown",
+          "caption": "Overload can lead to a meltdown, a loss of control when stress builds too high. Or to a shutdown: freezing up or being unable to talk.",
+          "sources": [43, 68, 69, 79]
+        },
+        {
+          "start": 62,
+          "end": 69,
+          "visual": "predictable",
+          "caption": "Feeling in control and knowing what to expect make a big difference.",
+          "sources": [34]
+        },
+        {
+          "start": 69,
+          "end": 78,
+          "visual": "helps",
+          "caption": "Things that can help: a warning before loud events, a quiet space, softer lighting, and noise-reducing headphones.",
+          "sources": [33, 34, 36]
+        },
+        {
+          "start": 78,
+          "end": 86,
+          "visual": "ask",
+          "caption": "The person is the expert on their own senses. Ask what helps, and believe the answer.",
+          "sources": [34]
+        }
+      ]
+    }
+  ]
+}

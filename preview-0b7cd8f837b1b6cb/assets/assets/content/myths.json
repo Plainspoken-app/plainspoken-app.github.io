@@ -1,0 +1,74 @@
+{
+  "_readme": "Section 2 myth-vs-fact cards. Front shows 'claim'; back shows 'verdict' (Myth, Fact, Misleading, or Not supported by the evidence), 'explanation', optional 'disagreement' (where official sources contradict the evidence), and sources. Source text: App content drafts doc, Dec 13 2026, first draft pending clinical review.",
+  "id": "myths",
+  "title": "Myth vs. fact",
+  "summary": "Tap each card to see what the research says.",
+  "cards": [
+    {
+      "id": "2.1",
+      "claim": "Vaccines cause autism.",
+      "verdict": "Myth",
+      "explanation": "This has been studied more than almost any other question about autism. A study of more than 650,000 Danish children found that children who got the MMR vaccine were no more likely to be autistic than those who didn't, including children with autistic siblings [8]. A large independent review of vaccine studies reached the same conclusion [9]. The AAP and other major medical groups agree [10].",
+      "disagreement": "In November 2025, the CDC changed its vaccine safety webpage to say the claim that vaccines don't cause autism is not evidence-based. This contradicts the research above and the position of the AAP and other major medical groups [10], [15]. This app follows the published evidence.",
+      "sources": [8, 9, 10, 15]
+    },
+    {
+      "id": "2.2",
+      "claim": "Bad parenting causes autism.",
+      "verdict": "Myth",
+      "explanation": "In 1943, psychiatrist Leo Kanner linked autism to emotionally cold parenting, an idea later called the \"refrigerator mother\" theory. Researchers rejected it, and in 1969 Kanner himself said autism was innate [59]. Today we know autism is strongly genetic: a study of more than 2 million people in five countries estimated that about 80% of the variation in autism risk comes from inherited genes [11].",
+      "disagreement": "In April 2025, HHS Secretary Robert F. Kennedy Jr. called autism \"a preventable disease\" and said, \"We know it's environmental exposure. It has to be — genes do not cause epidemics\" [71]. This contradicts the research above, which estimates that about 80% of the variation in autism risk is genetic [11].",
+      "sources": [11, 59, 71]
+    },
+    {
+      "id": "2.3",
+      "claim": "Autistic people don't have empathy.",
+      "verdict": "Misleading",
+      "explanation": "On average, autistic groups score lower on some empathy measures, especially questionnaires and tasks about understanding what others think or feel. But not on all: on tasks measuring how accurately someone judges another person's feelings in the moment, autistic groups did no worse [55]. Misunderstanding also goes both ways, which researchers call the \"double empathy problem\" [12]. In one study, autistic people passed information to each other just as well as non-autistic pairs did, and communication broke down mostly in mixed pairs [13]. So \"autistic people don't have empathy\" isn't accurate.",
+      "sources": [12, 13, 55]
+    },
+    {
+      "id": "2.4",
+      "claim": "Everyone's a little bit autistic.",
+      "verdict": "Myth",
+      "explanation": "Having one trait, like liking routines or disliking loud noises, isn't the same as being autistic. Autism is a set of differences across both social communication and behavior, present since early development, and significant enough to affect daily life [80].",
+      "sources": [80]
+    },
+    {
+      "id": "2.5",
+      "claim": "Autistic people have an intellectual disability.",
+      "verdict": "Myth",
+      "explanation": "In CDC data, about 4 in 10 autistic 8-year-olds who had an IQ test scored in the intellectual disability range. About 1 in 4 scored just below average, and about 1 in 3 scored average or higher [5]. Speech isn't the same as understanding, either. In a study of nearly 1,600 minimally verbal autistic children and teens, about 1 in 4 understood significantly more language than they could say [56]. Many communicate in other ways, such as AAC (augmentative and alternative communication: any way of communicating besides talking, like pictures, writing, or a speech app) [54].",
+      "sources": [5, 54, 56]
+    },
+    {
+      "id": "2.6",
+      "claim": "Only boys are autistic.",
+      "verdict": "Myth",
+      "explanation": "Boys are diagnosed more often, about 3.4 to 1 in CDC data [5]. But a review of many studies suggests the true ratio is closer to 3 to 1, and that girls are more likely to be missed [6]. Girls and women tend to be diagnosed later, partly because their interests can look typical for their age and their difficulties may be seen as shyness or anxiety [57]. Some also hide their traits, which is called camouflaging or masking [14], [57].",
+      "sources": [5, 6, 14, 57]
+    },
+    {
+      "id": "2.7",
+      "claim": "Kids grow out of autism.",
+      "verdict": "Myth",
+      "explanation": "Autism is a lifelong neurodevelopmental condition with no cure [72], [73]. Some children diagnosed very young no longer meet the criteria later: a review of 34 studies of more than 11,000 children diagnosed before age 6 found that about 9 in 10 still met them a year or more later. The evidence is low certainty, and researchers debate why some children no longer meet the criteria [74]. Some autistic people become harder to recognize because they've learned to hide their traits (masking). Masking can be exhausting and is linked to anxiety [14] and to autistic burnout [27].",
+      "sources": [14, 27, 72, 73, 74]
+    },
+    {
+      "id": "2.8",
+      "claim": "Taking Tylenol (acetaminophen) during pregnancy causes autism.",
+      "verdict": "Not supported by the evidence",
+      "explanation": "Some earlier studies found a small link. But a study of about 2.5 million Swedish children compared siblings, one exposed before birth and one not, and found no difference in autism risk [17]. That points to shared family factors, such as genetics, rather than the medicine.",
+      "disagreement": "In September 2025, the administration announced that acetaminophen in pregnancy may cause autism. ACOG, the leading US group of obstetricians, said the evidence doesn't show this and that acetaminophen remains an appropriate option when it's needed [18]. Anyone who is pregnant should ask their own clinician before starting or stopping any medicine.",
+      "sources": [17, 18]
+    },
+    {
+      "id": "2.9",
+      "claim": "Autistic people are geniuses.",
+      "verdict": "Myth",
+      "explanation": "Autism is defined by differences in social communication and by restricted or repetitive patterns of behavior, present from early development [80]. Special talents and high intelligence aren't part of the criteria. In CDC data, autistic 8-year-olds who had an IQ test scored across the whole range, from the intellectual disability range to average or higher [5].",
+      "sources": [5, 80]
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "_readme": "Text spoken in each clip and its length in seconds. Made by tool/make_narration.py. Voice: Google Cloud Text-to-Speech en-GB-Chirp3-HD-Enceladus, speaking rate 0.9.",
+  "clips": {
+    "v1_1": {
+      "text": "Autism is a difference in how the brain develops. Signs start in early childhood, even if no one notices until later.",
+      "seconds": 7.84
+    },
+    "v1_2": {
+      "text": "Clinicians look at two areas. First, social communication: back-and-forth conversation, gestures and facial expressions, and building relationships.",
+      "seconds": 10.49
+    },
+    "v1_3": {
+      "text": "Second, repetitive patterns: repeated movements, a strong need for routine, very focused interests, and being more or less sensitive to sound, light, touch, or other senses.",
+      "seconds": 12.99
+    },
+    "v1_4": {
+      "text": "These differences affect daily life, and support needs range from some to very substantial.",
+      "seconds": 6.34
+    },
+    "v1_5": {
+      "text": "Autism is a neurodevelopmental condition with no cure. It isn't contagious, and it isn't caused by anything a parent did.",
+      "seconds": 7.54
+    },
+    "v1_6": {
+      "text": "Some children diagnosed very young no longer meet the criteria later, and researchers debate why.",
+      "seconds": 6.94
+    },
+    "v1_7": {
+      "text": "Only a qualified professional can diagnose autism.",
+      "seconds": 3.19
+    },
+    "v2_1": {
+      "text": "Being more or less sensitive to things like sound, light, and touch is one of the signs clinicians look for in autism.",
+      "seconds": 6.94
+    },
+    "v2_2": {
+      "text": "It can show up three ways: input feels too intense, barely registers, or is something the person seeks out. One person can have all three.",
+      "seconds": 10.54
+    },
+    "v2_3": {
+      "text": "Autistic adults name loud or busy sounds, strong smells, and bright or flickering lights among their most common triggers.",
+      "seconds": 7.54
+    },
+    "v2_4": {
+      "text": "When input builds up faster than a person can process it, they can become overloaded.",
+      "seconds": 4.99
+    },
+    "v2_5": {
+      "text": "Autistic adults describe feeling anxious and overwhelmed, and needing to leave or shut down.",
+      "seconds": 5.94
+    },
+    "v2_6": {
+      "text": "Overload can lead to a meltdown, a loss of control when stress builds too high. Or to a shutdown: freezing up or being unable to talk.",
+      "seconds": 10.34
+    },
+    "v2_7": {
+      "text": "Feeling in control and knowing what to expect make a big difference.",
+      "seconds": 3.79
+    },
+    "v2_8": {
+      "text": "Things that can help: a warning before loud events, a quiet space, softer lighting, and noise-reducing headphones.",
+      "seconds": 8.19
+    },
+    "v2_9": {
+      "text": "The person is the expert on their own senses. Ask what helps, and believe the answer.",
+      "seconds": 5.69
+    },
+    "v3_1": {
+      "text": "Stimming means repeated movements or sounds, like rocking, hand-flapping, or humming.",
+      "seconds": 5.49
+    },
+    "v3_2": {
+      "text": "Repeated movements are one of the patterns the DSM-5-TR uses to describe autism.",
+      "seconds": 5.44
+    },
+    "v3_3": {
+      "text": "Autistic adults say stimming helps them calm down when sounds or feelings get overwhelming.",
+      "seconds": 5.34
+    },
+    "v3_4": {
+      "text": "It can also help with focus, or show feelings like joy and excitement.",
+      "seconds": 5.19
+    },
+    "v3_5": {
+      "text": "Hiding stims takes effort. Adults said it left them more on edge, and ashamed.",
+      "seconds": 5.44
+    },
+    "v3_6": {
+      "text": "So don't stop a stim that isn't hurting anyone.",
+      "seconds": 2.39
+    },
+    "v3_7": {
+      "text": "Some stims, like skin picking, can cause injury. Autistic adults wanted support with those.",
+      "seconds": 6.39
+    },
+    "v3_8": {
+      "text": "The research is small. A 2026 review found only nine studies in adults, and all pointed to stimming helping.",
+      "seconds": 8.49
+    },
+    "v3_9": {
+      "text": "These studies were of adults, and the main one included no one with minimal speech. Less is known about children and non-speaking people.",
+      "seconds": 8.59
+    },
+    "v4_1": {
+      "text": "Autism is called a spectrum because it can look very different from one person to the next.",
+      "seconds": 5.44
+    },
+    "v4_2": {
+      "text": "It isn't one line from 'a little autistic' to 'very autistic.' Clinicians rate two areas separately: social communication, and repetitive patterns.",
+      "seconds": 10.94
+    },
+    "v4_3": {
+      "text": "Each area gets a level for how much support the person needs. Level 1, support. Level 2, substantial support. Level 3, very substantial support.",
+      "seconds": 12.19
+    },
+    "v4_4": {
+      "text": "One person can be at a different level in each area. The two are never added into one score.",
+      "seconds": 5.19
+    },
+    "v4_5": {
+      "text": "A level describes support needs right now. Clinicians can rate it again later to track changes.",
+      "seconds": 6.39
+    },
+    "v4_6": {
+      "text": "Clinicians also note, separately, whether the person has an intellectual disability, and whether they have a language impairment.",
+      "seconds": 7.19
+    },
+    "v4_7": {
+      "text": "The CDC looked at autistic 8-year-olds who had taken an IQ test. About 4 in 10 also had an intellectual disability. Most did not.",
+      "seconds": 11.89
+    },
+    "v4_8": {
+      "text": "Speaking isn't the same as understanding. In a study of nearly 1,600 minimally verbal autistic kids and teens, about 1 in 4 understood significantly more than they could say.",
+      "seconds": 12.19
+    },
+    "v4_9": {
+      "text": "IQ scores don't show how someone manages daily life. In a study of 2,225 autistic children, those without intellectual disability scored lower on everyday living skills than on IQ, on average. So 'high-functioning' can hide real needs.",
+      "seconds": 21.39
+    },
+    "v4_10": {
+      "text": "Genius isn't a sign of autism. High intelligence and special talents are not part of the diagnosis.",
+      "seconds": 6.54
+    },
+    "v4_11": {
+      "text": "Autistic people have a wide range of health care and service needs. Knowing someone is autistic doesn't tell you which ones they have.",
+      "seconds": 7.59
+    }
+  }
+}

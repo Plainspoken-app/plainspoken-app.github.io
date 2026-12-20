@@ -9,9 +9,9 @@
       "title": "A different way of experiencing the world",
       "blocks": [
         {"type": "p", "text": "Autism (clinically, autism spectrum disorder or ASD) is a neurodevelopmental condition. That means it relates to how the brain develops, and signs are present from early childhood, even if no one notices them until later. It involves differences in two areas: social communication and interaction, and restricted or repetitive patterns of behavior, interests, or activities, which include sensory differences."},
-        {"type": "p", "text": "Autism is a lifelong neurodevelopmental condition [199] that a person is born with. It is not an illness, and there is no cure [72], [73]. It is not contagious [73]. It isn't caused by parenting [59], and most of the variation in autism risk comes from genes [2], [11]. Some children diagnosed very young no longer meet the criteria later, and researchers debate why [74]."}
+        {"type": "p", "text": "Autism is a lifelong neurodevelopmental condition [199] that a person is born with. It is not an illness, and there is no cure [72], [73]. It is not contagious [73]. It isn't caused by parenting [59], and most of the variation in autism risk comes from genes [2], [11], [172]. Some children diagnosed very young no longer meet the criteria later, and researchers debate why [74]."}
       ],
-      "sources": [1, 2, 11, 59, 72, 73, 74, 199]
+      "sources": [1, 2, 11, 59, 72, 73, 74, 172, 199]
     },
     {
       "id": "1.2",
@@ -46,10 +46,10 @@
         {"type": "p", "text": "In the US, about 1 in 31 eight-year-olds have been identified as autistic, according to CDC data from 2022 [5]. Boys are identified about 3.4 times as often as girls, but research suggests many girls and women are missed or diagnosed later [5], [6]."},
         {"type": "p", "text": "Rates have gone up over the past 20 years. The CDC links the rise to better early identification and better access to services, especially for young children and for groups that were missed before [5]."},
         {"type": "p", "text": "The CDC reports that autism occurs in all racial, ethnic, and socioeconomic groups [64]."},
-        {"type": "callout", "kind": "disagreement", "label": "Where official sources disagree:", "text": "in April 2025, HHS leadership described the new numbers as an \"epidemic,\" called autism \"preventable,\" and said the cause must be environmental [16], [71]. The CDC's own report links much of the rise to better identification and better access to services, especially for groups that were missed before [5]. Fact-checkers found that the research doesn't support the claim that environmental toxins are behind the rise [174]."},
+        {"type": "callout", "kind": "disagreement", "label": "Where official sources disagree:", "text": "in April 2025, HHS leadership described the new numbers as an \"epidemic,\" called autism \"preventable,\" and said the cause must be environmental [16], [71], [173]. The CDC's own report links much of the rise to better identification and better access to services, especially for groups that were missed before [5]. Fact-checkers found that the research doesn't support the claim that environmental toxins are behind the rise [174]."},
         {"type": "callout", "kind": "note", "label": "Research funding:", "text": "In the same year, federal funding for autism research fell. In the first four months of 2025, NIH spending on autism research was 26% below the average for the same months of the previous four years [196]. More than $40 million in NIH grants for dozens of autism research projects were canceled, though a few were later reinstated [197]. In September 2025, NIH awarded about $50 million to 13 new autism research projects [198]."}
       ],
-      "sources": [5, 6, 16, 64, 71, 174, 196, 197, 198],
+      "sources": [5, 6, 16, 64, 71, 173, 174, 196, 197, 198],
       "reviewed": "2026-12"
     },
     {

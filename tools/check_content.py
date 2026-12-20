@@ -68,8 +68,8 @@ def main():
 
     if len(sys.argv) > 1:
         base_path = pathlib.Path(sys.argv[1])
-        base = (json.loads(base_path.read_text())
-                if base_path.exists() and base_path.stat().st_size
+        text = base_path.read_text() if base_path.exists() else ''
+        base = (json.loads(text) if text.strip()
                 else {'contentVersion': 0, 'files': {}})
         changed = base.get('files') != files
         want = base['contentVersion'] + (1 if changed else 0)

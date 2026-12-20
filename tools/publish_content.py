@@ -23,7 +23,11 @@ CONTENT = ROOT / 'content' / 'v1'
 def main():
     if len(sys.argv) < 3:
         sys.exit(__doc__)
-    app = pathlib.Path(sys.argv[1]) / 'assets' / 'content'
+    # The app keeps English content in assets/content/en/ (older copies of
+    # the app used assets/content/). Updates are English only.
+    app = pathlib.Path(sys.argv[1]) / 'assets' / 'content' / 'en'
+    if not app.is_dir():
+        app = app.parent
     names = sys.argv[2:]
     manifest_path = CONTENT / 'manifest.json'
     manifest = json.loads(manifest_path.read_text())

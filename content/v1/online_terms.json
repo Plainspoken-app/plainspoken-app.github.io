@@ -10,7 +10,7 @@
    "blocks": [
     {
      "type": "p",
-     "text": "PDA describes a pattern of strongly avoiding everyday requests and expectations, sometimes even things the person wants to do. It is not a diagnosis in the DSM-5-TR or ICD-11 [86]. Most studies come from the UK and rely on parent reports, and the screening tools haven't been fully validated. So researchers haven't agreed on whether PDA is its own profile of autism or a pattern explained by other factors [86], [87]. Studies link demand avoidance to anxiety, autistic traits, and difficulty tolerating uncertainty [88], [89]. A clinician can assess for autism, anxiety, and related conditions, which are recognized diagnoses."
+     "text": "PDA describes a strong pattern of avoiding everyday requests and expectations. This can include things the person wants to do. It is not a diagnosis in the DSM-5-TR (the handbook US clinicians use to diagnose) or the ICD-11 (the World Health Organization's list of health conditions) [86]. Most studies come from the UK and rely on what parents report. The screening tools haven't been fully tested. So researchers don't agree on whether PDA is its own profile of autism, or a pattern that other things explain [86], [87]. Studies link demand avoidance to anxiety, to autistic traits, and to a hard time coping with not knowing what will happen [88], [89]. A clinician can check for autism, anxiety, and related conditions. These are recognized diagnoses."
     }
    ],
    "sources": [
@@ -30,15 +30,15 @@
    "blocks": [
     {
      "type": "p",
-     "text": "There is no solid evidence yet that PDA is a separate condition or a stable subtype of autism. A 2021 review of 13 studies came to that conclusion and found that almost all of them relied on parent reports [87]."
+     "text": "There is no solid evidence yet that PDA is a separate condition. There is also no solid evidence that it is a stable subtype of autism. A 2021 review of 13 studies came to that conclusion. It found that almost all of the studies relied on parent reports [87]."
     },
     {
      "type": "p",
-     "text": "Demand avoidance is not limited to autism. In a 2026 survey of 707 parents, most of them in the US, whose children were thought to have a PDA profile, 56% of the children had an autism diagnosis, 45% had ADHD and 38% had generalized anxiety disorder [186]."
+     "text": "Demand avoidance is not only seen in autism. A 2026 survey asked 707 parents whose children were thought to have a PDA profile. Most of the parents were in the US. Of their children, 56% had an autism diagnosis, 45% had ADHD and 38% had generalized anxiety disorder [186]."
     },
     {
      "type": "p",
-     "text": "Anxiety is the strongest lead so far. In two UK studies of adults, anxiety and autistic traits both predicted demand avoidance. In one study anxiety mattered more, and in the other the two mattered about equally [88]. In children, difficulty tolerating uncertainty and anxiety helped explain demand avoidance [89]."
+     "text": "Anxiety is the strongest lead so far. Two UK studies looked at adults. In both, anxiety and autistic traits each predicted demand avoidance. In one study, anxiety mattered more. In the other, the two mattered about equally [88]. In children, two things helped explain demand avoidance: anxiety, and a hard time coping with not knowing what will happen [89]."
     }
    ],
    "sources": [
@@ -59,15 +59,15 @@
    "blocks": [
     {
      "type": "p",
-     "text": "The research on support is thin. The 2021 review found no studies of treatment [87]. Since then, one US pilot of a parent program (76 parents) reported less parent stress and less demand avoidance. It had no comparison group, so it can't show that the program caused the change [188]."
+     "text": "There is little research on what helps. The 2021 review found no studies of treatment [87]. Since then, one US pilot study tried a program for parents (76 parents). Parents reported less stress and less demand avoidance. But the study had no comparison group. So it can't show that the program caused the change [188]."
     },
     {
      "type": "p",
-     "text": "In interviews with 21 UK parents, these helped: lowering or rephrasing demands, giving the child more sense of control, and adjusting the sensory environment. Standard approaches such as reward charts often backfired [187]. These are parents' reports, not tested results."
+     "text": "In interviews, 21 UK parents said these things helped: asking less or asking in a different way, giving the child more sense of control, and changing the sensory setting. Usual methods such as reward charts often made things worse [187]. These are parents' reports, not tested results."
     },
     {
      "type": "p",
-     "text": "Because anxiety is closely tied to demand avoidance [88], [89], it makes sense to check for anxiety, which has treatments with some evidence behind them. In a review of 19 trials, CBT adapted for autistic children and teens reduced anxiety, though benefits were smaller by parent and self-report [115]. For autistic adults, the evidence for adapted therapy is low certainty [159]."
+     "text": "Anxiety is closely tied to demand avoidance [88], [89]. So it makes sense to check for anxiety. Anxiety has treatments with some evidence behind them. A review of 19 trials looked at CBT (cognitive behavioral therapy, a kind of talk therapy) adapted for autistic children and teens. It reduced anxiety. The benefits were smaller when parents or the young people themselves rated them [115]. For autistic adults, the evidence for adapted therapy is low certainty. That means we can't be sure of it yet [159]."
     }
    ],
    "sources": [
@@ -90,7 +90,7 @@
    "blocks": [
     {
      "type": "p",
-     "text": "RSD is a popular term for intense emotional pain after real or perceived rejection or criticism. It is not a diagnosis in the DSM-5-TR [80]. Research on RSD itself is limited to small interview studies, such as one with 5 university students with ADHD [90] and one with 19 autistic adults [191]. Research on related ideas is stronger: many adults with ADHD have significant trouble regulating emotions [91], and some studies find stronger reactions to rejection in people with more ADHD or autistic traits [92], [93]."
+     "text": "RSD is a popular term for strong emotional pain after rejection or criticism. The rejection may be real, or the person may only believe it happened. RSD is not a diagnosis in the DSM-5-TR (the handbook US clinicians use to diagnose) [80]. Research on RSD itself is limited to small interview studies. One talked with 5 university students with ADHD [90]. Another talked with 19 autistic adults [191]. Research on related ideas is stronger. Many adults with ADHD have a lot of trouble managing their emotions [91]. Some studies find stronger reactions to rejection in people with more ADHD or autistic traits [92], [93]."
     }
    ],
    "sources": [
@@ -112,19 +112,19 @@
    "blocks": [
     {
      "type": "p",
-     "text": "Researchers use the term *rejection sensitivity*. US psychologists described it in 1996 as anxiously expecting rejection, quickly seeing it in unclear situations, and reacting strongly [189]. The most quoted definition of RSD comes from a magazine article, not a research study [90]."
+     "text": "Researchers use the term *rejection sensitivity*. US psychologists described it in 1996. It means three things: expecting rejection and feeling anxious about it, quickly seeing rejection when a situation is unclear, and reacting strongly [189]. The most quoted definition of RSD comes from a magazine article, not a research study [90]."
     },
     {
      "type": "p",
-     "text": "A review of 75 studies found that higher rejection sensitivity goes with more depression, anxiety and loneliness. The links were moderate, and these studies show links, not causes [190]."
+     "text": "A review of 75 studies looked at rejection sensitivity. People with more of it also tended to have more depression, anxiety and loneliness. The links were moderate. These studies show links, not causes [190]."
     },
     {
      "type": "p",
-     "text": "In a US study, parents rated about half of autistic youth (53%) as having clinically high emotional reactivity, compared with about 14% of youth in a national sample [192]. Adults with ADHD also have much more trouble regulating emotions than other adults [91]."
+     "text": "In a US study, parents rated about half of autistic youth (53%) as having strong emotional reactions, at a level clinicians see as high. In a national sample of youth, the figure was about 14% [192]. Adults with ADHD also have much more trouble managing emotions than other adults [91]."
     },
     {
      "type": "p",
-     "text": "Rejection is often real. About 44% of autistic youth have been bullied at school [132]. Autistic adults in one interview study linked their sensitivity to lifelong rejection, and described it as overwhelming, exhausting and sometimes physically painful [191]."
+     "text": "Rejection is often real. About 44% of autistic youth have been bullied at school [132]. In one interview study, autistic adults linked their sensitivity to a lifetime of rejection. They said it felt overwhelming, exhausting and sometimes physically painful [191]."
     }
    ],
    "sources": [
@@ -147,7 +147,7 @@
    "blocks": [
     {
      "type": "p",
-     "text": "The evidence on what helps comes from related research, not from studies of RSD itself."
+     "text": "The evidence on what helps comes from related research. It does not come from studies of RSD itself."
     },
     {
      "type": "list",
@@ -155,15 +155,15 @@
      "items": [
       {
        "label": "ADHD medicine.",
-       "text": "In a review of 21 trials, ADHD medicines improved emotion regulation in adults with ADHD, with small to moderate effects [193]. Ask the prescriber."
+       "text": "A review of 21 trials looked at adults with ADHD. ADHD medicines helped them manage their emotions, with small to moderate effects [193]. Ask the person who prescribes the medicine."
       },
       {
-       "label": "Emotion regulation skills.",
-       "text": "For autistic children and teens, emotion regulation training and CBT-based strategies had some of the strongest evidence in a review of 95 studies [85]. For autistic adults, adapted CBT lowered anxiety or depression, but the evidence is low certainty [159]."
+       "label": "Skills for managing emotions.",
+       "text": "A review of 95 studies looked at autistic children and teens. Training in managing emotions, and strategies based on CBT (a kind of talk therapy), had some of the strongest evidence [85]. For autistic adults, adapted CBT lowered anxiety or depression. But the evidence is low certainty, so we can't be sure of it yet [159]."
       },
       {
        "label": "Understanding from others.",
-       "text": "Students with ADHD said reassurance and understanding from others eased their distress [90]. Autistic adults said therapy and other coping strategies had mixed success [191]. These are small interview studies."
+       "text": "Students with ADHD said it eased their distress when others reassured and understood them [90]. Autistic adults said therapy and other ways of coping helped some of the time [191]. These are small interview studies."
       }
      ]
     }

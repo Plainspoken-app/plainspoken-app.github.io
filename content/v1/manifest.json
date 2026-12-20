@@ -1,9 +1,9 @@
 {
-  "contentVersion": 2,
+  "contentVersion": 3,
   "minAppVersion": "1.0.0",
   "files": {
-    "what_is_autism.json": "6ee5d435060134c41b0044711f9055d40500f78baef125da2483190c11fcc717",
-    "myths.json": "c5b8b24a605bd07c04dc05e23fd9b6728da292cc5e201ce5a6040c90bf673421",
+    "what_is_autism.json": "796cab636ee528416d2c3101a4f79d897e23434705935318d7507aa98d5294cb",
+    "myths.json": "636e252fd856458ab5e102e981e471688140fee9d4281605269d5fce24bec20a",
     "sources.json": "d29b590fe526ffbcf82774e6b9dc8cf6fcee346e2a03a6edf479235424a83e31",
     "videos.json": "2891067e89a4aa72f6b571c0dae79ed48151b44cdbba6b7d579a82c945634037",
     "for_providers.json": "757d2e0f8671a94ddeeef82a18391a23ef61c8d20b5efc7b7cc9df001c49ba1f",
@@ -13,11 +13,11 @@
     "sensory.json": "2f2c567104648ffa6dfecc6f66a86bf01307290435682605e5bdca0c6b332514",
     "supports.json": "3ba15d89b574109535fffe9bd2fc40a3be719d24f051780733e4fc194d7c4299",
     "activities.json": "22db390bba07d9682801ee5535f6b494589dd7a12c7b2e52c7f124f452491c42",
-    "online_terms.json": "d35c8dae9862fe79805259bb3dcf6c40139bbee028ae499eb797b7eba479bf4d",
-    "resources.json": "d23b4e6d17f71a2f49d03f3e64a9dac64fb451bee1d5318458b9c0d7d72d0923",
+    "online_terms.json": "b5fded3edb908789066bc50c8b27ca84e971d136b443f02a724e1de07f565781",
+    "resources.json": "37a64468c1a3d16d85b00589e8e470ac16922811e47bc0e209f2c345cd12badf",
     "for_educators.json": "fa634a371f5f8b25c4b56319756c59d3b09ba033412ffa1153a6a03c961192c8",
     "for_parents.json": "07f262d1c729b79a35d59e13d6e78c95f2b44fb907a5f8108645dbf151ee3019",
-    "for_adults.json": "f64eca1b65a68bf8ff266b14ba40dcafd37e2f8ce649914aa9676cfad8e587ff",
+    "for_adults.json": "b87a7fd2e32da5a934dd7ae9998f72647395b249cfe4231ab604727787b57a80",
     "for_friends.json": "21960073e135e2f5f665a1d5a74cd23a2101bed1f7310f7484b1540768d5667b",
     "changelog.json": "48c79092ea1128b9a99f51790d572088f9ad22f703f435d052ff3c418f2464f2"
   }

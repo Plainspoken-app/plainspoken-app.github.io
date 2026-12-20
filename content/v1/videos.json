@@ -1,0 +1,760 @@
+{
+  "_readme": "Explainer videos, drawn in code (no video files). Each scene shows its caption for [start, end) seconds. 'visual' picks the drawing in lib/widgets/explainer_scenes.dart. Every caption must repeat a claim from the content drafts doc and list its sources. No new claims. 'reviewed' (optional, YYYY-MM) on a video: month its time-sensitive facts were last checked; shown under the video's sources.",
+  "videos": [
+    {
+      "id": "v1",
+      "title": "What is autism?",
+      "summary": "A one-minute introduction, with captions.",
+      "relatedArticle": "1.1",
+      "scenes": [
+        {
+          "start": 0,
+          "end": 9,
+          "visual": "early",
+          "caption": "Autism is a difference in how the brain develops. Signs start in early childhood, even if no one notices until later.",
+          "sources": [4]
+        },
+        {
+          "start": 9,
+          "end": 20,
+          "visual": "social",
+          "caption": "Clinicians look at two areas. First, social communication: back-and-forth conversation, gestures and facial expressions, and building relationships.",
+          "sources": [4]
+        },
+        {
+          "start": 20,
+          "end": 34,
+          "visual": "patterns",
+          "caption": "Second, repetitive patterns: repeated movements, a strong need for routine, very focused interests, and being more or less sensitive to sound, light, touch, or other senses.",
+          "sources": [80]
+        },
+        {
+          "start": 34,
+          "end": 41,
+          "visual": "support",
+          "caption": "These differences affect daily life, and support needs range from some to very substantial.",
+          "sources": [80]
+        },
+        {
+          "start": 41,
+          "end": 50,
+          "visual": "family",
+          "caption": "Autism is a neurodevelopmental condition with no cure. It isn't contagious, and it isn't caused by parenting.",
+          "sources": [2, 11, 59, 72, 73]
+        },
+        {
+          "start": 50,
+          "end": 58,
+          "visual": "growing",
+          "caption": "Some children diagnosed very young no longer meet the criteria later, and researchers debate why.",
+          "sources": [74]
+        },
+        {
+          "start": 58,
+          "end": 62.5,
+          "visual": "professional",
+          "caption": "Only a qualified professional can diagnose autism.",
+          "sources": [4]
+        }
+      ]
+    },
+    {
+      "id": "v2",
+      "title": "Sensory overload",
+      "summary": "What overload is, what it can feel like, and what helps.",
+      "relatedArticle": "4.5",
+      "scenes": [
+        {
+          "start": 0,
+          "end": 9,
+          "visual": "senses",
+          "caption": "Being more or less sensitive to things like sound, light, and touch is one of the signs clinicians look for in autism.",
+          "sources": [80]
+        },
+        {
+          "start": 9,
+          "end": 21,
+          "visual": "threeWays",
+          "caption": "It can show up three ways: input feels too intense, barely registers, or is something the person seeks out. One person can have all three.",
+          "sources": [31, 80]
+        },
+        {
+          "start": 21,
+          "end": 29.5,
+          "visual": "brainWiring",
+          "caption": "On average, brain scans show autistic brains are wired differently. Some connections are stronger, and some are weaker.",
+          "sources": [145, 146]
+        },
+        {
+          "start": 29.5,
+          "end": 38.5,
+          "visual": "tuneOut",
+          "caption": "Scientists are still learning why. One idea is that the brain may tune out repeated sounds less, so they keep feeling loud.",
+          "sources": [147, 148]
+        },
+        {
+          "start": 38.5,
+          "end": 47.5,
+          "visual": "triggers",
+          "caption": "Autistic adults name loud or busy sounds, strong smells, and bright or flickering lights among their most common triggers.",
+          "sources": [33, 34]
+        },
+        {
+          "start": 47.5,
+          "end": 53.5,
+          "visual": "buildup",
+          "caption": "When input builds up faster than a person can process it, they can become overloaded.",
+          "sources": [34]
+        },
+        {
+          "start": 53.5,
+          "end": 60.5,
+          "visual": "overwhelm",
+          "caption": "Autistic adults describe feeling anxious and overwhelmed, and needing to leave or shut down.",
+          "sources": [34]
+        },
+        {
+          "start": 60.5,
+          "end": 72,
+          "visual": "meltdownShutdown",
+          "caption": "Overload can lead to a meltdown, a loss of control when stress builds too high. Or to a shutdown: freezing up or being unable to talk.",
+          "sources": [43, 68, 69, 79]
+        },
+        {
+          "start": 72,
+          "end": 77,
+          "visual": "predictable",
+          "caption": "Feeling in control and knowing what to expect make a big difference.",
+          "sources": [34]
+        },
+        {
+          "start": 77,
+          "end": 86,
+          "visual": "helps",
+          "caption": "Things that can help: a warning before loud events, a quiet space, softer lighting, and noise-reducing headphones.",
+          "sources": [33, 34, 36]
+        },
+        {
+          "start": 86,
+          "end": 93,
+          "visual": "ask",
+          "caption": "The person is the expert on their own senses. Ask what helps, and believe the answer.",
+          "sources": [34]
+        }
+      ]
+    },
+    {
+      "id": "v3",
+      "title": "Stimming: why it helps",
+      "summary": "What stimming is, why it helps, and when to get support.",
+      "relatedArticle": "5.1",
+      "alsoShownOn": ["4.4"],
+      "scenes": [
+        {
+          "start": 0,
+          "end": 6.5,
+          "visual": "examples",
+          "caption": "Stimming means repeated movements or sounds, like rocking, hand-flapping, or humming.",
+          "sources": [41]
+        },
+        {
+          "start": 6.5,
+          "end": 13,
+          "visual": "dsmPattern",
+          "caption": "Repeated movements are one of the patterns the DSM-5-TR uses to describe autism.",
+          "sources": [80]
+        },
+        {
+          "start": 13,
+          "end": 19.5,
+          "visual": "calming",
+          "caption": "Autistic adults say stimming helps them calm down when sounds or feelings get overwhelming.",
+          "sources": [41, 81]
+        },
+        {
+          "start": 19.5,
+          "end": 26,
+          "visual": "focusJoy",
+          "caption": "It can also help with focus, or show feelings like joy and excitement.",
+          "sources": [41, 81]
+        },
+        {
+          "start": 26,
+          "end": 33.0,
+          "visual": "hiding",
+          "caption": "Holding stims in takes effort. Adults said being told to stop made them feel ashamed.",
+          "sources": [41]
+        },
+        {
+          "start": 33.0,
+          "end": 37.0,
+          "visual": "letThemStim",
+          "caption": "So don't stop a stim that isn't hurting anyone.",
+          "sources": [41, 81]
+        },
+        {
+          "start": 37.0,
+          "end": 44,
+          "visual": "harmfulStims",
+          "caption": "Some stims can cause injury. Autistic adults said those weren't helpful, and tried to stop them.",
+          "sources": [41]
+        },
+        {
+          "start": 44,
+          "end": 53.5,
+          "visual": "smallResearch",
+          "caption": "The research is small. A 2026 review found only nine studies in adults, and all pointed to stimming helping.",
+          "sources": [81]
+        },
+        {
+          "start": 53.5,
+          "end": 63.5,
+          "visual": "researchGaps",
+          "caption": "These studies were of adults, and the main one included no one with minimal speech. Less is known about children and non-speaking people.",
+          "sources": [41, 81]
+        }
+      ]
+    },
+    {
+      "id": "v4",
+      "title": "The autism spectrum",
+      "summary": "What \"spectrum\" means, how support levels work, and why labels like \"high-functioning\" can mislead.",
+      "relatedArticle": "1.2",
+      "scenes": [
+        {
+          "start": 0,
+          "end": 7,
+          "visual": "spectrumPeople",
+          "caption": "Autism is called a spectrum because it can look very different from one person to the next.",
+          "sources": [80]
+        },
+        {
+          "start": 7,
+          "end": 19,
+          "visual": "notOneLine",
+          "caption": "It isn't one line from 'a little autistic' to 'very autistic.' Clinicians rate two areas separately: social communication, and repetitive patterns.",
+          "sources": [80, 82]
+        },
+        {
+          "start": 19,
+          "end": 32.5,
+          "visual": "levels",
+          "caption": "Each area gets a level for how much support the person needs. Level 1, support. Level 2, substantial support. Level 3, very substantial support.",
+          "sources": [80]
+        },
+        {
+          "start": 32.5,
+          "end": 40.5,
+          "visual": "differentLevels",
+          "caption": "One person can be at a different level in each area. The two are never added into one score.",
+          "sources": [82]
+        },
+        {
+          "start": 40.5,
+          "end": 48,
+          "visual": "rerate",
+          "caption": "A level describes support needs right now. Clinicians can rate it again later to track changes.",
+          "sources": [82]
+        },
+        {
+          "start": 48,
+          "end": 56.5,
+          "visual": "specifiers",
+          "caption": "Clinicians also note, separately, whether the person has an intellectual disability, and whether they have a language impairment.",
+          "sources": [80]
+        },
+        {
+          "start": 56.5,
+          "end": 69.5,
+          "visual": "idShare",
+          "caption": "The CDC looked at autistic 8-year-olds who had taken an IQ test. About 4 in 10 also had an intellectual disability. Most did not.",
+          "sources": [5]
+        },
+        {
+          "start": 69.5,
+          "end": 83,
+          "visual": "understanding",
+          "caption": "Speaking isn't the same as understanding. In a study of nearly 1,600 minimally verbal autistic kids and teens, about 1 in 4 understood significantly more than they could say.",
+          "sources": [56]
+        },
+        {
+          "start": 83,
+          "end": 105.5,
+          "visual": "iqSkills",
+          "caption": "IQ scores don't show how someone manages daily life. In a study of 2,225 autistic children, those without intellectual disability scored lower on everyday living skills than on IQ, on average. So 'high-functioning' can hide real needs.",
+          "sources": [83]
+        },
+        {
+          "start": 105.5,
+          "end": 113.5,
+          "visual": "notGenius",
+          "caption": "Genius isn't a sign of autism. High intelligence and special talents are not part of the diagnosis.",
+          "sources": [80]
+        },
+        {
+          "start": 113.5,
+          "end": 123,
+          "visual": "needsVary",
+          "caption": "Autistic people have a wide range of health care and service needs. Knowing someone is autistic doesn't tell you which ones they have.",
+          "sources": [1]
+        }
+      ]
+    },
+    {
+      "id": "v5",
+      "title": "Meltdowns",
+      "summary": "What a meltdown is, what helps, and what the research does and doesn't show.",
+      "relatedArticle": "5.3",
+      "scenes": [
+        {
+          "start": 0,
+          "end": 8,
+          "visual": "mdOverwhelm",
+          "caption": "A meltdown is a response to overwhelm. Autistic people describe it as complete overwhelm and a loss of control.",
+          "sources": [79]
+        },
+        {
+          "start": 8,
+          "end": 18,
+          "visual": "mdCriteria",
+          "caption": "Autism's diagnostic criteria include extreme distress at small changes, and strong reactions to sound, light, or touch.",
+          "sources": [80]
+        },
+        {
+          "start": 18,
+          "end": 24.5,
+          "visual": "mdLessSpeech",
+          "caption": "Across 7 of 18 studies, people became less able to speak during distress.",
+          "sources": [79]
+        },
+        {
+          "start": 24.5,
+          "end": 33,
+          "visual": "mdCommunicating",
+          "caption": "Behavior during distress can be a way of communicating. Respond to the distress, not just the behavior.",
+          "sources": [79]
+        },
+        {
+          "start": 33,
+          "end": 39.5,
+          "visual": "mdQuietSpace",
+          "caption": "Moving to a calmer, quieter space, and staying calm and supportive, can help.",
+          "sources": [79]
+        },
+        {
+          "start": 39.5,
+          "end": 47,
+          "visual": "mdFewerWords",
+          "caption": "Use fewer words. Offering choices, pictures, or a communication device can make communicating easier.",
+          "sources": [79]
+        },
+        {
+          "start": 47,
+          "end": 56,
+          "visual": "mdPlanAhead",
+          "caption": "A review of 95 studies recommends easing known stressors ahead of time, and found strong evidence for visual supports.",
+          "sources": [85]
+        },
+        {
+          "start": 56,
+          "end": 71,
+          "visual": "mdDuring",
+          "caption": "During a meltdown, lower noise and light, keep demands low, and help the person get to a quieter place. This advice comes from autistic people's accounts and clinical guidelines, not from trials.",
+          "sources": [79, 94]
+        },
+        {
+          "start": 71,
+          "end": 80,
+          "visual": "mdDont",
+          "caption": "Don't pile on questions or instructions. Physical restraint is only for preventing serious harm, as a last resort.",
+          "sources": [79, 95, 96]
+        }
+      ]
+    },
+    {
+      "id": "v6",
+      "title": "Masking and burnout",
+      "summary": "What masking is, how it relates to mental health, and what autistic burnout is.",
+      "relatedArticle": "3.4",
+      "scenes": [
+        {
+          "start": 0,
+          "end": 7.5,
+          "visual": "mkWhat",
+          "caption": "Masking means hiding autistic traits to fit in. Researchers also call it camouflaging.",
+          "sources": [97]
+        },
+        {
+          "start": 7.5,
+          "end": 16,
+          "visual": "mkExamples",
+          "caption": "Examples include holding back repetitive movements, forcing eye contact, and using rehearsed scripts in conversation.",
+          "sources": [97]
+        },
+        {
+          "start": 16,
+          "end": 23,
+          "visual": "mkCriteria",
+          "caption": "Autism's diagnostic criteria note that traits may be hidden by learned strategies later in life.",
+          "sources": [80]
+        },
+        {
+          "start": 23,
+          "end": 29,
+          "visual": "mkEffort",
+          "caption": "Autistic people often describe masking as exhausting and stressful.",
+          "sources": [97]
+        },
+        {
+          "start": 29,
+          "end": 38.5,
+          "visual": "mkReview",
+          "caption": "A review of 16 studies with more than 3,600 autistic people found that more masking went with more depression and anxiety.",
+          "sources": [98]
+        },
+        {
+          "start": 38.5,
+          "end": 46,
+          "visual": "mkBurnout",
+          "caption": "Autistic burnout is a long period of deep exhaustion, when everyday tasks become much harder.",
+          "sources": [99]
+        },
+        {
+          "start": 46,
+          "end": 53,
+          "visual": "mkCauses",
+          "caption": "A review of 48 studies linked it to sensory and social overload, masking, and stigma.",
+          "sources": [99, 100]
+        },
+        {
+          "start": 53,
+          "end": 60,
+          "visual": "mkRecovery",
+          "caption": "People described recovering through rest, time alone, a break from sensory input, and support from others.",
+          "sources": [99]
+        }
+      ]
+    },
+    {
+      "id": "v7",
+      "relatedArticle": "12.1",
+      "alsoShownOn": ["11.8", "9.7"],
+      "title": "First impressions",
+      "summary": "How autistic and non-autistic people read each other, and why first impressions can mislead.",
+      "scenes": [
+        {
+          "start": 0,
+          "end": 7.5,
+          "visual": "fiBothWays",
+          "caption": "How well do autistic and non-autistic people read each other? Researchers have studied both directions.",
+          "sources": [118, 117]
+        },
+        {
+          "start": 7.5,
+          "end": 20.0,
+          "visual": "fiFaces",
+          "caption": "On average, autistic people are less accurate at reading emotions from faces. A review of 148 studies found a moderate difference, though results varied a lot between studies.",
+          "sources": [118]
+        },
+        {
+          "start": 20.0,
+          "end": 33.5,
+          "visual": "fiImpressions",
+          "caption": "Non-autistic people also misjudge autistic people. A review of 21 studies found they often formed less favorable first impressions of autistic people from short clips or photos.",
+          "sources": [117]
+        },
+        {
+          "start": 33.5,
+          "end": 42.0,
+          "visual": "fiGap",
+          "caption": "The gap was biggest in how much people wanted to get to know them, and in how socially skilled they seemed.",
+          "sources": [117]
+        },
+        {
+          "start": 42.0,
+          "end": 52.5,
+          "visual": "fiWords",
+          "caption": "But when observers read only the words autistic people said, the gap went away. The difference was in how they came across, not what they said.",
+          "sources": [117]
+        },
+        {
+          "start": 52.5,
+          "end": 61.0,
+          "visual": "fiKnowledge",
+          "caption": "Observers who knew more about autism, or had good experiences with autistic people, tended to rate them more favorably.",
+          "sources": [117]
+        },
+        {
+          "start": 61.0,
+          "end": 73.5,
+          "visual": "fiRapport",
+          "caption": "In a study of 311 people, groups of only non-autistic people felt most at ease. Autistic groups and mixed groups felt less. Being told a partner's diagnosis helped.",
+          "sources": [119]
+        },
+        {
+          "start": 73.5,
+          "end": 81.5,
+          "visual": "fiLimits",
+          "caption": "These studies looked at short first meetings. The largest one included only adults who speak, so more research is needed.",
+          "sources": [117, 119]
+        },
+        {
+          "start": 81.5,
+          "end": 91.0,
+          "visual": "fiLookPast",
+          "caption": "So misreading can happen on both sides. It's worth looking past a first impression, and knowing more about autism went with kinder judgments.",
+          "sources": [117, 118]
+        }
+      ]
+    },
+    {
+      "id": "v8",
+      "alsoShownOn": ["myths"],
+      "title": "Myths about autism",
+      "summary": "Seven common myths about autism, and what the research shows.",
+      "reviewed": "2026-12",
+      "scenes": [
+        {
+          "start": 0,
+          "end": 8.0,
+          "visual": "myIntro",
+          "caption": "Many common beliefs about autism aren't true. Here are seven myths, and what the research shows.",
+          "sources": [8, 11, 17, 80, 6, 74, 5]
+        },
+        {
+          "start": 8.0,
+          "end": 23.0,
+          "visual": "myVaccines",
+          "caption": "Myth: vaccines cause autism. A study of over 650,000 Danish children found that kids who got the MMR vaccine were no more likely to be autistic. A large review agrees, and so does the AAP.",
+          "sources": [8, 9, 10]
+        },
+        {
+          "start": 23.0,
+          "end": 38.5,
+          "visual": "myParenting",
+          "caption": "Myth: bad parenting causes autism. Scientists dropped that idea decades ago. A study of over 2 million people found that genes explain about 80% of the differences in autism likelihood.",
+          "sources": [59, 11]
+        },
+        {
+          "start": 38.5,
+          "end": 54.0,
+          "visual": "myTylenol",
+          "caption": "Myth: Tylenol in pregnancy causes autism. A study of about 2.5 million Swedish children compared brothers and sisters, one exposed before birth and one not. It found no difference in autism risk.",
+          "sources": [17]
+        },
+        {
+          "start": 54.0,
+          "end": 66.5,
+          "visual": "myOfficials",
+          "caption": "In 2025, some US government statements went against this research on vaccines, Tylenol, and genes. This app follows the published evidence.",
+          "sources": [15, 18, 71]
+        },
+        {
+          "start": 66.5,
+          "end": 85.0,
+          "visual": "myEveryone",
+          "caption": "Myth: everyone's a little bit autistic. One trait, like liking routines, isn't autism. Autism means differences in social communication and in repeated behaviors or interests, from early childhood, that affect daily life.",
+          "sources": [80]
+        },
+        {
+          "start": 85.0,
+          "end": 98.75,
+          "visual": "myBoys",
+          "caption": "Myth: only boys are autistic. In US data, about 3.4 boys are diagnosed for every girl, but the true ratio may be closer to three to one. Girls are more likely to be missed.",
+          "sources": [5, 6]
+        },
+        {
+          "start": 98.75,
+          "end": 118.25,
+          "visual": "myGrowOut",
+          "caption": "Myth: kids grow out of autism. Autism is a neurodevelopmental condition with no cure. In a review of over 11,000 children diagnosed young, about 9 in 10 still met the criteria a year or more later. Researchers debate why some didn't.",
+          "sources": [72, 73, 74]
+        },
+        {
+          "start": 118.25,
+          "end": 134.25,
+          "visual": "myIqRange",
+          "caption": "Myth: autistic people are all geniuses, or all have an intellectual disability. Among autistic 8-year-olds in US data, about 4 in 10 scored in the intellectual disability range, and about 1 in 3 scored average or higher.",
+          "sources": [5, 80]
+        },
+        {
+          "start": 134.25,
+          "end": 140.25,
+          "visual": "myRecap",
+          "caption": "Knowing the facts helps. Every source for this video is listed in the app.",
+          "sources": [8, 11, 17, 80, 6, 74, 5]
+        }
+      ]
+    },
+    {
+      "id": "v9",
+      "relatedArticle": "5.0",
+      "title": "AAC: communicating without speech",
+      "summary": "What AAC (augmentative and alternative communication) is, who uses it, what the research shows, and methods to be careful with.",
+      "scenes": [
+        {
+          "start": 0.0,
+          "end": 12.0,
+          "visual": "aacWhat",
+          "caption": "Not everyone communicates by talking. AAC stands for Augmentative and Alternative Communication. It means any way of communicating besides speech.",
+          "sources": [54]
+        },
+        {
+          "start": 12.0,
+          "end": 21.0,
+          "visual": "aacKinds",
+          "caption": "It includes signs and gestures, picture boards, letter boards or writing, and tablets or devices that speak out loud.",
+          "sources": [54]
+        },
+        {
+          "start": 21.0,
+          "end": 28.5,
+          "visual": "aacBoth",
+          "caption": "Augmentative means adding to speech. Alternative means in place of speech. Some people use both.",
+          "sources": [54]
+        },
+        {
+          "start": 28.5,
+          "end": 40.5,
+          "visual": "aacFewWords",
+          "caption": "A review estimates that about 1 in 4 autistic children speak few or no words, even by school age. The number depends on how 'few words' is defined.",
+          "sources": [121]
+        },
+        {
+          "start": 40.5,
+          "end": 53.0,
+          "visual": "aacUnderstand",
+          "caption": "Speaking isn't the same as understanding. In a study of nearly 1,600 autistic kids and teens with few words, about 1 in 4 understood significantly more than they could say.",
+          "sources": [56]
+        },
+        {
+          "start": 53.0,
+          "end": 66.0,
+          "visual": "aacDistress",
+          "caption": "People who usually speak can lose speech too. In a review, 7 of 18 studies described autistic people losing some or all speech during distress. AAC can help then.",
+          "sources": [79]
+        },
+        {
+          "start": 66.0,
+          "end": 78.0,
+          "visual": "aacSpeech",
+          "caption": "A common worry is that AAC stops speech from developing. Two reviews found no one's speech got worse, and most people's speech grew a little. The studies were small.",
+          "sources": [122, 123]
+        },
+        {
+          "start": 78.0,
+          "end": 95.0,
+          "visual": "aacEvidence",
+          "caption": "A major U.S. review lists AAC as an evidence-based practice for autistic children and young adults. A 2025 review of 29 studies found adding AAC to play-based therapy may boost language gains a little more.",
+          "sources": [75, 124]
+        },
+        {
+          "start": 95.0,
+          "end": 106.0,
+          "visual": "aacFc",
+          "caption": "One method to be careful with is called facilitated communication. A helper holds the person's hand or arm while they point to letters to spell a message.",
+          "sources": [125]
+        },
+        {
+          "start": 106.0,
+          "end": 120.0,
+          "visual": "aacFcTest",
+          "caption": "Researchers tested it. They showed the helper one picture and the person a different one. The spelled answer matched the helper's picture, so the messages came from the helper, usually without the helper realizing it.",
+          "sources": [125, 127]
+        },
+        {
+          "start": 120.0,
+          "end": 134.0,
+          "visual": "aacRpm",
+          "caption": "In newer methods, like RPM and Spelling to Communicate, a helper holds up the letter board. No studies have tested who is writing those messages, and reviewers advise against using them until that is tested.",
+          "sources": [126]
+        },
+        {
+          "start": 134.0,
+          "end": 142.0,
+          "visual": "aacTalkTo",
+          "caption": "Talk to the person, not only to their helper. Treat what they say with AAC as their own words.",
+          "sources": [54, 104]
+        }
+      ]
+    },
+    {
+      "id": "v10",
+      "relatedArticle": "5.2",
+      "title": "Eye contact",
+      "summary": "Why eye contact can be different for autistic people, what the research shows, and why it shouldn't be forced.",
+      "scenes": [
+        {
+          "start": 0.0,
+          "end": 14.5,
+          "visual": "ecDsm",
+          "caption": "Doctors diagnose autism using the DSM-5-TR, the Diagnostic and Statistical Manual of Mental Disorders. It lists differences in eye contact as one example of differences in nonverbal communication.",
+          "sources": [80]
+        },
+        {
+          "start": 14.5,
+          "end": 21.5,
+          "visual": "ecNotAll",
+          "caption": "It's one example, not a requirement. Not every autistic person has differences in eye contact.",
+          "sources": [80]
+        },
+        {
+          "start": 21.5,
+          "end": 34.5,
+          "visual": "ecTracking",
+          "caption": "Eye-tracking studies use cameras to record where people look. Across 122 of these studies, autistic people on average spent less time looking at eyes. The difference was small to medium.",
+          "sources": [128]
+        },
+        {
+          "start": 34.5,
+          "end": 44.5,
+          "visual": "ecConversation",
+          "caption": "A review of real conversations found the same pattern. Autistic people looked at faces about as much as others, but less at the eyes.",
+          "sources": [129]
+        },
+        {
+          "start": 44.5,
+          "end": 55.5,
+          "visual": "ecUncomfortable",
+          "caption": "In posts from 364 people who said they were autistic, many described eye contact as uncomfortable or stressful. Some said it made listening harder.",
+          "sources": [42]
+        },
+        {
+          "start": 55.5,
+          "end": 66.0,
+          "visual": "ecBrain",
+          "caption": "Small brain studies suggest one reason: for some autistic people, looking at eyes may set off a strong stress response, and looking away helps them cope.",
+          "sources": [130]
+        },
+        {
+          "start": 66.0,
+          "end": 76.5,
+          "visual": "ecLying",
+          "caption": "Looking away doesn't mean someone is lying. In a large review of lying research, eye contact was no different when people lied or told the truth.",
+          "sources": [131]
+        },
+        {
+          "start": 76.5,
+          "end": 87.0,
+          "visual": "ecMasking",
+          "caption": "Forcing eye contact is a common part of masking, which means hiding autistic traits to fit in. Autistic people describe masking as exhausting.",
+          "sources": [97]
+        },
+        {
+          "start": 87.0,
+          "end": 98.5,
+          "visual": "ecTraining",
+          "caption": "Reviewers of this research caution against training autistic people to make more eye contact. It could add effort or discomfort, and it hasn't been shown to help communication.",
+          "sources": [129]
+        },
+        {
+          "start": 98.5,
+          "end": 106.0,
+          "visual": "ecHelps",
+          "caption": "What helps: don't require eye contact, and don't read looking away as rudeness or lying.",
+          "sources": [42, 131]
+        }
+      ]
+    }
+  ]
+}

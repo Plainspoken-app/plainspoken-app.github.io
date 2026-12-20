@@ -1,0 +1,153 @@
+{
+  "_readme": "Section 12: for friends, family, and coworkers. Same format as for_providers.json. Source text: App content drafts doc, Section 12, approved by Max Dec 16 2026.",
+  "id": "for-friends",
+  "title": "For friends, family, and coworkers",
+  "summary": "The short version, how to be a good friend or coworker, and words to use.",
+  "screens": [
+    {
+      "id": "12.0",
+      "title": "The short version",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Autism is a difference in how people communicate, interact, and experience the world. It's defined by DSM-5-TR criteria, not by any talent or level of intelligence [80]. It's a neurodevelopmental condition with no cure [171]. Some children diagnosed very young no longer meet criteria later, and researchers debate why [74]."
+        },
+        {
+          "type": "p",
+          "text": "Each autistic person is different, so the best guide is the person in front of you. Good places to start:"
+        },
+        {
+          "type": "links",
+          "ids": [
+            "1.1",
+            "section:myths",
+            "section:sensory",
+            "video:v7"
+          ]
+        }
+      ],
+      "sources": [
+        74,
+        80,
+        171
+      ]
+    },
+    {
+      "id": "12.1",
+      "title": "Being a good friend, neighbor, or coworker",
+      "blocks": [
+        {
+          "type": "p",
+          "label": "Look past first impressions.",
+          "text": "A review of 21 studies found that non-autistic people often formed less favorable first impressions of autistic people from short clips or photos. When observers read only what autistic people said, the gap went away. People who knew more about autism rated autistic people more favorably [117]."
+        },
+        {
+          "type": "p",
+          "label": "Misunderstanding goes both ways.",
+          "text": "The \"double empathy problem\" is the idea that autistic and non-autistic people can misread each other [12]. In the largest test so far, autistic, non-autistic and mixed groups passed information along equally well [119]."
+        },
+        {
+          "type": "h",
+          "text": "Small things that help"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Say what you mean. Autistic people may find figurative language harder to interpret, on average [65]."
+            },
+            {
+              "text": "Don't push for eye contact. Many autistic people find it uncomfortable or distracting [42]."
+            },
+            {
+              "text": "Let stims be. Autistic adults describe stimming as calming [41]."
+            },
+            {
+              "text": "Give a heads-up about plans and changes. Unexpected change is a common trigger for overwhelm [43]."
+            },
+            {
+              "text": "At work, written instructions, quieter spaces and flexible schedules are common accommodations [162]."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        12,
+        41,
+        42,
+        43,
+        65,
+        117,
+        119,
+        162
+      ]
+    },
+    {
+      "id": "12.2",
+      "title": "Words to use, and things not to say",
+      "blocks": [
+        {
+          "type": "p",
+          "label": "Ask.",
+          "text": "In a survey of 654 English-speaking autistic adults in 30 countries, most were happy with \"autistic person\" and \"is autistic.\" The authors concluded there's no single accepted way to talk about autism and recommend asking each person [167]. In a US survey of 299 autistic adults, 87% preferred identity-first language, such as \"autistic person\" [168]."
+        },
+        {
+          "type": "p",
+          "label": "Words most autistic people dislike.",
+          "text": "In the same 30-country survey, very few were happy with \"disease\" (2%), \"deficits\" (12%) or \"Aspie\" (18%) [167]."
+        },
+        {
+          "type": "p",
+          "label": "Things not to say.",
+          "text": "Avoid calling autism a disease or a superpower. Autism isn't defined by special talents [80], and it isn't something to cure [60]."
+        }
+      ],
+      "sources": [
+        60,
+        80,
+        167,
+        168
+      ],
+      "related": [
+        "2.7",
+        "2.9"
+      ]
+    },
+    {
+      "id": "12.3",
+      "title": "Where to learn more",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "To hear from autistic people directly, here are some places to start:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "label": "Autistic Self Advocacy Network (ASAN),",
+              "text": "a nonprofit run by and for autistic people [169]."
+            },
+            {
+              "label": "AASPIRE Healthcare Toolkit,",
+              "text": "built with autistic adults [109]."
+            },
+            {
+              "label": "The rest of this app.",
+              "text": "Every screen lists its sources so you can read the research yourself."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        109,
+        169
+      ],
+      "related": [
+        "13.0"
+      ]
+    }
+  ]
+}

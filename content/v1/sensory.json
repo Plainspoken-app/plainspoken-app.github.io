@@ -1,0 +1,116 @@
+{
+  "_readme": "Section 4: Sensory experiences screens, copied word for word from the App content drafts doc (rewritten Dec 17 2026, approved by Max). Inline **bold** and *italic* marks are rendered by the app. 'related' lists screen or card ids shown as tappable See also links. Checklists and the sensory profile must never count, score, total, rank, or suggest a conclusion (for example 'likely autistic' or 'consider an evaluation if you checked X or more'). Next steps stay general and live on screen 3.7.",
+  "id": "sensory",
+  "title": "Sensory experiences",
+  "summary": "What sound, light, smell, touch, and body signals can be like, sensory overload, and what helps.",
+  "screens": [
+    {
+      "id": "4.0",
+      "title": "What sensory differences are",
+      "blocks": [
+        {"type": "p", "text": "Everyone's brain filters what they see, hear, smell, taste, and feel. For many autistic people, some of that input comes through louder, weaker, or more distracting than it does for others. Being more or less sensitive to sensory input, or unusually interested in it, is one of the four restricted or repetitive patterns in the DSM-5-TR [80]."},
+        {"type": "p", "text": "It shows up in three ways. One person can have all three, even within the same sense:"},
+        {"type": "list", "ordered": false, "items": [{"label": "Too much (over-responsive):", "text": "input feels too intense. The DSM-5-TR's examples are a strong negative reaction to specific sounds or textures [80]. Autistic adults described things like a ceiling light that felt unbearable, or a strong smell that made them feel nearly sick [34]."}, {"label": "Too little (under-responsive):", "text": "input barely registers. The DSM-5-TR's example is seeming not to notice pain or temperature [80]. One adult described shivering before realizing they were cold [34]."}, {"label": "Seeking:", "text": "actively looking for input that feels good. The DSM-5-TR's examples are smelling or touching objects a lot, and being fascinated by lights or movement [80]. Autistic adults described tight hugs, soft or squishy textures, and playing the same song over and over [34]."}]},
+        {"type": "p", "text": "A 2019 review that combined 55 studies found large differences between autistic and non-autistic groups in all three [31]."},
+        {"type": "p", "label": "It changes from day to day.", "text": "The same sound can be fine one day and too much the next. Autistic adults said stress, tiredness, surprises, and having no way out made things worse. Rest, control over the input, and knowing what to expect made things better. One said that after a good night's sleep and a calm day, most noise and light was fine [34]."}
+      ],
+      "sources": [31, 34, 80]
+    },
+    {
+      "id": "4.1",
+      "title": "Sound",
+      "blocks": [
+        {"type": "p", "text": "A review of 67 studies found that about 41% of autistic people currently have reduced tolerance for sound, and about 61% have had it at some point in their lives. Estimates varied widely between studies [32]."},
+        {"type": "p", "label": "Too much.", "text": "Sounds other people tune out can feel stressful or even physically painful [34]. Autistic adults named:"},
+        {"type": "list", "ordered": false, "items": [{"text": "Sudden or loud sounds, such as sirens, alarms, doorbells, and dogs barking."}, {"text": "Background hum, such as air conditioning, a projector fan, or buzzing lights."}, {"text": "Several conversations at once, or a busy, noisy place."}, {"text": "High-pitched or out-of-tune sounds [34]."}]},
+        {"type": "p", "text": "Sounds you can't predict were especially hard, because there's no way to brace for them. Some said they couldn't concentrate with unpredictable noise around them [34]."},
+        {"type": "p", "label": "Too little.", "text": "Some people react very little to sound, especially when focused on something else. It can look like ignoring someone who calls their name [22], [34]."},
+        {"type": "p", "label": "Seeking.", "text": "Many enjoy sound they control, such as their own music at a volume they choose, sometimes the same song again and again [34]."},
+        {"type": "p", "label": "What helps.", "text": "Noise-cancelling headphones or earplugs, a quieter spot, and a warning before loud events [34]. At work, the Job Accommodation Network lists noise-cancelling headsets, sound-absorbing panels, and white-noise machines as accommodations [162]."}
+      ],
+      "sources": [22, 32, 34, 162]
+    },
+    {
+      "id": "4.2",
+      "title": "Light and sight",
+      "blocks": [
+        {"type": "p", "label": "Too much.", "text": "In group interviews and surveys, autistic adults described:"},
+        {"type": "list", "ordered": false, "items": [{"text": "Bright, flickering, or fluorescent lights, such as office ceiling strips or spotlights [33], [34]."}, {"text": "Glare from the sun, or oncoming headlights when driving [33]."}, {"text": "Striped or busy patterns. One person found a patterned shirt made a conversation hard to follow [33]."}, {"text": "Clutter and movement, such as crowds, children running across a room, or a busy supermarket [33], [34]."}, {"text": "Some colors, such as bright reds or yellows [33]."}]},
+        {"type": "p", "text": "The effect builds up over the day. People described tiredness, stress, and trouble focusing. Some stayed home more or gave up driving [33]. One adult said they never go into supermarkets because of visual overload [34]."},
+        {"type": "p", "label": "Too little.", "text": "Some are slower to notice changes around them, or have trouble finding something in a busy scene [34]."},
+        {"type": "p", "label": "Seeking.", "text": "Being fascinated by lights or movement is a DSM-5-TR example [80]. Autistic adults described enjoying bright colors, patterns, nature scenes, artwork, and soft lighting [34]. Some said noticing fine detail helps them in work such as painting [33]."},
+        {"type": "p", "label": "What helps.", "text": "Sunglasses or a cap, lamps instead of overhead lights, and shopping at the same familiar stores and getting in and out quickly [33], [34]. Tinted lenses helped some people and not others [33]. At work, the Job Accommodation Network lists non-fluorescent lighting, light covers, and anti-glare filters [162]."}
+      ],
+      "sources": [33, 34, 80, 162]
+    },
+    {
+      "id": "4.3",
+      "title": "Smell and taste",
+      "blocks": [
+        {"type": "h", "text": "Smell"},
+        {"type": "p", "label": "Too much.", "text": "Strong smells were among the most common triggers autistic adults reported. They named perfume, such as a coworker's, scented products like candles and air fresheners, cooking smells, garbage, cigarette smoke, and traffic fumes. One person said a strong smell felt like torture, as if time stopped and they might be sick [34]."},
+        {"type": "p", "label": "Too little.", "text": "Some have trouble noticing smells other people notice [34]."},
+        {"type": "p", "label": "Seeking.", "text": "Smelling objects a lot is a DSM-5-TR example [80]. Some adults enjoy smells they choose, such as a favorite perfume, aromatherapy oils, or fresh air [34]."},
+        {"type": "h", "text": "Taste and food"},
+        {"type": "p", "text": "Eating differences are common. A review that combined 17 studies found autistic children had feeding problems about five times as often as other children [153]. A US review found that texture was the reason parents gave most often when their child refused a food, ahead of how it looked, tasted, smelled, or its temperature [175]. Examples:"},
+        {"type": "list", "ordered": false, "items": [{"text": "Accepting only foods with little texture, such as smooth or soft foods [175]."}, {"text": "Refusing food when different foods touch on the plate, or without a certain plate or utensil [175]."}, {"text": "Eating only a certain brand or package [175]."}, {"text": "Avoiding foods that vary. One adult said fruit was hardest because every apple tastes a little different [34]."}, {"text": "Eating the same foods every day, one of the DSM-5-TR's examples of a need for sameness [80]."}]},
+        {"type": "p", "text": "Some people seek strong flavors instead, such as spicy food [34]."},
+        {"type": "p", "label": "What helps.", "text": "Keep foods separate if that matters, and let the person use the plate or utensils they prefer [175]. Some adults add new foods slowly, at their own pace [34]. If a child eats very few foods, ask a doctor or dietitian to check nutrition. Experts recommend a team approach that can include a dietitian and an occupational therapist [175]. See also screen 10.4, Sleep, eating, and daily routines."}
+      ],
+      "sources": [34, 80, 153, 175],
+      "related": ["10.4"]
+    },
+    {
+      "id": "4.4",
+      "title": "Touch, pain, movement, and body signals",
+      "blocks": [
+        {"type": "h", "text": "Touch"},
+        {"type": "p", "label": "Too much.", "text": "A strong negative reaction to certain textures is a DSM-5-TR example [80]. Autistic adults named:"},
+        {"type": "list", "ordered": false, "items": [{"text": "Clothing: some fabrics, labels, and tight clothes."}, {"text": "Light or unexpected touch from other people."}, {"text": "Wet or greasy feelings, such as sweat or lotion [34]."}]},
+        {"type": "p", "text": "One person said sound and touch could startle them and physically hurt [34]."},
+        {"type": "p", "label": "Seeking.", "text": "Many like firm pressure, such as tight hugs or snug clothes, and soft or squishy things and blankets [34]. One adult said that during a meltdown, the best help was their partner hugging them very tightly until they felt okay [34]. What feels good is personal, so ask before touching."},
+        {"type": "h", "text": "Pain and temperature"},
+        {"type": "p", "text": "Seeming not to notice pain, heat, or cold is a DSM-5-TR example [80]. Autistic adults described a high pain threshold, trouble recognizing or describing their pain, and only noticing they were cold once they were already shivering [34]. This can mean an injury or illness goes unnoticed for a while [38]. Others find heat or cold extremes hard to bear [34]."},
+        {"type": "h", "text": "Movement"},
+        {"type": "p", "text": "Some people make repeated movements, such as flapping their hands, rocking, or spinning [22]. Autistic adults describe stimming like this as calming [41]. See the video \"Stimming: why it helps.\""},
+        {"type": "h", "text": "Body signals (interoception)"},
+        {"type": "p", "text": "Interoception means sensing what's happening inside your body. In online posts, autistic adults described:"},
+        {"type": "list", "ordered": false, "items": [{"text": "Not noticing hunger until it is extreme."}, {"text": "Trouble noticing thirst, fullness, needing the toilet, pain, illness, or exhaustion."}, {"text": "Body feelings that are hard to link to an emotion, or a stomach feeling that could be hunger, reflux, or anxiety."}, {"text": "For some, the opposite: noticing every small body change and worrying about it [38]."}]},
+        {"type": "p", "text": "Lab studies are mixed. A review of 15 studies found autistic groups were somewhat less accurate on one heartbeat-sensing task but no different on another [39]."}
+      ],
+      "sources": [22, 34, 38, 39, 41, 80]
+    },
+    {
+      "id": "4.5",
+      "title": "Sensory overload",
+      "blocks": [
+        {"type": "p", "text": "Overload happens when input builds up faster than a person can process it. It often comes from several senses at once in a busy place, such as a supermarket, a crowded event, or public transport [33], [34]."},
+        {"type": "p", "label": "What it can be like.", "text": "Autistic adults described anxiety, overwhelm, feeling disconnected or zoned out, and needing to escape or shutting down. One described how the hum of air conditioning, a buzzing projector, and buzzing lights added up until they shut down, and then every sound felt overwhelming [34]."},
+        {"type": "p", "label": "What makes it worse or better.", "text": "Stress, tiredness, surprises, and being unable to leave made overload more likely. Rest, control over the input, knowing what to expect, and a way out made a big difference [34]."},
+        {"type": "p", "label": "When it goes too far.", "text": "Overload can lead to a meltdown, which autistic adults describe as a loss of control that happens when stress builds beyond what they can manage [43]. Others describe shutdowns: freezing up or being unable to talk [68], or withdrawing [69]. A 2026 review of 18 studies described meltdowns the same way, as overwhelm with loss of control, and shutdowns as withdrawing or feeling frozen, often with trouble speaking [79]. See Section 5 for how to help."},
+        {"type": "p", "label": "Why senses can feel more intense.", "text": "On average, brain scans show autistic brains are wired differently: some connections are stronger, and some are weaker. Results vary with age and scan method, and they overlap a lot with non-autistic people [145], [146]. Scientists are still learning why senses can feel so intense. One idea is that the brain may tune out repeated sounds less, so they keep feeling loud. A meta-analysis found this difference was modest [147], [148]."}
+      ],
+      "sources": [33, 34, 43, 68, 69, 79, 145, 146, 147, 148],
+      "related": ["5.3"]
+    },
+    {
+      "id": "4.6",
+      "title": "What helps",
+      "blocks": [
+        {"type": "p", "text": "Each strategy is labeled with how strong the evidence is: **Research-supported**, **Some evidence** (small or early studies), or **Lived experience** (what autistic people report, with little trial data yet)."},
+        {"type": "list", "ordered": false, "items": [{"label": "Ask, and believe the answer.", "text": "The person is the expert on their own senses. A sound you barely notice can be painful to them. Having control and knowing what to expect matter a lot to autistic adults [34]. *Lived experience.*"}, {"label": "Predict and reduce input.", "text": "Give a warning before a fire drill or a loud event, offer a quiet room, turn off or change harsh lighting, skip strong scents, and allow breaks. Autistic adults report using avoidance and changes like these [33], [34]. *Lived experience.*"}, {"label": "Keep a sensory toolkit.", "text": "Autistic adults described carrying things that soothe them, such as headphones, sunglasses, music, a soft fabric, or a small object to hold [34]. *Lived experience.*"}, {"label": "Noise-reducing headphones or earplugs.", "text": "In a small study of 6 children with sound sensitivity, headphones lowered physical signs of stress [36], and many autistic adults use them [34]. *Some evidence.*"}, {"label": "Sunglasses, hats, or tinted lenses.", "text": "Autistic adults report mixed results. Some found them helpful but only a partial fix [33]. *Lived experience.*"}, {"label": "Allow safe sensory seeking and stimming.", "text": "Autistic adults describe stimming as calming [41]. Firm pressure, soft textures, or favorite music can help too [34]. *Lived experience.*"}, {"label": "Ask for accommodations at work or school.", "text": "The Job Accommodation Network lists sensory accommodations such as noise-cancelling headsets, non-fluorescent lighting, and odor control [162]. In school, supports like these can go in an IEP or 504 plan (see screen 9.2). *Lived experience.*"}, {"label": "Weighted blankets.", "text": "A trial of 73 autistic children found they didn't improve sleep compared with a regular blanket [35]. They're fine for comfort if someone likes them, but they aren't a proven sleep treatment. *Research-supported (no effect on sleep).*"}, {"label": "Occupational therapy, including Ayres Sensory Integration.", "text": "A 2019 review rated it as an evidence-based practice for autistic children aged 4 to 12, based on two randomized trials [37]. The review's authors are involved in developing this approach, so more independent research is needed. *Some evidence.*"}]}
+      ],
+      "sources": [33, 34, 35, 36, 37, 41, 162],
+      "related": ["9.2"]
+    },
+    {
+      "id": "4.7",
+      "title": "Interactive tools",
+      "tools": ["sensoryProfile", "sensorySim"],
+      "blocks": [
+        {"type": "list", "ordered": false, "items": [{"label": "My sensory profile:", "text": "for each sense, choose \"too much,\" \"too little,\" \"I seek it,\" or \"no difference,\" and add what helps. It stays on this device, and you can copy it to share with a teacher, employer, or doctor."}, {"label": "Sensory overload simulation:", "text": "a short clip of everyday sounds and light that build up, to give a sense of how overload can feel. It's one example, not everyone's experience. It starts with a warning, nothing flashes, and you can stop it at any time."}]}
+      ],
+      "sources": []
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "_readme": "Section 1 screens. Block types: 'p' (paragraph), 'list' (ordered or bulleted; each item has an optional bold 'label' and 'text'), 'callout' (kind 'disagreement' for where official sources contradict the evidence, or 'note'). 'sources' lists ids from sources.json. 'reviewed' (optional, YYYY-MM): month the time-sensitive facts on this screen were last checked; shown to the user. Source text: App content drafts doc, Dec 13 2026, first draft pending clinical review.",
+  "id": "what-is-autism",
+  "title": "What autism is",
+  "summary": "What autism is, why it's called a spectrum, how it's identified, and how common it is.",
+  "screens": [
+    {
+      "id": "1.1",
+      "title": "A different way of experiencing the world",
+      "blocks": [
+        {"type": "p", "text": "Autism (clinically, autism spectrum disorder or ASD) is a neurodevelopmental condition. That means it relates to how the brain develops, and signs are present from early childhood, even if no one notices them until later. It involves differences in two areas: social communication and interaction, and restricted or repetitive patterns of behavior, interests, or activities, which include sensory differences."},
+        {"type": "p", "text": "Autism is a lifelong neurodevelopmental condition [199] that a person is born with. It is not an illness, and there is no cure [72], [73]. It is not contagious [73]. It isn't caused by parenting [59], and most of the variation in autism risk comes from genes [2], [11]. Some children diagnosed very young no longer meet the criteria later, and researchers debate why [74]."}
+      ],
+      "sources": [1, 2, 11, 59, 72, 73, 74, 199]
+    },
+    {
+      "id": "1.2",
+      "title": "Why it's called a spectrum",
+      "blocks": [
+        {"type": "p", "text": "\"Spectrum\" means autism looks different from person to person. The DSM-5-TR describes three levels based on how much support a person needs: Level 1 (requiring support), Level 2 (requiring substantial support), and Level 3 (requiring very substantial support). Clinicians rate social communication and repetitive behaviors separately, so a person can be at different levels in each."},
+        {"type": "p", "text": "Clinicians also note whether autism occurs with or without intellectual disability and with or without language impairment. Support needs can change over time and from one setting to another, so a level describes current needs, not a permanent label."}
+      ],
+      "sources": [1, 80, 82]
+    },
+    {
+      "id": "1.3",
+      "title": "How autism is identified",
+      "blocks": [
+        {"type": "p", "text": "Clinicians diagnose autism using the DSM-5-TR. In plain language, all of the following must be true:"},
+        {"type": "list", "ordered": true, "items": [
+          {"label": "Social communication and interaction (all three):", "text": "ongoing differences in back-and-forth social exchange; in nonverbal communication such as eye contact, gestures, and facial expressions; and in developing, keeping, or understanding relationships."},
+          {"label": "Restricted or repetitive patterns (at least two of four):", "text": "repetitive movements, use of objects, or speech; a strong need for sameness or routines; very intense or narrowly focused interests; and being more or less sensitive to sensory input (such as sound, touch, light, pain, or temperature), or unusually interested in sensory experiences."},
+          {"label": "Early start:", "text": "signs are present in early childhood, though they may not show fully until social demands increase, or may be hidden by learned strategies (masking)."},
+          {"label": "Real impact:", "text": "the differences significantly affect social life, school, work, or other important areas."},
+          {"label": "Not better explained", "text": "by intellectual disability or global developmental delay alone."}
+        ]},
+        {"type": "callout", "kind": "note", "text": "This is our plain-language summary of the DSM-5-TR criteria, not the official wording. Only a qualified professional can diagnose autism."}
+      ],
+      "learnMore": {"label": "APA: What is autism spectrum disorder?", "url": "https://www.psychiatry.org/patients-families/autism/what-is-autism-spectrum-disorder"},
+      "sources": [1]
+    },
+    {
+      "id": "1.4",
+      "title": "How common is autism?",
+      "blocks": [
+        {"type": "p", "text": "In the US, about 1 in 31 eight-year-olds have been identified as autistic, according to CDC data from 2022 [5]. Boys are identified about 3.4 times as often as girls, but research suggests many girls and women are missed or diagnosed later [5], [6]."},
+        {"type": "p", "text": "Rates have gone up over the past 20 years. The CDC links the rise to better early identification and better access to services, especially for young children and for groups that were missed before [5]."},
+        {"type": "p", "text": "The CDC reports that autism occurs in all racial, ethnic, and socioeconomic groups [64]."},
+        {"type": "callout", "kind": "disagreement", "label": "Where official sources disagree:", "text": "in April 2025, HHS leadership described the new numbers as an \"epidemic,\" called autism \"preventable,\" and said the cause must be environmental [16], [71]. The CDC's own report links much of the rise to better identification and better access to services, especially for groups that were missed before [5]. Fact-checkers found that the research doesn't support the claim that environmental toxins are behind the rise [174]."},
+        {"type": "callout", "kind": "note", "label": "Research funding:", "text": "In the same year, federal funding for autism research fell. In the first four months of 2025, NIH spending on autism research was 26% below the average for the same months of the previous four years [196]. More than $40 million in NIH grants for dozens of autism research projects were canceled, though a few were later reinstated [197]. In September 2025, NIH awarded about $50 million to 13 new autism research projects [198]."}
+      ],
+      "sources": [5, 6, 16, 64, 71, 174, 196, 197, 198],
+      "reviewed": "2026-12"
+    },
+    {
+      "id": "1.5",
+      "title": "Identity and neurodivergence",
+      "blocks": [
+        {"type": "p", "text": "Autism is defined by the differences described in the criteria, not by any particular talent, personality, or level of intelligence. Like anyone, each autistic person has their own abilities and challenges."},
+        {"type": "p", "text": "Many autistic people see autism as part of their identity, and want acceptance and support rather than a cure [60]."},
+        {"type": "p", "text": "This doesn't mean autism is always easy. Many autistic people need significant support: the DSM-5-TR's levels go up to \"very substantial support\" [80], and about 40% of autistic 8-year-olds with IQ data also had an intellectual disability [5]. Both things can be true."},
+        {"type": "callout", "kind": "note", "label": "A note on language:", "text": "many autistic adults prefer \"autistic person,\" while some people prefer \"person with autism.\" When in doubt, ask."}
+      ],
+      "sources": [5, 7, 60, 80]
+    },
+    {
+      "id": "1.6",
+      "title": "What research says about thinking styles",
+      "blocks": [
+        {"type": "p", "text": "Some studies find small average differences in how autistic and non-autistic groups handle visual detail. When researchers combine many studies (meta-analyses), here's what they find:"},
+        {"type": "list", "ordered": false, "items": [
+          {"label": "Finding hidden shapes and copying block designs:", "text": "on average, autistic groups scored slightly higher. The effects were small, and results varied a lot between studies [19]."},
+          {"label": "Visual search:", "text": "a small average advantage when searching for a target that differs in a combination of features, and little or no difference for simple searches [20]."},
+          {"label": "Detail vs. big picture:", "text": "a review of 56 studies found no overall advantage for detail and no deficit in seeing the big picture. On average, autistic groups took a little longer to process the big picture [21]."}
+        ]},
+        {"type": "callout", "kind": "note", "label": "What this means:", "text": "these are small averages across groups, not traits of every autistic person. Many autistic people show none of these differences, and some find these tasks harder. None of them are part of the diagnosis."}
+      ],
+      "sources": [19, 20, 21]
+    }
+  ]
+}

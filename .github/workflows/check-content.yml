@@ -1,0 +1,22 @@
+name: Check content
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Manifest on main
+        run: |
+          git show "origin/${{ github.base_ref }}:content/v1/manifest.json" \
+            > /tmp/base-manifest.json 2>/dev/null || : > /tmp/base-manifest.json
+      - name: Check content/v1
+        run: python3 tools/check_content.py /tmp/base-manifest.json

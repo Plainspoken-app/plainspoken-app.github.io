@@ -1,0 +1,121 @@
+{
+  "_readme": "Section 3 screens, copied word for word from the App content drafts doc. 'checklist' blocks can be ticked but are never scored or totaled; the screen-level 'notDiagnostic' flag shows the fixed \"This is not a diagnostic tool\" banner. Ticks are saved on this device only and erased by Clear my data. 'related' lists screen or card ids shown as tappable See also links. 'reviewed' (optional, YYYY-MM): month the time-sensitive facts on this screen were last checked; shown to the user. Callout kind 'urgent' (red box) is for act-now advice, such as screen 3.1's \"Talk to a doctor right away\". Checklists and the sensory profile must never count, score, total, rank, or suggest a conclusion (for example 'likely autistic' or 'consider an evaluation if you checked X or more'). Next steps stay general and live on screen 3.7.",
+  "id": "signs",
+  "title": "Signs and traits",
+  "summary": "Trait checklists for babies, children, teens, and adults, to organize what you've noticed. Not a diagnostic tool.",
+  "screens": [
+    {
+      "id": "3.0",
+      "title": "Before you start",
+      "blocks": [
+        {"type": "p", "label": "This is not a diagnostic tool.", "text": "It can't tell you whether you or your child is autistic."},
+        {"type": "p", "text": "Every autistic person is different. Not every autistic person has every trait listed here [80], and some people who aren't autistic have some of them [22]. One trait on its own isn't enough for a diagnosis. Clinicians look for a lasting pattern across *both* areas, social communication and restricted or repetitive patterns, that began in early childhood and affects daily life (see screen 1.3) [80]."},
+        {"type": "p", "text": "Use these lists to organize what you've noticed so you're ready to talk with a professional."}
+      ],
+      "sources": [22, 80],
+      "related": ["1.3"]
+    },
+    {
+      "id": "3.1",
+      "title": "Babies and toddlers (birth to 3)",
+      "notDiagnostic": true,
+      "blocks": [
+        {"type": "p", "italic": true, "text": "For parents and caregivers."},
+        {"type": "callout", "kind": "urgent", "label": "Talk to a doctor right away", "text": "if your child loses words, babbling, or social skills they used to have, at any age. In a review of 85 studies, about 1 in 3 autistic children had some loss of skills, most often in the second year of life (around 21 months on average) [24]."},
+        {"type": "p", "text": "Signs of autism can appear in the first two years. The AAP recommends that every child be screened for autism at 18 and 24 months [23]. In 2022, the median age of autism diagnosis in the US was about 4 years (47 months), though more children are now identified earlier [5]."},
+        {"type": "p", "text": "The ages below are when most children start doing these things, according to the CDC [22]. A missed milestone is a reason to ask your child's doctor, not a sign of autism on its own."},
+        {"type": "h", "text": "Social communication"},
+        {"type": "checklist", "items": ["By 9 months: doesn't respond to their name", "By 9 months: shows few facial expressions, such as happy, sad, or surprised", "By 12 months: doesn't play back-and-forth games like pat-a-cake", "By 12 months: uses few or no gestures, such as waving bye-bye", "By 15 months: doesn't show you things they're interested in", "By 18 months: doesn't point to show you something interesting", "By 24 months: doesn't notice when others are hurt or upset", "Rarely looks at faces or makes eye contact"]},
+        {"type": "h", "text": "Restricted or repetitive patterns"},
+        {"type": "checklist", "items": ["Lines up toys or objects and gets upset when the order changes", "Repeats words or phrases they've heard (echolalia)", "Plays with toys the same way every time, or focuses on parts such as wheels", "Gets very upset by small changes", "Makes repeated movements, such as flapping hands, rocking, or spinning", "Reacts very strongly, or very little, to sounds, smells, tastes, textures, or lights"]},
+        {"type": "callout", "kind": "disagreement", "label": "Where official sources disagree:", "text": "loss of skills often happens around the same age as routine childhood vaccines. The CDC's vaccine safety page, changed in November 2025, now suggests a possible link [15]. Large studies of hundreds of thousands of children have found none (see card 2.1) [8], [9]."}
+      ],
+      "sources": [5, 8, 9, 15, 22, 23, 24],
+      "reviewed": "2026-12",
+      "related": ["2.1"]
+    },
+    {
+      "id": "3.2",
+      "title": "Children (ages 3 to 12)",
+      "notDiagnostic": true,
+      "blocks": [
+        {"type": "p", "italic": true, "text": "For parents, caregivers, and educators."},
+        {"type": "p", "text": "Some children aren't noticed until preschool or school, when social demands increase. The DSM-5-TR recognizes that signs may not fully show until then [80]."},
+        {"type": "h", "text": "Social communication"},
+        {"type": "checklist", "items": ["Finds back-and-forth conversation hard, such as talking at length about their own topic or rarely starting conversations", "Uses or reads gestures, facial expressions, or tone of voice differently from peers", "Has trouble understanding figures of speech, like metaphors or sarcasm", "Has trouble joining play, or making and keeping friends", "Doesn't play pretend, or plays it the same way each time"]},
+        {"type": "h", "text": "Restricted or repetitive patterns"},
+        {"type": "checklist", "items": ["Needs routines and finds changes or transitions very hard", "Has interests that are unusually intense or narrow in focus", "Makes repeated movements or sounds", "Repeats lines from shows or other people", "Strongly avoids, or seeks out, certain sounds, textures, foods, or movement"]}
+      ],
+      "sources": [22, 65, 80]
+    },
+    {
+      "id": "3.3",
+      "title": "Teens (ages 13 to 17)",
+      "notDiagnostic": true,
+      "blocks": [
+        {"type": "p", "italic": true, "text": "For parents, educators, and teens themselves."},
+        {"type": "h", "text": "Social communication"},
+        {"type": "checklist", "items": ["Adjusting behavior to fit different social situations is hard", "Making or keeping friends is hard", "Copies other people's behavior or scripts conversations to fit in (masking)"]},
+        {"type": "h", "text": "Restricted or repetitive patterns"},
+        {"type": "checklist", "items": ["Unexpected changes cause strong distress", "Has intense, long-lasting interests", "Busy places like hallways or cafeterias are overwhelming", "Uses repeated movements (stimming) to calm down, sometimes hidden"]},
+        {"type": "p", "label": "Mental health matters.", "text": "Anxiety and depression are more common in autistic people than in the general population. A review of 96 studies estimated that about 20% of autistic people have an anxiety disorder and about 11% have depression [25]. If a teen talks about suicide or self-harm, call or text **988** (Suicide & Crisis Lifeline) [62]."}
+      ],
+      "sources": [4, 14, 25, 41, 62]
+    },
+    {
+      "id": "3.4",
+      "title": "Adults",
+      "notDiagnostic": true,
+      "blocks": [
+        {"type": "p", "italic": true, "text": "For adults wondering about themselves, or about someone close to them."},
+        {"type": "p", "text": "Some autistic people aren't identified until adulthood. UK clinical guidance suggests considering an assessment when an adult has at least one lasting difference in social interaction, social communication, *or* restricted or repetitive patterns, along with difficulties such as keeping a job or school place, starting or keeping relationships, or past contact with mental health services [26]."},
+        {"type": "p", "text": "In the US, clinicians may use structured tools as part of an adult assessment, such as the ADOS-2 Module 4, which is designed for verbally fluent adults [61], and the ADI-R, a structured interview with a parent or caregiver [67]."},
+        {"type": "h", "text": "Social communication"},
+        {"type": "checklist", "items": ["Back-and-forth conversation, or reading facial expressions, gestures, and tone of voice, doesn't come naturally", "Adjusting behavior to fit different social situations takes conscious effort", "Often misunderstood, or often misreads others", "Needs time alone to recover after socializing, especially with non-autistic people", "Close relationships are hard to start or keep"]},
+        {"type": "h", "text": "Restricted or repetitive patterns"},
+        {"type": "checklist", "items": ["Strong need for routine and predictability", "Deep, long-lasting interests", "Repeated movements that help with self-regulation (stimming)", "Sensitivity to noise, lights, clothing textures, or smells", "Unexpected changes cause major distress"]},
+        {"type": "p", "label": "Masking and burnout", "text": "(not diagnostic criteria, but common experiences)"},
+        {"type": "checklist", "items": ["Consciously copies expressions, rehearses conversations, or hides traits", "Has periods of deep exhaustion, loss of skills, and lower tolerance for sensory input after long periods of stress, often including masking (\"autistic burnout\") [27]"]},
+        {"type": "p", "text": "Masking means hiding autistic traits to fit in; researchers also call it camouflaging. Examples include holding back repetitive movements, forcing eye contact, and using rehearsed scripts in conversation, and autistic people often describe it as exhausting and stressful [97]. A review of 16 studies with more than 3,600 autistic people found that more masking went with more depression and anxiety [98]. Autistic burnout is a long period of deep exhaustion, when everyday tasks become much harder. A review of 48 studies linked it to sensory and social overload, masking, and stigma, and people described recovering through rest, time alone, a break from sensory input, and support from others [99], [100]."}
+      ],
+      "sources": [4, 12, 14, 26, 27, 61, 67, 70, 97, 98, 99, 100]
+    },
+    {
+      "id": "3.5",
+      "title": "Girls, women, and gender-diverse people",
+      "blocks": [
+        {"type": "p", "text": "Autism can be harder to spot in girls and women, so many are identified later or misdiagnosed [6]."},
+        {"type": "list", "ordered": false, "items": [{"text": "Diagnosis rates are about 3.4 boys to 1 girl [5], but a review of many studies suggests the true ratio is closer to 3 to 1 [6]."}, {"text": "Studies suggest girls and women may mask differently, for example by copying peers or hiding traits, which can make autism harder to see. Findings are mixed [97]."}, {"text": "Interests may be in topics such as animals, fictional characters, or psychology, so their intensity can be missed [57]."}, {"text": "Difficulties may be seen as shyness or anxiety instead, and many women are diagnosed as adults after earlier mental health diagnoses [57]."}]},
+        {"type": "p", "text": "A study of more than 600,000 people found that transgender and gender-diverse people were about 3 to 6 times more likely to be autistic than cisgender people [28]."}
+      ],
+      "sources": [5, 6, 28, 57, 97]
+    },
+    {
+      "id": "3.6",
+      "title": "Conditions that often occur with autism",
+      "blocks": [
+        {"type": "p", "text": "Many autistic people also have other conditions. An earlier diagnosis can delay autism being recognized: in one US study, children diagnosed with ADHD first were diagnosed with autism about 3 years later than other children [58]."},
+        {"type": "p", "text": "A 2019 review that combined 96 studies estimated how often autistic people also have these diagnoses [25]:"},
+        {"type": "list", "ordered": false, "items": [{"text": "ADHD: about 28%"}, {"text": "Anxiety disorders: about 20%"}, {"text": "Sleep-wake disorders: about 13%"}, {"text": "Depression: about 11%"}, {"text": "Obsessive-compulsive disorder: about 9%"}]},
+        {"type": "p", "text": "The CDC also lists epilepsy, digestive problems such as constipation, and unusual eating or sleeping patterns as common in autistic people [22]."}
+      ],
+      "sources": [22, 25, 58]
+    },
+    {
+      "id": "3.7",
+      "title": "Next steps",
+      "blocks": [
+        {"type": "h", "text": "If your child is under 3:"},
+        {"type": "list", "ordered": false, "items": [{"text": "Ask your child's doctor for an autism screening. The AAP recommends one at 18 and 24 months, and any time you have concerns [23]."}, {"text": "Contact your state's early intervention program (IDEA Part C). Parents can make a referral themselves, and the evaluation is free. A child doesn't need an autism diagnosis to get services [29]."}]},
+        {"type": "h", "text": "If your child is 3 or older:"},
+        {"type": "list", "ordered": false, "items": [{"text": "Ask your local public school district to evaluate your child for special education services under IDEA. Districts must find and evaluate children who may need services, including children enrolled by their parents in private schools in that district [63]."}, {"text": "Ask your child's doctor about a referral for a diagnostic evaluation [23]."}]},
+        {"type": "h", "text": "If you're an adult:"},
+        {"type": "list", "ordered": false, "items": [{"text": "Look for a clinician with experience assessing autism in adults [26]."}]},
+        {"type": "p", "label": "What to bring:", "text": "the list you copy from these checklists (tap Copy my list)."},
+        {"type": "p", "label": "About screening questionnaires:", "text": "doctors often use the M-CHAT-R/F for toddlers aged 16 to 30 months. You can find it on its official site [30]. This app doesn't include or score it, and a screening result is not a diagnosis."}
+      ],
+      "sources": [23, 26, 29, 30, 63],
+      "related": ["13.0"]
+    }
+  ]
+}

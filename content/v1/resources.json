@@ -1,0 +1,87 @@
+{
+  "_readme": "Section 13: where to get help. US resources, one short descriptor each. Source text: Resources screen draft doc (https://claude.ai/artifact/FQJhNnXpnb6v4ECJie9Rt4), approved by Max Dec 17 2026. Same format as the other topic files. 'reviewed' (optional, YYYY-MM): month the time-sensitive facts on this screen were last checked; shown to the user.",
+  "id": "resources",
+  "title": "Where to get help",
+  "summary": "US crisis lines, evaluations, legal rights, work and benefits, and autistic-led groups.",
+  "screens": [
+    {
+      "id": "13.0",
+      "title": "Where to get help",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "These are US organizations and services. This app isn't connected to any of them, and listing one isn't an endorsement of everything it does. Services and phone numbers can change, so check each site."
+        },
+        {"type": "h", "text": "If you're in crisis"},
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {"label": "988 Suicide & Crisis Lifeline.", "text": "Call or text 988, any time, for free, confidential crisis support [62]."},
+            {"label": "Crisis Text Line.", "text": "Text HOME to 741741 to reach a trained volunteer crisis counselor, 24/7 [177]."},
+            {"label": "The Trevor Project.", "text": "24/7 crisis support for LGBTQ+ young people by phone (1-866-488-7386), text (START to 678-678) or chat [176]."}
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "disagreement",
+          "label": "A federal change:",
+          "text": "in July 2025, the federal government ended 988's separate option for LGBTQ+ young people [178]. The Trevor Project still runs its own line."
+        },
+        {"type": "h", "text": "Getting evaluated"},
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {"label": "Your child's doctor.", "text": "The AAP recommends autism screening at 18 and 24 months, and any time a parent has concerns [23]."},
+            {"label": "Your state's early intervention program (under age 3).", "text": "Free evaluations for babies and toddlers. Parents can make the referral themselves [29]."},
+            {"label": "Your local public school district (age 3 and up).", "text": "You can ask in writing for a special education evaluation [138]."},
+            {"label": "University Centers for Excellence in Developmental Disabilities (UCEDDs).", "text": "University-based disability centers, at least one in every state and territory. Some run clinics, so ask yours what it offers [182]."},
+            {"label": "ASHA ProFind.", "text": "A directory of certified speech-language pathologists, including those who work with AAC (alternative and augmentative communication) [183]."}
+          ]
+        },
+        {"type": "h", "text": "School and legal rights"},
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {"label": "Parent Training and Information Centers.", "text": "Nearly 100 US-funded centers that help families of children and youth with disabilities, birth to age 26, take part in school and services. Find yours on the Center for Parent Information and Resources site [180]."},
+            {"label": "Protection and Advocacy agencies (P&As).", "text": "One in every state and territory. These federally funded legal advocates protect the rights of people with disabilities [181]."},
+            {"label": "ADA.gov.", "text": "The US Justice Department's site that explains the Americans with Disabilities Act, the law that bans disability discrimination in many areas of public life [184]."}
+          ]
+        },
+        {"type": "h", "text": "Work and benefits"},
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {"label": "Job Accommodation Network (JAN).", "text": "Free, expert and confidential guidance on workplace accommodations, for workers and employers [162]."},
+            {"label": "EEOC.", "text": "The federal agency that enforces the ADA at work, including your right to ask for accommodations [161]."},
+            {"label": "Social Security (SSDI and SSI).", "text": "Disability benefits, explained on USA.gov [165]."},
+            {"label": "Vocational Rehabilitation (VR).", "text": "State job programs for people with disabilities [166]."}
+          ]
+        },
+        {"type": "h", "text": "Autistic-led community"},
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {"label": "Autistic Self Advocacy Network (ASAN).", "text": "A national nonprofit run by and for autistic people that works on disability rights and policy [169]."},
+            {"label": "Autistic Women & Nonbinary Network (AWN).", "text": "Community support and resources for autistic women, girls, nonbinary and trans people, and people of other marginalized genders [179]."},
+            {"label": "AASPIRE.", "text": "A research partnership where autistic and non-autistic researchers work together. It makes the AASPIRE Healthcare Toolkit for autistic adults and their doctors [109]."}
+          ]
+        },
+        {"type": "h", "text": "Books"},
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {"label": "Welcome to the Autistic Community (ASAN, 2020).", "text": "A plain-language book written by autistic people about autistic identity, history, community and rights. It's for autistic people, people who think they might be autistic, and anyone who wants to understand them. Free chapters online [185]."}
+          ]
+        }
+      ],
+      "sources": [23, 29, 62, 109, 138, 161, 162, 165, 166, 169, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185],
+      "reviewed": "2026-12"
+    }
+  ]
+}

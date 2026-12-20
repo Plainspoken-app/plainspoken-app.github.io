@@ -1,0 +1,373 @@
+{
+  "_readme": "Section 9: for educators. Same format as for_providers.json. Source text: App content drafts doc, Section 9, approved by Max Dec 16 2026. 'reviewed' (optional, YYYY-MM): month the time-sensitive facts on this screen were last checked; shown to the user.",
+  "id": "for-educators",
+  "title": "For educators",
+  "summary": "Supporting autistic students: school plans, classroom supports, sensory needs, meltdowns and bullying.",
+  "screens": [
+    {
+      "id": "9.0",
+      "title": "Autistic students in your classroom",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In 2022, about 1 in 31 eight-year-olds in the US was identified as autistic [5]. In the 2022-23 school year, 7.5 million students ages 3 to 21 got special education under IDEA, the federal special education law. Autism was the main disability for 13% of them [136]."
+        },
+        {
+          "type": "p",
+          "text": "This section covers your role, school plans, classroom supports, sensory needs, communication, meltdowns, bullying, and working with families. It's educational. It doesn't replace your school's policies or a student's plan."
+        },
+        {
+          "type": "p",
+          "label": "What students say.",
+          "text": "A review of 33 studies, mostly from the UK and Ireland, of autistic secondary students' own accounts found that school often felt noisy and chaotic, and many students didn't feel they belonged. Students valued teachers who understood their needs, showed interest in them, and kept high expectations [133]."
+        }
+      ],
+      "sources": [
+        5,
+        133,
+        136
+      ]
+    },
+    {
+      "id": "9.1",
+      "title": "What teachers can and can't do",
+      "blocks": [
+        {
+          "type": "p",
+          "label": "You can't diagnose.",
+          "text": "Clinicians diagnose autism using the DSM-5-TR [80]. A school evaluation is different. It decides whether a student qualifies for special education, using IDEA's own definition of autism. That definition requires that autism affect the student's educational performance [137]. A medical diagnosis doesn't automatically qualify a student for services under Section 504 either [142]."
+        },
+        {
+          "type": "p",
+          "label": "What you can do.",
+          "text": "Write down specifics: what you saw, when, and what helped. Share them with the family and your school's student support or evaluation team. Describe what you've seen, not a suspected diagnosis."
+        },
+        {
+          "type": "p",
+          "label": "How evaluations start.",
+          "text": "A parent or the school can ask for an initial special education evaluation. It must be finished within 60 days of the parent's consent, or within the state's own timeline [138]. Schools must also find and evaluate children who may need services, which is called Child Find [63]."
+        }
+      ],
+      "sources": [
+        63,
+        80,
+        137,
+        138,
+        142
+      ],
+      "related": [
+        "3.7"
+      ]
+    },
+    {
+      "id": "9.2",
+      "title": "IEPs and 504 plans, in plain words",
+      "blocks": [
+        {
+          "type": "p",
+          "label": "IEP (Individualized Education Program).",
+          "text": "This is a written plan under IDEA. It lists the student's current performance, measurable yearly goals, how progress will be reported to the family, and the services, supports and testing accommodations the student will get [139]. Planning for life after high school must start by the first IEP in effect when the student turns 16 [139]."
+        },
+        {
+          "type": "p",
+          "label": "Who is on the IEP team.",
+          "text": "The parents, at least one general education teacher if the student is or may be in general education, a special education teacher, a district representative, someone who can explain evaluation results, and the student when appropriate [140]."
+        },
+        {
+          "type": "p",
+          "label": "504 plan.",
+          "text": "Section 504 is a civil rights law, not a funding law. It covers students with a physical or mental impairment that substantially limits a major life activity, such as learning [142]."
+        },
+        {
+          "type": "p",
+          "label": "Your part.",
+          "text": "The school must give each teacher who works with the student access to the IEP. It must also tell you what you're responsible for and which accommodations, changes and supports you must provide [141]."
+        },
+        {
+          "type": "p",
+          "label": "Federal changes in 2026.",
+          "text": "In June 2026, the administration announced it would move much of the Education Department's special education office to the Department of Health and Human Services, and much of its civil rights office to the Justice Department. Officials said legal responsibility stays with the Education Department. The announcement didn't change the IDEA law itself [143]."
+        }
+      ],
+      "sources": [
+        139,
+        140,
+        141,
+        142,
+        143
+      ],
+      "reviewed": "2026-12"
+    },
+    {
+      "id": "9.3",
+      "title": "Classroom supports with research behind them",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The largest US review of teaching practices for autistic children and youth looked at 972 studies from 1990 to 2017. It named 28 practices with enough evidence to count as evidence-based [75]. Ones that fit easily into a classroom include:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "label": "Visual supports,",
+              "text": "such as picture schedules, written steps and visual cues [75]. A separate review of 95 studies found strong evidence for visual supports in preventing distress [85]."
+            },
+            {
+              "label": "Peer-based instruction,",
+              "text": "where classmates learn how to include and support an autistic student [75]."
+            },
+            {
+              "label": "Video modeling,",
+              "text": "showing a video of a skill before the student tries it [75]."
+            },
+            {
+              "label": "Technology-aided instruction,",
+              "text": "such as tablets and apps [75]."
+            },
+            {
+              "label": "Self-management,",
+              "text": "where students track their own goals [75]."
+            },
+            {
+              "text": "**Exercise and movement** [75]."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "A review of 20 small studies found that building a student's strong interests into lessons was linked to gains in learning, social engagement, or both [76]. A review of 108 qualitative studies found that visual supports, structure and timetables helped autistic students learn [134]."
+        },
+        {
+          "type": "p",
+          "label": "Limits of the evidence.",
+          "text": "In the 28-practice review, 83% of studies followed small numbers of students one at a time, most sessions were one-on-one with research staff rather than in real classrooms, and 84% of participants were male [75]. Several of the 28 practices, such as discrete trial training, reinforcement and extinction, are behavioral techniques, and how they're used with autistic people is debated."
+        }
+      ],
+      "sources": [
+        75,
+        76,
+        85,
+        134
+      ],
+      "related": [
+        "5.5"
+      ]
+    },
+    {
+      "id": "9.4",
+      "title": "A sensory-friendly classroom",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Differences in how people respond to sound, light, touch and other senses are part of the DSM-5-TR criteria for autism [80]. A 2019 review that combined 55 studies found large sensory differences between autistic and non-autistic groups [31]. A review of 67 studies found that about 41% of autistic people currently have reduced tolerance for sound [32]."
+        },
+        {
+          "type": "p",
+          "text": "Autistic secondary students described school as crowded, chaotic and noisy, and noise made it harder to concentrate. One student skipped eating all day to avoid the crowded cafeteria [133]."
+        },
+        {
+          "type": "p",
+          "label": "What helps.",
+          "text": "Warn before loud events like fire drills, offer a quiet space, dim or change lighting, and allow breaks. Autistic adults report using adaptations like these [33], [34]. In a small study of 6 children with sound sensitivity, headphones lowered physical signs of stress [36]. Autistic adults describe stimming as calming [41], so let students stim when it isn't harmful."
+        }
+      ],
+      "sources": [
+        31,
+        32,
+        33,
+        34,
+        36,
+        41,
+        80,
+        133
+      ],
+      "related": [
+        "4.6",
+        "5.1"
+      ]
+    },
+    {
+      "id": "9.5",
+      "title": "Communication and AAC in class",
+      "blocks": [
+        {
+          "type": "p",
+          "label": "Speech isn't the same as understanding.",
+          "text": "Some autistic students speak little or not at all, and how much a student says doesn't show how much they understand [56]. AAC (augmentative and alternative communication), such as tablets, letter boards or picture systems, is real communication [54]."
+        },
+        {
+          "type": "p",
+          "label": "AAC doesn't hold back speech.",
+          "text": "Two reviews found that no one's speech got worse after AAC, and most people's speech grew a little. The studies were small [122], [123]."
+        },
+        {
+          "type": "p",
+          "label": "Say what you mean.",
+          "text": "On average, autistic people find figurative language, like metaphors, harder to interpret, though the difference is tied to overall language skills [65]. Plain, literal instructions are clearer."
+        },
+        {
+          "type": "p",
+          "label": "Give time to answer.",
+          "text": "Across 44 studies, autistic groups responded more slowly on average on timed tasks [66]. Those were button-press tasks, not conversation, so wait time is a reasonable inference rather than a tested strategy."
+        },
+        {
+          "type": "p",
+          "label": "Don't require eye contact.",
+          "text": "In first-hand accounts, many autistic people described eye contact as causing anxiety, discomfort or sensory overload, and some said it made listening harder [42]."
+        },
+        {
+          "type": "p",
+          "label": "Under stress, speech can drop.",
+          "text": "During distress, many autistic people become less able to speak [79]. Offer pictures, writing or AAC then."
+        }
+      ],
+      "sources": [
+        42,
+        54,
+        56,
+        65,
+        66,
+        79,
+        122,
+        123
+      ],
+      "related": [
+        "5.2"
+      ]
+    },
+    {
+      "id": "9.6",
+      "title": "Meltdowns at school, and why to avoid restraint and seclusion",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A meltdown is a response to overwhelm, described by autistic people as complete overwhelm and loss of control [79]. Triggers such as noise, social demands, information overload and unexpected change often build up over time [43]."
+        },
+        {
+          "type": "p",
+          "label": "Before.",
+          "text": "A review of 95 studies recommends easing known stressors ahead of time and found strong evidence for visual supports [85]. Warn about changes to the schedule."
+        },
+        {
+          "type": "p",
+          "label": "During.",
+          "text": "Lower noise and light, use fewer words, keep demands low, and help the student get to a quieter place. This advice comes from autistic people's accounts, not from trials [79]."
+        },
+        {
+          "type": "p",
+          "label": "Restraint and seclusion.",
+          "text": "Restraint means holding a student so they can't move. Seclusion means shutting a student alone in a room they can't leave. The US Department of Education says these should be used only when a student's behavior poses imminent danger of serious physical harm. It says there's no evidence they reduce problem behavior, and they can have very serious consequences, including death [96]."
+        },
+        {
+          "type": "p",
+          "label": "Who it happens to.",
+          "text": "In the 2020-21 school year, students served under IDEA were 14% of US students but 81% of students who were physically restrained and 75% of students who were secluded [135]. Follow your state's rules and your school's policy."
+        }
+      ],
+      "sources": [
+        43,
+        79,
+        85,
+        96,
+        135
+      ],
+      "related": [
+        "5.3"
+      ]
+    },
+    {
+      "id": "9.7",
+      "title": "Bullying, friendships, and belonging",
+      "blocks": [
+        {
+          "type": "p",
+          "label": "Bullying is common.",
+          "text": "A review of 17 studies found that about 44% of autistic youth had been bullied at school. Their risk was higher than that of non-autistic peers, especially for verbal bullying [132]."
+        },
+        {
+          "type": "p",
+          "label": "Belonging.",
+          "text": "In a review of 33 studies, autistic secondary students often described bullying, trouble making friends, and not feeling they belonged. Some autistic girls hid their differences to fit in or avoid bullying, which the authors link to anxiety and depression [133]."
+        },
+        {
+          "type": "p",
+          "label": "Social difficulty goes both ways.",
+          "text": "The \"double empathy problem\" is the idea that autistic and non-autistic people can misread each other [12]. In the largest test so far, autistic, non-autistic and mixed groups passed information along equally well [119]."
+        },
+        {
+          "type": "p",
+          "label": "What may help.",
+          "text": "Peer-based instruction is one of the 28 evidence-based practices [75]. A review of 13 studies found that programs that teach classmates about autism and include contact with autistic peers improved attitudes, though the size of the effect is unclear [144]."
+        }
+      ],
+      "sources": [
+        12,
+        75,
+        119,
+        132,
+        133,
+        144
+      ],
+      "related": [
+        "3.4"
+      ]
+    },
+    {
+      "id": "9.8",
+      "title": "Working with the student and the family",
+      "blocks": [
+        {
+          "type": "p",
+          "label": "Families are part of the team.",
+          "text": "Parents are required members of the IEP team [140]. In a review of 108 studies on including autistic students, the parent-teacher relationship came up as crucial [134]."
+        },
+        {
+          "type": "p",
+          "label": "Ask the student.",
+          "text": "Only 12 of those 108 studies centered on autistic students' own views [134]. The student should join IEP meetings when appropriate, and must be invited when the team plans for life after high school. If the student doesn't come, the team must still consider their preferences and interests [140]."
+        },
+        {
+          "type": "p",
+          "label": "Know your students.",
+          "text": "Students valued teachers who understood their needs, took an interest in them, and kept high expectations [133]. Building in a student's strong interests may help learning [76]."
+        },
+        {
+          "type": "p",
+          "label": "Training helps.",
+          "text": "Limited autism knowledge among staff was the most common barrier to inclusion, found in 31 studies, and teachers' attitudes improved after autism training [134]."
+        }
+      ],
+      "sources": [
+        76,
+        133,
+        134,
+        140
+      ]
+    },
+    {
+      "id": "9.9",
+      "title": "Quick checklist for educators",
+      "blocks": [
+        {
+          "type": "checklist",
+          "items": [
+            "Describe what you see; refer, don't diagnose",
+            "Read each student's IEP or 504 plan and know your part",
+            "Use visual schedules and supports",
+            "Warn before loud events and offer a quiet space",
+            "Say things plainly and give time to answer",
+            "Accept AAC as real communication",
+            "Don't require eye contact or stop harmless stims",
+            "Ease known stressors before they build up",
+            "Use restraint or seclusion only for imminent danger of serious harm",
+            "Watch for bullying and help students belong",
+            "Ask the student and the family what helps"
+          ]
+        }
+      ],
+      "sources": []
+    }
+  ]
+}

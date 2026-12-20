@@ -1,0 +1,6 @@
+{
+  "_readme": "\"What changed\" on the About tab: corrections and updates, newest first. One entry per change: date (YYYY-MM-DD), screen (screen id such as \"1.1\", or a link id such as \"video:v7\"), the screen's title, and one plain sentence saying what changed. Add an entry with every content fix that reaches readers.",
+  "entries": [
+    {"date": "2026-12-20", "screen": "1.1", "title": "A different way of experiencing the world", "text": "Removed a note that presented autism being lifelong as the author's view; it is the medical and research consensus, now cited to the World Health Organization."}
+  ]
+}

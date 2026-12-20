@@ -1,0 +1,184 @@
+{
+ "_readme": "Section 7: Terms you'll hear online screens, copied word for word from the App content drafts doc (Dec 14 2026; PDA/RSD screens 7.1a-7.2b added Dec 19 2026). Inline **bold** and *italic* marks are rendered by the app. 'related' lists screen or card ids shown as tappable See also links.",
+ "id": "online-terms",
+ "title": "Terms you'll hear online",
+ "summary": "PDA and RSD: what the research says about popular terms that are not diagnoses.",
+ "screens": [
+  {
+   "id": "7.1",
+   "title": "PDA (pathological or \"persistent\" demand avoidance)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "PDA describes a pattern of strongly avoiding everyday requests and expectations, sometimes even things the person wants to do. It is not a diagnosis in the DSM-5-TR or ICD-11 [86]. Most studies come from the UK and rely on parent reports, and the screening tools haven't been fully validated. So researchers haven't agreed on whether PDA is its own profile of autism or a pattern explained by other factors [86], [87]. Studies link demand avoidance to anxiety, autistic traits, and difficulty tolerating uncertainty [88], [89]. A clinician can assess for autism, anxiety, and related conditions, which are recognized diagnoses."
+    }
+   ],
+   "sources": [
+    86,
+    87,
+    88,
+    89
+   ],
+   "related": [
+    "7.1a",
+    "7.1b"
+   ]
+  },
+  {
+   "id": "7.1a",
+   "title": "Why researchers disagree about PDA",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "There is no solid evidence yet that PDA is a separate condition or a stable subtype of autism. A 2021 review of 13 studies came to that conclusion and found that almost all of them relied on parent reports [87]."
+    },
+    {
+     "type": "p",
+     "text": "Demand avoidance is not limited to autism. In a 2026 survey of 707 parents, most of them in the US, whose children were thought to have a PDA profile, 56% of the children had an autism diagnosis, 45% had ADHD and 38% had generalized anxiety disorder [186]."
+    },
+    {
+     "type": "p",
+     "text": "Anxiety is the strongest lead so far. In two UK studies of adults, anxiety and autistic traits both predicted demand avoidance. In one study anxiety mattered more, and in the other the two mattered about equally [88]. In children, difficulty tolerating uncertainty and anxiety helped explain demand avoidance [89]."
+    }
+   ],
+   "sources": [
+    86,
+    87,
+    88,
+    89,
+    186
+   ],
+   "related": [
+    "7.1",
+    "7.1b"
+   ]
+  },
+  {
+   "id": "7.1b",
+   "title": "What may help with demand avoidance",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "The research on support is thin. The 2021 review found no studies of treatment [87]. Since then, one US pilot of a parent program (76 parents) reported less parent stress and less demand avoidance. It had no comparison group, so it can't show that the program caused the change [188]."
+    },
+    {
+     "type": "p",
+     "text": "In interviews with 21 UK parents, these helped: lowering or rephrasing demands, giving the child more sense of control, and adjusting the sensory environment. Standard approaches such as reward charts often backfired [187]. These are parents' reports, not tested results."
+    },
+    {
+     "type": "p",
+     "text": "Because anxiety is closely tied to demand avoidance [88], [89], it makes sense to check for anxiety, which has treatments with some evidence behind them. In a review of 19 trials, CBT adapted for autistic children and teens reduced anxiety, though benefits were smaller by parent and self-report [115]. For autistic adults, the evidence for adapted therapy is low certainty [159]."
+    }
+   ],
+   "sources": [
+    87,
+    88,
+    89,
+    115,
+    159,
+    187,
+    188
+   ],
+   "related": [
+    "7.1",
+    "7.1a"
+   ]
+  },
+  {
+   "id": "7.2",
+   "title": "RSD (rejection sensitive dysphoria)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "RSD is a popular term for intense emotional pain after real or perceived rejection or criticism. It is not a diagnosis in the DSM-5-TR [80]. Research on RSD itself is limited to small interview studies, such as one with 5 university students with ADHD [90] and one with 19 autistic adults [191]. Research on related ideas is stronger: many adults with ADHD have significant trouble regulating emotions [91], and some studies find stronger reactions to rejection in people with more ADHD or autistic traits [92], [93]."
+    }
+   ],
+   "sources": [
+    80,
+    90,
+    91,
+    92,
+    93,
+    191
+   ],
+   "related": [
+    "7.2a",
+    "7.2b"
+   ]
+  },
+  {
+   "id": "7.2a",
+   "title": "Rejection sensitivity: what the research does show",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Researchers use the term *rejection sensitivity*. US psychologists described it in 1996 as anxiously expecting rejection, quickly seeing it in unclear situations, and reacting strongly [189]. The most quoted definition of RSD comes from a magazine article, not a research study [90]."
+    },
+    {
+     "type": "p",
+     "text": "A review of 75 studies found that higher rejection sensitivity goes with more depression, anxiety and loneliness. The links were moderate, and these studies show links, not causes [190]."
+    },
+    {
+     "type": "p",
+     "text": "In a US study, parents rated about half of autistic youth (53%) as having clinically high emotional reactivity, compared with about 14% of youth in a national sample [192]. Adults with ADHD also have much more trouble regulating emotions than other adults [91]."
+    },
+    {
+     "type": "p",
+     "text": "Rejection is often real. About 44% of autistic youth have been bullied at school [132]. Autistic adults in one interview study linked their sensitivity to lifelong rejection, and described it as overwhelming, exhausting and sometimes physically painful [191]."
+    }
+   ],
+   "sources": [
+    90,
+    91,
+    132,
+    189,
+    190,
+    191,
+    192
+   ],
+   "related": [
+    "7.2",
+    "7.2b"
+   ]
+  },
+  {
+   "id": "7.2b",
+   "title": "What may help with rejection sensitivity",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "The evidence on what helps comes from related research, not from studies of RSD itself."
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      {
+       "label": "ADHD medicine.",
+       "text": "In a review of 21 trials, ADHD medicines improved emotion regulation in adults with ADHD, with small to moderate effects [193]. Ask the prescriber."
+      },
+      {
+       "label": "Emotion regulation skills.",
+       "text": "For autistic children and teens, emotion regulation training and CBT-based strategies had some of the strongest evidence in a review of 95 studies [85]. For autistic adults, adapted CBT lowered anxiety or depression, but the evidence is low certainty [159]."
+      },
+      {
+       "label": "Understanding from others.",
+       "text": "Students with ADHD said reassurance and understanding from others eased their distress [90]. Autistic adults said therapy and other coping strategies had mixed success [191]. These are small interview studies."
+      }
+     ]
+    }
+   ],
+   "sources": [
+    85,
+    90,
+    159,
+    191,
+    193
+   ],
+   "related": [
+    "7.2",
+    "7.2a"
+   ]
+  }
+ ]
+}

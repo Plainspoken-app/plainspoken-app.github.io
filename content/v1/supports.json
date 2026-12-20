@@ -1,0 +1,101 @@
+{
+  "_readme": "Section 5: Supports, do's and don'ts screens, copied word for word from the App content drafts doc (Dec 14 2026). Inline **bold** and *italic* marks are rendered by the app. 'related' lists screen or card ids shown as tappable See also links. 'reviewed' (optional, YYYY-MM): month the time-sensitive facts on this screen were last checked; shown to the user.",
+  "id": "supports",
+  "title": "Supports, do's and don'ts",
+  "summary": "Communication, stimming, eye contact, meltdowns, therapies, and the ABA debate.",
+  "screens": [
+    {
+      "id": "5.0",
+      "title": "Communication",
+      "blocks": [
+        {"type": "list", "ordered": false, "items": [{"label": "Do treat AAC as real communication.", "text": "AAC (augmentative and alternative communication) means any way of communicating besides talking. \"Augmentative\" means adding to speech, and \"alternative\" means used instead of speech. It ranges from gestures, writing, and pointing to pictures or letters, to tablet apps and devices that speak aloud [54]. The American Speech-Language-Hearing Association (ASHA) says AAC can increase independent communication and often supports the development of speech [40]."}, {"label": "Don't assume AAC will stop speech from developing.", "text": "ASHA calls this a misconception [40]. Some people use both speech and AAC."}, {"label": "Don't discourage echolalia", "text": "(repeating words or phrases). ASHA says it can help autistic people communicate, understand language, or manage stress [40]."}, {"label": "Do say what you mean.", "text": "A review of 41 studies found autistic groups had more difficulty understanding figurative language, like metaphors, than same-age peers. The difference mostly disappeared when groups were matched on language skills, so it's tied to overall language ability [65]."}, {"label": "Do allow time to respond.", "text": "Across 44 studies, autistic groups responded more slowly on average on timed tasks [66]. Those studies used button-press tasks, not conversation, so this is a reasonable inference rather than a direct test."}]}
+      ],
+      "sources": [40, 54, 65, 66]
+    },
+    {
+      "id": "5.1",
+      "title": "Stimming",
+      "blocks": [
+        {"type": "p", "text": "Stimming means repeated movements or sounds, like rocking, hand-flapping, or humming."},
+        {"type": "list", "ordered": false, "items": [{"label": "Do allow harmless stims.", "text": "In interviews, autistic adults described stimming as a way to calm down and handle overwhelming input or strong emotions [41]."}, {"label": "Don't make someone stop a harmless stim.", "text": "Adults said holding stims in took effort, and being told to stop made them feel ashamed [41]."}, {"label": "Stims that cause injury are different.", "text": "Participants said stims that hurt them weren't helpful, and they tried to stop them. The researchers recommend focusing only on stims that cause harm [41]."}]}
+      ],
+      "sources": [41]
+    },
+    {
+      "id": "5.2",
+      "title": "Eye contact",
+      "blocks": [
+        {"type": "list", "ordered": false, "items": [{"label": "Don't require eye contact.", "text": "In first-hand accounts from 364 people with self-reported autism, many described eye contact as causing anxiety, physical discomfort, or sensory overload, and some said it made it harder to listen [42]."}, {"label": "Do know that looking away can mean someone is paying attention,", "text": "not ignoring you [42]."}]},
+        {"type": "p", "italic": true, "text": "Caveat: the study used online posts and self-reported diagnoses, and the authors note the sample likely overrepresents people who find eye contact distressing [42]."}
+      ],
+      "sources": [42]
+    },
+    {
+      "id": "5.3",
+      "title": "Meltdowns",
+      "blocks": [
+        {"type": "p", "text": "A meltdown is a response to overwhelm. Autistic people describe it as a state of complete overwhelm and loss of control [79]. In a study of 32 autistic adults, people described meltdowns as a loss of control with intense emotion and \"foggy\" thinking. Common triggers were sensory input, emotional stress, social demands, information overload, and unexpected change, often building up over time [43]."},
+        {"type": "p", "text": "During distress, many people become less able to speak (7 of 18 studies in one review). A calmer, quieter space, a calm and supportive person, fewer words, and offering choices, pictures, or a communication device can make communicating easier [79]. A review of 95 studies recommends easing known stressors ahead of time and found strong evidence for visual supports [85]. During a meltdown, lower noise and light, keep demands low, and help the person get to a quieter place. This advice comes from autistic people's accounts and clinical guidelines, not from trials [79], [94]. Don't pile on questions or instructions [79]. Physical restraint is only for preventing serious harm, as a last resort [95], [96]."},
+        {"type": "list", "ordered": false, "items": [{"label": "Do learn the early warning signs and triggers", "text": "[43]."}, {"label": "Do provide a safe, quiet space and stay calm and supportive", "text": "[43]."}, {"label": "Don't focus only on stopping the behavior.", "text": "Address the overwhelm behind it [43]."}]},
+        {"type": "p", "text": "See Section 4 for sensory supports."}
+      ],
+      "sources": [43, 79, 85, 94, 95, 96],
+      "related": ["4.6"]
+    },
+    {
+      "id": "5.4",
+      "title": "Therapies and supports, an overview",
+      "blocks": [
+        {"type": "p", "text": "There's no single right approach. Here is what the research says about common options for young children:"},
+        {"type": "list", "ordered": false, "items": [{"label": "Speech-language therapy and AAC:", "text": "supports communication in whatever form works for the person [40]."}, {"label": "Naturalistic developmental behavioral interventions (NDBIs),", "text": "such as JASPER or the Early Start Denver Model: play-based and child-led, using behavioral techniques in everyday routines. A review of 27 studies found positive effects on social communication, language, and play, but not on autism traits themselves. Study quality limits confidence [44]."}, {"label": "Developmental, play-based approaches:", "text": "newer randomized trials suggest child-led play approaches can support early social communication [46]."}, {"label": "Occupational therapy and sensory approaches:", "text": "see screen 4.6."}]},
+        {"type": "p", "text": "A large review of 149 study reports (Project AIM) found that results look much more positive when weaker study designs are included, and smaller when limited to randomized trials [45]. Its lead researcher has said the picture is \"not so rosy\" and some interventions have been \"oversold\" [46]. Across studies, more hours of therapy weren't linked to better outcomes once study quality was taken into account [46]."}
+      ],
+      "sources": [40, 44, 45, 46],
+      "related": ["4.6"]
+    },
+    {
+      "id": "5.5",
+      "title": "ABA, the debate",
+      "blocks": [
+        {"type": "p", "text": "Applied behavior analysis (ABA) uses learning principles, such as rewarding a behavior, to teach skills and change behavior. It is one of the most commonly offered autism therapies in the US, and the AAP's 2020 guidance describes early intervention that often includes it [23]. It is also the subject of strong disagreement. Here is the evidence on both sides, so you can decide."},
+        {"type": "h", "text": "What supporters point to"},
+        {"type": "list", "ordered": false, "items": [{"text": "A Cochrane review found weak evidence that early intensive behavioral intervention may improve adaptive behavior, IQ, and language for some young children. The evidence was rated low quality, based on 5 small studies [47]."}, {"text": "In Project AIM, behavioral interventions had one of the larger average effects on social communication when all study types were included [45]."}, {"text": "Behavior analysts argue that modern ABA has changed: no shock or physical punishment, intensity set for each child instead of a default 40 hours a week, and more natural, play-based teaching [49]."}, {"text": "The National Clearinghouse on Autism Evidence and Practice rates several techniques used in ABA, such as discrete trial training, reinforcement, and extinction, as evidence-based. Its standard can be met by a few small single-case studies [75]."}]},
+        {"type": "h", "text": "What critics point to"},
+        {"type": "list", "ordered": false, "items": [{"text": "Intensive ABA has been studied mostly without randomized trials. Only a few small randomized trials exist, with mixed results [46], [47]."}, {"text": "Harms are rarely measured. Only 11 of 150 autism intervention studies (about 7%) mentioned adverse events at all [48]."}, {"text": "Many autistic adults object to goals that aim to make a person look less autistic, such as stopping harmless stims or requiring eye contact (see screens 5.1 and 5.2). Even some behavior analysts acknowledge that autistic people are often left out of choosing goals [49]."}, {"text": "A 2018 survey reported that 46% of people exposed to ABA had signs of post-traumatic stress [50]. The study has serious limitations: no control group, unverified diagnoses, a survey that hadn't been validated, and many answers given by caregivers on someone else's behalf [51]. It can't show whether ABA causes trauma. Independent, long-term studies are still needed [49]."}]},
+        {"type": "p", "label": "Where both sides agree:", "text": "autistic people should help choose their goals, harms should be tracked, and quality of life should be measured, not just behavior [48], [49]."}
+      ],
+      "sources": [23, 41, 42, 45, 46, 47, 48, 49, 50, 51, 75],
+      "related": ["5.1", "5.2", "5.6"]
+    },
+    {
+      "id": "5.6",
+      "title": "Questions to ask any provider",
+      "blocks": [
+        {"type": "p", "text": "These apply to any therapy, including ABA. They come from the concerns and recommendations above."},
+        {"type": "checklist", "items": ["Who chooses the goals? How is my child (or the autistic person) involved? [49]", "Do you try to reduce stimming? Which stims, and why? [41]", "Do you require eye contact? [42]", "How do you measure whether my child is happy and comfortable, not just whether a behavior changed? [49]", "Do you ever use punishment or withhold attention or rewards on purpose? When? [49]", "How do you decide how many hours to recommend, and how often is that reviewed? [46], [49]", "How do you watch for and record side effects or distress? [48]", "Can I watch sessions?"]}
+      ],
+      "sources": [41, 42, 46, 48, 49],
+      "related": ["5.5"]
+    },
+    {
+      "id": "5.7",
+      "title": "Treatments to be cautious about",
+      "blocks": [
+        {"type": "p", "label": "Where official sources disagree: leucovorin.", "text": "In September 2025, FDA leadership announced moves to make leucovorin (folinic acid) available to children with autism and said hundreds of thousands of children could benefit [52]. In March 2026, the FDA approved it only for a very rare genetic condition affecting about 1 in a million people, not for autism. The FDA said the strongest evidence supported use only in that condition, and one study backing autism use had been retracted [52], [53]. The FDA found little evidence that it helps autism, and the AAP says larger, well-designed trials are needed [52]."},
+        {"type": "p", "text": "Ask your child's doctor before starting any medication or supplement."}
+      ],
+      "sources": [52, 53],
+      "reviewed": "2026-12"
+    },
+    {
+      "id": "5.8",
+      "title": "Scenario cards (interactive)",
+      "blocks": [
+        {"type": "scenario", "label": "Scenario 1:", "prompt": "Your child flaps their hands while watching a favorite show. A relative says, \"Make them stop, people will stare.\" What would you do?", "options": ["A. Ask the child to stop", "B. Let them keep going, since it isn't hurting anyone", "C. Give them a toy to hold instead"], "answer": "B. Harmless stims often help with self-regulation, and suppressing them can increase stress [41]."},
+        {"type": "scenario", "label": "Scenario 2:", "prompt": "Your coworker looks at the table while you explain a project. Are they ignoring you?", "options": ["A. Yes, they're being rude", "B. Not necessarily. Some autistic people listen better without eye contact"], "answer": "B [42]."},
+        {"type": "scenario", "label": "Scenario 3:", "prompt": "A child in a noisy store starts screaming and dropping to the floor. What helps most?", "options": ["A. Firmly tell them to stop", "B. Move to a quieter space if possible and stay calm", "C. Offer a reward if they stop"], "answer": "B. Meltdowns are responses to overwhelm, so reducing input and staying supportive helps [43]."}
+      ],
+      "sources": [41, 42, 43]
+    }
+  ]
+}

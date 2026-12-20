@@ -1,0 +1,115 @@
+{
+  "_readme": "Screen 4.7 sensory overload simulation. Scene start/end times are written by tool/make_sensory_sim.py from the narration lengths; run it after changing a caption. 'narrated': false scenes have no voice; their caption describes the sounds. 'layers' names the sounds that start in that scene. Source text: App content drafts doc, Screen 4.7, approved by Max Dec 16 2026.",
+  "id": "sim",
+  "title": "Sensory overload simulation",
+  "warning": "This clip plays everyday sounds that build up until they get loud and busy, and the screen slowly gets brighter. Nothing flashes. It may be uncomfortable, especially if you are sensitive to sound or light. You can stop it at any time.",
+  "note": "This is one person's experience, as an example. Sensory experiences differ from person to person.",
+  "scenes": [
+    {
+      "visual": "simIntro",
+      "narrated": true,
+      "caption": "This is one example of how sensory overload can feel. Sensory experiences differ from person to person.",
+      "sources": [
+        80
+      ],
+      "layers": [],
+      "start": 0.0,
+      "end": 7.0,
+      "narrationSeconds": 6.4
+    },
+    {
+      "visual": "simQuiet",
+      "narrated": true,
+      "caption": "A quiet room. A clock is ticking.",
+      "sources": [],
+      "layers": [
+        "clock"
+      ],
+      "start": 7.0,
+      "end": 11.5,
+      "narrationSeconds": 2.85
+    },
+    {
+      "visual": "simHum",
+      "narrated": true,
+      "caption": "In a review of 67 studies, about 41% of autistic people had trouble tolerating everyday sounds.",
+      "sources": [
+        32
+      ],
+      "layers": [
+        "fridge",
+        "lightBuzz"
+      ],
+      "start": 11.5,
+      "end": 20.5,
+      "narrationSeconds": 7.32
+    },
+    {
+      "visual": "simBusy",
+      "narrated": true,
+      "caption": "Now people start talking, and a phone goes off.",
+      "sources": [],
+      "layers": [
+        "voices",
+        "phone"
+      ],
+      "start": 20.5,
+      "end": 25.5,
+      "narrationSeconds": 3.39
+    },
+    {
+      "visual": "simBright",
+      "narrated": true,
+      "caption": "Many autistic people are also more sensitive to light, touch, or other senses.",
+      "sources": [
+        31,
+        80
+      ],
+      "layers": [
+        "bright"
+      ],
+      "start": 25.5,
+      "end": 32.5,
+      "narrationSeconds": 5.45
+    },
+    {
+      "visual": "simPeak",
+      "narrated": false,
+      "caption": "[Clock, hum, buzzing light, voices, phone: all at once.]",
+      "sources": [],
+      "seconds": 4,
+      "layers": [],
+      "start": 32.5,
+      "end": 36.5,
+      "narrationSeconds": null
+    },
+    {
+      "visual": "simOverloaded",
+      "narrated": true,
+      "caption": "When input builds up faster than a person can process it, they can become overloaded.",
+      "sources": [
+        34
+      ],
+      "layers": [
+        "silence"
+      ],
+      "start": 36.5,
+      "end": 42.5,
+      "narrationSeconds": 4.69
+    },
+    {
+      "visual": "simHelps",
+      "narrated": true,
+      "caption": "Less noise, softer light, and a chance to step away can help. See What helps, on Screen 4.6.",
+      "sources": [
+        33,
+        34
+      ],
+      "layers": [],
+      "start": 42.5,
+      "end": 50.5,
+      "narrationSeconds": 7.21
+    }
+  ],
+  "seconds": 50.5
+}

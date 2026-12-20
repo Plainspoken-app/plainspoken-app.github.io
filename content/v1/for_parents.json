@@ -1,0 +1,288 @@
+{
+  "_readme": "Section 10: for parents and caregivers. Same format as for_providers.json. Source text: App content drafts doc, Section 10, approved by Max Dec 16 2026.",
+  "id": "for-parents",
+  "title": "For parents and caregivers",
+  "summary": "Getting an evaluation, school services, daily life, safety, and looking after yourself.",
+  "screens": [
+    {
+      "id": "10.0",
+      "title": "Start here",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Whether you're waiting for an evaluation or just got a diagnosis, you don't have to figure everything out at once. Here is what research and US law say about the first steps."
+        },
+        {
+          "type": "p",
+          "label": "You didn't cause this.",
+          "text": "Autism is mostly influenced by genetics [2], [11]. The old idea that cold parenting causes autism was disproven long ago [59]."
+        },
+        {
+          "type": "p",
+          "label": "You don't have to wait for a diagnosis to get help.",
+          "text": "Children under 3 can get early intervention for a developmental delay alone, without an autism diagnosis [157]."
+        },
+        {
+          "type": "p",
+          "text": "**Be careful with \"cures.\"** Autism is a neurodevelopmental condition with no cure [171]. Some children diagnosed very young no longer meet criteria later, and researchers debate why [74]. Some products and treatments sold to parents are unproven or risky."
+        }
+      ],
+      "sources": [
+        2,
+        11,
+        59,
+        74,
+        157,
+        171
+      ],
+      "related": [
+        "2.2",
+        "10.2",
+        "5.7"
+      ]
+    },
+    {
+      "id": "10.1",
+      "title": "How to get an evaluation in the US",
+      "blocks": [
+        {
+          "type": "p",
+          "label": "Talk to your child's doctor.",
+          "text": "The AAP recommends developmental checks at every well-child visit, plus autism screening at 18 and 24 months [23]. You can raise concerns at any age."
+        },
+        {
+          "type": "p",
+          "label": "Under 3.",
+          "text": "Contact your state's early intervention program. Parents can refer their own child [29]."
+        },
+        {
+          "type": "p",
+          "label": "Age 3 and up.",
+          "text": "Ask your local public school district for a special education evaluation, in writing. Parents can request one, and it must be finished within 60 days of your consent, or your state's timeline [138]."
+        },
+        {
+          "type": "p",
+          "text": "**A medical diagnosis** comes from a clinician such as a developmental pediatrician, child psychologist or child psychiatrist, using DSM-5-TR criteria [80]. A school evaluation and a medical diagnosis are separate, and you may want both."
+        }
+      ],
+      "sources": [
+        23,
+        29,
+        80,
+        138
+      ],
+      "related": [
+        "3.7",
+        "9.1"
+      ]
+    },
+    {
+      "id": "10.2",
+      "title": "Early intervention and school services",
+      "blocks": [
+        {
+          "type": "p",
+          "label": "Birth to 3: early intervention (IDEA Part C).",
+          "text": "A child under 3 qualifies if they have a measurable delay in thinking, movement, communication, social or emotional development, or daily living skills. A diagnosis isn't required [157]."
+        },
+        {
+          "type": "p",
+          "label": "Ages 3 through 21: special education (IDEA Part B).",
+          "text": "Public schools must offer a free appropriate public education to eligible children ages 3 through 21 [158]. Services are written into an IEP. You are a required member of your child's IEP team [140]."
+        }
+      ],
+      "sources": [
+        140,
+        157,
+        158
+      ],
+      "related": [
+        "9.2"
+      ]
+    },
+    {
+      "id": "10.3",
+      "title": "Choosing supports and providers",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The biggest review of early autism interventions, Project AIM, found results look smaller when only the strongest studies are counted, and more hours of therapy weren't linked to better outcomes [45]. Interventions where parents learn to support their child's development in everyday routines are one of the 28 evidence-based practices in the largest US review [75]."
+        },
+        {
+          "type": "p",
+          "text": "Before you choose, read these screens:"
+        },
+        {
+          "type": "links",
+          "ids": [
+            "5.4",
+            "5.5",
+            "5.6",
+            "5.7"
+          ]
+        }
+      ],
+      "sources": [
+        45,
+        75
+      ]
+    },
+    {
+      "id": "10.4",
+      "title": "Sleep, eating, and daily routines",
+      "blocks": [
+        {
+          "type": "p",
+          "label": "Sleep.",
+          "text": "A review of 16 studies found that autistic children took longer to fall asleep and slept less in total than other children [151]. The American Academy of Neurology recommends first checking for medical causes and medications, then using behavioral sleep strategies as the first step. If those don't help, melatonin is an option to discuss with your child's doctor. Long-term safety data on melatonin are lacking [152]. The American Academy of Neurology says the evidence doesn’t support weighted blankets for improving sleep [152]."
+        },
+        {
+          "type": "p",
+          "label": "Eating.",
+          "text": "A review of 17 studies found that autistic children were about 5 times as likely to have feeding problems, such as eating only a few foods, and took in less calcium and protein on average [153]. Talk to your child's doctor if you're worried about nutrition or growth."
+        },
+        {
+          "type": "p",
+          "label": "Routines.",
+          "text": "Many autistic people find predictability helpful, and unexpected change is a common trigger for meltdowns [43]. Picture schedules are one of the best-supported supports [75], [85]."
+        }
+      ],
+      "sources": [
+        43,
+        75,
+        85,
+        151,
+        152,
+        153
+      ],
+      "related": [
+        "6.1"
+      ]
+    },
+    {
+      "id": "10.5",
+      "title": "Talking with your child about autism",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In a US survey of 575 parents, 81% said their child had been told about their autism. Parents linked knowing about it with better self-advocacy and understanding of their own strengths and challenges. Youth who learned about autism from support groups or other autistic people had better self-esteem [156]. This was a single survey of parents' views, so it shows a link, not cause and effect."
+        },
+        {
+          "type": "p",
+          "text": "Autistic adults diagnosed late often describe the diagnosis as bringing self-understanding [108]. Using affirming words and sharing autistic voices can help."
+        }
+      ],
+      "sources": [
+        108,
+        156
+      ],
+      "related": [
+        "1.5",
+        "6.7"
+      ]
+    },
+    {
+      "id": "10.6",
+      "title": "Safety: wandering and water",
+      "blocks": [
+        {
+          "type": "p",
+          "label": "Wandering.",
+          "text": "In a survey of 1,218 families, 49% of autistic children had tried to leave a safe place at least once after age 4, compared with 13% of their brothers and sisters. Of those who went missing, 24% had a close call with drowning and 65% with traffic [149]."
+        },
+        {
+          "type": "p",
+          "label": "Water.",
+          "text": "Drowning was one of the leading causes of injury death among autistic people in US death records from 1999 to 2014. The researchers recommend swimming lessons as soon as a child is diagnosed [150]."
+        },
+        {
+          "type": "p",
+          "label": "What helps.",
+          "text": "Make a safety plan with your child's school and doctor, and start swimming lessons early [150]."
+        }
+      ],
+      "sources": [
+        149,
+        150
+      ]
+    },
+    {
+      "id": "10.7",
+      "title": "Looking after yourself",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A review of studies found that parents of autistic children report more parenting stress than parents of non-autistic children, and more than parents of children with other disabilities [154]. This reflects how hard it can be to get support, not a failing on your part."
+        },
+        {
+          "type": "p",
+          "text": "A review of 5 small trials found that mindfulness-based programs lowered parents' stress. The results varied a lot between studies, so confidence is low [155]."
+        },
+        {
+          "type": "p",
+          "text": "If you're in crisis, call or text 988, the Suicide & Crisis Lifeline [62]."
+        }
+      ],
+      "sources": [
+        62,
+        154,
+        155
+      ]
+    },
+    {
+      "id": "10.8",
+      "title": "Planning for the teen years and adulthood",
+      "blocks": [
+        {
+          "type": "p",
+          "label": "Transition planning.",
+          "text": "By the IEP in effect when your child turns 16, the IEP must include goals for life after high school and the services to reach them. The team can start earlier [139]. Your child must be invited to these meetings [140]."
+        },
+        {
+          "type": "p",
+          "label": "When school services end.",
+          "text": "Schools must offer special education through age 21 [158]. After that, there's no automatic replacement, so plan ahead."
+        },
+        {
+          "type": "p",
+          "label": "Mental health.",
+          "text": "Anxiety and depression are common in autistic teens and adults [25]. If your teen is in crisis, call or text 988 [62]."
+        }
+      ],
+      "sources": [
+        25,
+        62,
+        139,
+        140,
+        158
+      ],
+      "related": [
+        "11.9"
+      ]
+    },
+    {
+      "id": "10.9",
+      "title": "Quick checklist for parents and caregivers",
+      "blocks": [
+        {
+          "type": "checklist",
+          "items": [
+            "Raise concerns with your child's doctor at any age",
+            "Under 3: contact early intervention; 3 and up: ask the school in writing",
+            "Read about therapies and providers before choosing",
+            "Ask the doctor about sleep and eating concerns",
+            "Use picture schedules and warn about changes",
+            "Talk with your child about autism, in affirming words",
+            "Make a wandering safety plan and start swimming lessons",
+            "Look after your own stress, and reach out for support",
+            "Start transition planning by 16"
+          ]
+        }
+      ],
+      "sources": [],
+      "related": [
+        "10.3"
+      ]
+    }
+  ]
+}

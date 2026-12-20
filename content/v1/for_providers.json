@@ -1,0 +1,752 @@
+{
+  "_readme": "Section 8: for health care providers. Same format as what_is_autism.json, plus 'h' (small subheading) blocks and an optional bold 'label' on 'p' blocks. Source text: App content drafts doc, Section 8, approved by Max Dec 14 2026. 'reviewed' (optional, YYYY-MM): month the time-sensitive facts on this screen were last checked; shown to the user.",
+  "id": "for-providers",
+  "title": "For health care providers",
+  "summary": "Affirming, accessible care for autistic patients, with a screen for each provider type.",
+  "screens": [
+    {
+      "id": "8.0",
+      "title": "Caring for autistic patients",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "This section is for health care providers: primary care clinicians, nurses, dentists, mental health clinicians, and ER and EMS staff. It summarizes what research shows helps autistic patients get good care. It's educational. It doesn't replace your clinical judgment or your setting's protocols."
+        },
+        {
+          "type": "p",
+          "text": "Autistic people die earlier than the general population. A 2022 meta-analysis found about 2.4 times the risk of death from any cause, from both natural and unnatural causes [103]. Access is part of the problem. In a 2022 survey, 80% of 507 autistic adults reported difficulty seeing a primary care doctor when needed, compared with 37% of 157 non-autistic adults, and 63% reported an untreated physical health condition [106].",
+          "label": "Why it matters."
+        }
+      ],
+      "sources": [
+        103,
+        106
+      ]
+    },
+    {
+      "id": "8.1",
+      "title": "Autism in brief, for clinicians",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Autism is a lifelong neurodevelopmental condition. The DSM-5-TR requires all of the following. This is our plain-language summary, not the official wording [80]."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            {
+              "label": "Social communication and interaction.",
+              "text": "Persistent differences in all three areas: back-and-forth social and emotional exchange; nonverbal communication such as eye contact, gestures and facial expression; and developing, keeping and understanding relationships."
+            },
+            {
+              "label": "Restricted, repetitive patterns.",
+              "text": "At least two of four: repetitive movements, speech or use of objects; insistence on sameness or routines; highly focused, intense interests; and over- or under-reaction to sensory input, or unusual sensory interests."
+            },
+            {
+              "label": "Early onset.",
+              "text": "Traits are present from early development, but may not be obvious until social demands exceed a person's capacity, or may be masked by learned strategies."
+            },
+            {
+              "label": "Impact.",
+              "text": "The traits cause clinically significant effects on daily functioning."
+            },
+            {
+              "label": "Not better explained",
+              "text": "by intellectual disability or global developmental delay alone."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Clinicians rate support needs (levels 1 to 3) separately for social communication and for restricted, repetitive behaviors. There's no combined score [82]. IQ is an imprecise predictor of day-to-day functioning, so \"high functioning\" and \"low functioning\" labels can mislead [83]."
+        },
+        {
+          "type": "p",
+          "text": "Autism isn't a mental illness, isn't caused by vaccines or parenting (see Cards 2.1 and 2.2), and doesn't come with a single profile of skills."
+        }
+      ],
+      "sources": [
+        4,
+        80,
+        82,
+        83
+      ],
+      "related": ["2.1", "2.2"],
+      "learnMore": {
+        "label": "APA, What is autism spectrum disorder?",
+        "url": "https://www.psychiatry.org/patients-families/autism/what-is-autism-spectrum-disorder"
+      }
+    },
+    {
+      "id": "8.2",
+      "title": "Recognizing autism in adults, women and girls",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Many autistic adults weren't identified as children. UK clinical guidance suggests considering an autism assessment when an adult has at least one of: persistent difficulties with social interaction, persistent difficulties with social communication, or repetitive behaviors, resistance to change or restricted interests, along with at least one of these: trouble getting or keeping work or education, trouble starting or keeping relationships, past or current contact with mental health services, or a history of a neurodevelopmental or mental health condition [26]."
+        },
+        {
+          "type": "p",
+          "text": "In US data, about 3.4 males are diagnosed for every female [5], though a review suggests the true ratio is closer to three to one [6]. Reviews suggest women and girls are more often missed, partly because many camouflage (mask) their autistic traits [57], [97]. A meta-analysis linked camouflaging to poorer mental health [98].",
+          "label": "Women and girls."
+        },
+        {
+          "type": "p",
+          "text": "In reviews of qualitative studies, autistic adults described their traits first being read as other conditions, such as psychosis, eating disorders or borderline personality disorder [105], [108]. Autism also commonly co-occurs with anxiety and depression [25], [101], so one diagnosis doesn't rule out the other.",
+          "label": "Missed and mistaken diagnoses."
+        },
+        {
+          "type": "p",
+          "text": "If you suspect autism, refer for a diagnostic assessment (see Screen 3.7 for US pathways). The trait checklists in this app aren't screening tools.",
+          "label": "What to do."
+        }
+      ],
+      "sources": [
+        5,
+        6,
+        25,
+        26,
+        57,
+        97,
+        98,
+        101,
+        105,
+        108
+      ],
+      "related": ["3.7"]
+    },
+    {
+      "id": "8.3",
+      "title": "Diagnostic overshadowing",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Diagnostic overshadowing means attributing a patient's new symptoms to a condition they already have, so the real cause goes unexamined [110]. For autistic patients, this can sound like \"that's just their autism.\""
+        },
+        {
+          "type": "p",
+          "text": "In reviews of their health care experiences, autistic adults reported not being taken seriously, staff who knew little about autism, and difficulty describing their symptoms [104], [105]. In a 2022 survey of 507 autistic adults, 67% worried they wouldn't be taken seriously, and 60% had been told they should have seen a doctor sooner [106]."
+        },
+        {
+          "type": "p",
+          "text": "A review of 10 studies found autistic children express pain in varied ways. Some show little outward reaction despite physical signs of pain. Others show it through behavior changes, such as more repetitive behavior, self-injury or aggression. Researchers caution against assuming autistic children feel less pain [107].",
+          "label": "Pain may look different."
+        },
+        {
+          "type": "h",
+          "text": "What helps"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Treat a new or changed behavior as a possible symptom, and look for a medical cause [107]."
+            },
+            {
+              "text": "Assess pain more than one way: ask the patient, observe, and ask people who know them well [107]."
+            },
+            {
+              "text": "Ask specific questions about symptoms rather than open, general ones [105]."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        104,
+        105,
+        106,
+        107,
+        110
+      ]
+    },
+    {
+      "id": "8.4",
+      "title": "Communication adaptations",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "label": "Be concrete and literal.",
+              "text": "On average, autistic people find figurative language harder to interpret [65]. Vague or subjective questions and literal interpretation were common barriers in clinical visits [105]. Instead of \"How have you been?\", ask \"Has your sleep changed in the last two weeks?\""
+            },
+            {
+              "label": "Allow processing time.",
+              "text": "A meta-analysis found slower average processing speed on timed tasks [66]. Pause after questions, and don't take a delay as a sign the patient didn't understand."
+            },
+            {
+              "label": "Offer writing.",
+              "text": "Autistic adults prefer written or digital options and advance information about what will happen [104], [105]. In one survey, 62% found phone booking difficult [106]. Offer online booking, written visit summaries and written instructions."
+            },
+            {
+              "label": "Don't judge by expression alone.",
+              "text": "Differences in eye contact, facial expression and gestures are part of the diagnostic criteria [80]. Ask about pain, mood and understanding instead of reading them from the patient's face [107]."
+            },
+            {
+              "label": "Respect every form of communication.",
+              "text": "Some autistic people speak little or not at all, and speech isn't the same as understanding [56]. AAC (augmentative and alternative communication), such as tablets, letter boards or picture systems, is real communication [54]. Speak to the patient, not only to their supporter. Patients reported being left out of discussions about their own care [104]."
+            },
+            {
+              "label": "Accommodation reports.",
+              "text": "Some patients bring a personalized accommodations report from the AASPIRE Healthcare Toolkit, which was built with autistic adults for primary care [109]."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        54,
+        56,
+        65,
+        66,
+        80,
+        104,
+        105,
+        106,
+        107,
+        109
+      ]
+    },
+    {
+      "id": "8.5",
+      "title": "Sensory-friendly care",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Over- or under-reaction to sensory input is part of the diagnostic criteria [80], and a meta-analysis found sensory differences across ages [31]. Clinics can be hard places for this. In reviews, autistic adults described bright lights, noise, touch, strong smells and crowded waiting rooms as distressing [104], [105]. In one survey, 51% named the waiting room as a barrier [106]."
+        },
+        {
+          "type": "h",
+          "text": "What helps (from reviews of autistic adults' experiences) [104], [105]"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "A quieter, dimmer, less crowded place to wait, and shorter waits"
+            },
+            {
+              "text": "Information in advance about what will happen at the visit"
+            },
+            {
+              "text": "Seeing the same staff when possible"
+            },
+            {
+              "text": "Asking each patient what would make the visit easier, since sensory needs differ from person to person [31]"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        31,
+        80,
+        104,
+        105,
+        106
+      ]
+    },
+    {
+      "id": "8.6",
+      "title": "Consent, exams and procedures",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Autistic adults reported discomfort with unexpected touch, surprises during exams, and being left out of decisions about their care. Being able to set the pace of an exam helped them feel safe [104]."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "label": "Explain before you act.",
+              "text": "Describe each step, in order, before you start, and say when you're about to touch the patient [104]."
+            },
+            {
+              "label": "Let the patient set the pace.",
+              "text": "Patients felt safer when they could control how fast an exam went [104]."
+            },
+            {
+              "label": "Use visual supports with children.",
+              "text": "A picture schedule of the procedure may ease anxiety. This comes from a small pilot project [120]."
+            },
+            {
+              "label": "Keep the patient in the decision.",
+              "text": "Ask the patient directly, even when a supporter is present [104]."
+            },
+            {
+              "label": "Plan ahead.",
+              "text": "A pre-visit accommodations report can flag what helps before the patient arrives [109]."
+            }
+          ]
+        }
+      ],
+      "sources": [104, 109, 120]
+    },
+    {
+      "id": "8.7",
+      "title": "Co-occurring conditions and health risks",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Other conditions are common in autistic people. A 2023 meta-analysis pooled 340 studies of 592,169 autistic people. Share of autistic people with each condition [101]:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "label": "Sleep-wake problems:",
+              "text": "43%"
+            },
+            {
+              "label": "Gastrointestinal problems:",
+              "text": "39%"
+            },
+            {
+              "label": "ADHD:",
+              "text": "37%"
+            },
+            {
+              "label": "Anxiety disorders:",
+              "text": "35%"
+            },
+            {
+              "label": "Intellectual disability:",
+              "text": "33% (CDC's 2022 data on 8-year-olds with IQ scores put it at about 4 in 10; see Screen 1.5)"
+            },
+            {
+              "label": "Overweight or obesity:",
+              "text": "33%"
+            },
+            {
+              "label": "Depressive disorders:",
+              "text": "18%"
+            },
+            {
+              "label": "Epilepsy:",
+              "text": "16%"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Rates vary by age, setting and how conditions were measured [101]. An earlier review of 96 studies found lower rates, for example about 28% for ADHD and 20% for anxiety (see Screen 3.6). Estimates differ with the studies included and how each condition was measured [25], [101]. Because these conditions are common, screen for them, and don't attribute their symptoms to autism (see Screen 8.3)."
+        },
+        {
+          "type": "p",
+          "text": "A review of 40 studies (36 pooled, 48,186 people) of autistic people without intellectual disability found that 34% had experienced suicidal thoughts, 22% had made suicide plans, and 24% had attempted suicide or engaged in suicidal behavior. These rates are far higher than general population estimates [102]. If a patient is in crisis, the 988 Suicide & Crisis Lifeline is available by call or text [62].",
+          "label": "Suicide risk."
+        },
+        {
+          "type": "p",
+          "text": "Autistic people have about 2.4 times the risk of death from any cause. The risk is raised for natural causes (about 3.8 times) and for unnatural causes such as injury (about 2.5 times) [103].",
+          "label": "Mortality."
+        }
+      ],
+      "sources": [
+        5,
+        25,
+        62,
+        101,
+        102,
+        103
+      ],
+      "related": ["8.3"]
+    },
+    {
+      "id": "8.8",
+      "title": "For primary care clinicians",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "This screen is for physicians, PAs and NPs."
+        },
+        {
+          "type": "p",
+          "text": "The AAP recommends developmental surveillance at every well-child visit, plus autism-specific screening at 18 and 24 months, for example with the M-CHAT-R/F [23], [30]. For adults, see Screen 8.2 for when to consider an assessment [26].",
+          "label": "Screening and referral."
+        },
+        {
+          "type": "p",
+          "text": "The AAP notes that GI problems in autistic children often show up as behavior problems or poor sleep. About 1 in 16 autistic children has seizures, and for some people the first seizure happens in adulthood [23]. Sleep problems are common, and melatonin has evidence for improving sleep [23], [101].",
+          "label": "Watch for medical causes of behavior change."
+        },
+        {
+          "type": "p",
+          "text": "Risperidone and aripiprazole are FDA-approved for irritability in autistic children. Both carry risks, including weight gain and movement side effects [23].",
+          "label": "Medication."
+        },
+        {
+          "type": "p",
+          "text": "Longer appointments, shorter waits and advance information about the visit help [104], [112]. Online or written booking avoids a common barrier: in one survey, 62% of autistic adults had trouble booking by phone [106]. Some patients bring an AASPIRE accommodations report [109].",
+          "label": "Visit set-up."
+        },
+        {
+          "type": "h",
+          "text": "Questions patients may ask you"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "label": "Do vaccines cause autism?",
+              "text": "No. Large studies of hundreds of thousands of children found no link [8], [9]."
+            },
+            {
+              "label": "Did Tylenol in pregnancy cause my child's autism?",
+              "text": "A study of about 2.5 million children that compared siblings found no link [17]. ACOG says acetaminophen remains an appropriate option in pregnancy when it's needed [18]."
+            },
+            {
+              "label": "Should my child take leucovorin?",
+              "text": "The FDA approved it only for a rare genetic condition, not for autism, and the FDA found little evidence that it helps autism [52], [53]."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "disagreement",
+          "text": "in 2025, the administration promoted links between autism and both vaccines and acetaminophen, and promoted leucovorin for autism. The research above doesn't support these claims [15], [52] (see Cards 2.1 and 2.8, and Screen 5.7).",
+          "label": "Where official sources disagree:"
+        },
+        {
+          "type": "h",
+          "text": "Quick checklist"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Offer a longer appointment and a quiet place to wait"
+            },
+            {
+              "text": "Ask about sleep, GI symptoms, seizures and mood"
+            },
+            {
+              "text": "Look for a medical cause of any new behavior"
+            },
+            {
+              "text": "Give written instructions and a visit summary"
+            },
+            {
+              "text": "Refer for an autism assessment when the signs fit"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        8,
+        9,
+        15,
+        17,
+        18,
+        23,
+        26,
+        30,
+        52,
+        53,
+        101,
+        104,
+        106,
+        109,
+        112
+      ],
+      "reviewed": "2026-12",
+      "related": ["8.2", "2.1", "2.8", "5.7"]
+    },
+    {
+      "id": "8.9",
+      "title": "For nurses",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Nurses often have the most contact with autistic patients in a hospital or clinic. A 2025 review of 16 studies on \"autism-friendly\" hospitals found the same barriers again and again: sensory overload, unpredictable waits, rigid procedures, and staff who knew little about autism. Flexibility was the thread running through what helped [112]."
+        },
+        {
+          "type": "p",
+          "text": "Ask the patient, or their caregiver if the patient wants, about communication preferences, sensory sensitivities and what helps them stay calm. Write it in the chart so the next shift and the next visit don't have to ask again [111]. Listen to caregivers, who often know the person's signs of pain and distress [107], [112].",
+          "label": "At intake."
+        },
+        {
+          "type": "p",
+          "text": "Prepare the patient ahead of time, for example with a social story or pictures of what will happen [112]. Explain each step before you do it, and say before you touch [104]. For children, a picture schedule of what will happen may ease anxiety, based on a small pilot project [120].",
+          "label": "Before procedures and medications."
+        },
+        {
+          "type": "p",
+          "text": "Dim lights where you can, reduce noise, keep routines as predictable as possible, and avoid rushing [112]. Check for pain in more than one way, since autistic patients may not show it in expected ways [107].",
+          "label": "On the unit."
+        },
+        {
+          "type": "p",
+          "text": "The National Association of School Nurses says the school nurse is an essential member of IEP and Section 504 teams, which plan supports for students with disabilities [116]. That role includes helping identify, evaluate and monitor students who may need these services [116]. See Screen 3.7 for how school evaluations work.",
+          "label": "School nurses."
+        },
+        {
+          "type": "h",
+          "text": "Quick checklist"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Ask about and chart communication and sensory needs"
+            },
+            {
+              "text": "Prepare the patient before procedures"
+            },
+            {
+              "text": "Say what you'll do before touching"
+            },
+            {
+              "text": "Assess pain several ways, including caregiver input"
+            },
+            {
+              "text": "Reduce light and noise where you can"
+            }
+          ]
+        }
+      ],
+      "sources": [104, 107, 111, 112, 116, 120],
+      "related": ["3.7"]
+    },
+    {
+      "id": "8.10",
+      "title": "For dentists and dental teams",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Dental visits combine many sensory challenges at once: bright lights, drilling and suction noise, strong tastes and textures, and touch in and around the mouth [31], [113]. A 2025 systematic review of 165 studies found several adapted approaches that help autistic children cooperate with care, though most studies were small [113]."
+        },
+        {
+          "type": "h",
+          "text": "What has evidence (mostly small studies)"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "label": "Visual pedagogy.",
+              "text": "Pictures showing each step of a visit or of toothbrushing. A review of 23 studies found improved cooperation in every study that measured it, but the overall evidence is weak [114]."
+            },
+            {
+              "label": "Visual schedules and video modeling.",
+              "text": "A visual schedule of the visit reduced distress in a small trial. Videos of a peer having the visit are also used [113]."
+            },
+            {
+              "label": "Desensitization.",
+              "text": "Short practice visits that build up one step at a time. Most skills were still there in a two-year follow-up [113]."
+            },
+            {
+              "label": "Sensory-adapted rooms.",
+              "text": "Dimmed lights and calmer sound reduced stress in a crossover trial [113]."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The AAP notes that dentists using behavioral strategies can often avoid sedation [23]. When adapted approaches aren't enough, discuss sedation or general anesthesia, and their risks, with the patient and family [113].",
+          "label": "Sedation."
+        },
+        {
+          "type": "h",
+          "text": "Quick checklist"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Send pictures or a video of the visit beforehand"
+            },
+            {
+              "text": "Offer a short practice visit"
+            },
+            {
+              "text": "Dim lights and reduce noise in the room"
+            },
+            {
+              "text": "Use a picture schedule of each step during the visit"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        23,
+        31,
+        113,
+        114
+      ]
+    },
+    {
+      "id": "8.11",
+      "title": "For mental health clinicians",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "UK guidance for autistic adults with anxiety or depression recommends the usual evidence-based therapies, adapted: more concrete and structured sessions, more written and visual material, more focus on behavior than on abstract thoughts, plain explanations of any metaphor, regular breaks, and building in the person's interests [26]. A meta-analysis of 19 trials of CBT for anxiety in autistic children and teens found a large benefit when rated by blinded clinicians, but smaller benefits by parent report and smallest by the young person's own report, and no clear lasting effect at follow-up [115].",
+          "label": "Adapt therapy, don't withhold it."
+        },
+        {
+          "type": "p",
+          "text": "These conditions are common in autistic people [25], [101]. Some autistic people find it hard to put feelings into words, so use concrete questions and more than one way of asking (see Screen 8.4) [104], [105].",
+          "label": "Know how anxiety and depression can present."
+        },
+        {
+          "type": "p",
+          "text": "Many autistic people camouflage their traits, and a meta-analysis linked camouflaging to more anxiety and depression [97], [98]. Autistic burnout is long-term exhaustion, loss of skills and reduced tolerance to stimulation, described in a 2025 systematic review [99], [27]. It can look like depression but may need different support, such as reducing demands and allowing rest [27], [99].",
+          "label": "Masking and burnout."
+        },
+        {
+          "type": "p",
+          "text": "Ask about suicidal thoughts. Rates of suicidal thoughts and attempts are far higher than in the general population (see Screen 8.7) [102]. Crisis support: 988 [62].",
+          "label": "Suicide risk."
+        },
+        {
+          "type": "p",
+          "text": "Diagnostic assessment combines a developmental history and observation. Common tools include the ADOS-2 Module 4 for verbally fluent adults and the ADI-R interview [61], [67]. See Screen 8.2 for when to refer [26].",
+          "label": "Adult assessment."
+        },
+        {
+          "type": "p",
+          "text": "Families may ask you about ABA. The evidence and the concerns on both sides are in Screen 5.5, with questions to ask providers in Screen 5.6.",
+          "label": "Behavioral therapies."
+        },
+        {
+          "type": "h",
+          "text": "Quick checklist"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Adapt sessions: concrete, structured, written and visual"
+            },
+            {
+              "text": "Ask about suicidal thoughts"
+            },
+            {
+              "text": "Ask about masking and burnout"
+            },
+            {
+              "text": "Don't rely on facial expression to read mood"
+            },
+            {
+              "text": "Refer for or provide autism assessment when signs fit"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        25,
+        26,
+        27,
+        61,
+        62,
+        67,
+        97,
+        98,
+        99,
+        101,
+        102,
+        104,
+        105,
+        115
+      ],
+      "related": ["8.4", "8.7", "8.2", "5.5", "5.6"]
+    },
+    {
+      "id": "8.12",
+      "title": "For ER and EMS staff",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Emergency settings are often loud, bright, crowded and unpredictable, which can overwhelm autistic patients. A scoping review of 28 studies found that overstimulation can lead to distress and agitation, which in turn can lead to medications with serious side effects [111]. We found no review specific to EMS, so this screen draws on emergency department research."
+        },
+        {
+          "type": "h",
+          "text": "What the review recommends [111]"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "label": "One voice.",
+              "text": "Limit how many staff talk to the patient, and have one person lead."
+            },
+            {
+              "label": "One place.",
+              "text": "Do procedures in one quiet, uncluttered room instead of moving the patient."
+            },
+            {
+              "label": "Shorter waits,",
+              "text": "or a quieter space to wait."
+            },
+            {
+              "label": "Slow down.",
+              "text": "Adjust your pace, volume, tone and words, and use visual aids."
+            },
+            {
+              "label": "Less sensory load.",
+              "text": "Dimmable lights, equipment and cords out of sight, and sensory items if you have them."
+            },
+            {
+              "label": "Write it down.",
+              "text": "Record the patient's sensitivities in the chart for next time, and involve caregivers."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "A meltdown is a state of complete overwhelm and loss of control. During distress, many autistic people lose some or all of their ability to speak [79]. What helps: a calm environment, fewer demands to talk, offering choices, visual supports or AAC, and a quieter space [79]. UK guidance for people with learning disabilities whose behavior challenges says restrictive interventions such as restraint should be a last resort [95].",
+          "label": "Meltdowns and shutdowns aren't aggression."
+        },
+        {
+          "type": "p",
+          "text": "A patient who can't describe pain, or who shows little outward reaction, may still be in significant pain [107]. Ask caregivers how this person shows pain, and treat sudden behavior change as a possible medical sign [23], [107].",
+          "label": "Pain and triage."
+        },
+        {
+          "type": "h",
+          "text": "Quick checklist"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "One person leads communication"
+            },
+            {
+              "text": "Move to the quietest available space"
+            },
+            {
+              "text": "Lower demands and stimulation during a meltdown"
+            },
+            {
+              "text": "Ask caregivers how the person shows pain"
+            },
+            {
+              "text": "Record sensory needs in the chart"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        23,
+        79,
+        95,
+        107,
+        111
+      ]
+    }
+  ]
+}

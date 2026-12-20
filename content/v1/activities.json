@@ -1,0 +1,91 @@
+{
+  "_readme": "Section 6: Activities screens, copied word for word from the App content drafts doc (Dec 14 2026). Inline **bold** and *italic* marks are rendered by the app. 'related' lists screen or card ids shown as tappable See also links.",
+  "id": "activities",
+  "title": "Activities",
+  "summary": "Everyday activities based on approaches that have been studied, each with an evidence label.",
+  "screens": [
+    {
+      "id": "6.0",
+      "title": "About these activities",
+      "blocks": [
+        {"type": "p", "text": "These are everyday activities based on approaches that have been studied. They aren't therapy. Most of the research was done with trained staff, so results at home may differ."},
+        {"type": "p", "text": "Several activities use approaches that the National Clearinghouse on Autism Evidence and Practice rated as evidence-based in a review of 972 studies of autistic people from birth to age 22. Its standard is two or more good group studies, or several smaller single-case studies, so many of the studies behind each practice are small [75]."},
+        {"type": "p", "label": "Start with their interests.", "text": "A review of 20 studies found that building children's strong interests into teaching was linked to gains in learning, social engagement, or both. The studies were small (91 children in total) [76]. *Some evidence.*"}
+      ],
+      "sources": [75, 76]
+    },
+    {
+      "id": "6.1",
+      "title": "Build a visual schedule",
+      "tool": "scheduleBuilder",
+      "blocks": [
+        {"type": "p", "italic": true, "text": "Do together with an adult."},
+        {"type": "p", "text": "Pick a routine, such as getting ready in the morning, bedtime, or a doctor visit. Choose a picture for each step, put them in order, and check off each step as you go. You can save as many routines as you need. The app's schedule builder saves them only on this device."},
+        {"type": "p", "text": "For a shorter view, switch to **First, then**. It shows only the step to do now and the one after it. A US guide for teachers lists this as one kind of visual schedule [195]."},
+        {"type": "p", "text": "Why: visual supports are rated evidence-based [75]. A review of 31 studies (16 of acceptable quality) found that picture schedules helped autistic people learn and keep a range of skills, such as staying on task and moving between activities on their own. They worked best alongside step-by-step teaching [194]. *Research-supported.*"},
+        {"type": "p", "text": "For dentist visits, a review of 23 studies found that pictures of each step improved cooperation, but the evidence is weak [114]. For doctor visits, the evidence is one small pilot project [120]."}
+      ],
+      "sources": [75, 194, 195, 114, 120]
+    },
+    {
+      "id": "6.2",
+      "title": "Write a social story",
+      "blocks": [
+        {"type": "p", "italic": true, "text": "Do together with an adult."},
+        {"type": "p", "text": "Before something new, like a dentist visit or a first day at school, write a short story together about what will happen, step by step, with pictures. Read it a few times before the day."},
+        {"type": "p", "text": "Why: social narratives are rated evidence-based [75]. *Research-supported.*"}
+      ],
+      "sources": [75]
+    },
+    {
+      "id": "6.3",
+      "title": "Practice with a video",
+      "blocks": [
+        {"type": "p", "italic": true, "text": "Do together with an adult."},
+        {"type": "p", "text": "Record a short video of someone doing a routine, like brushing teeth or ordering at a counter. Watch it together before trying it."},
+        {"type": "p", "text": "Why: video modeling is rated evidence-based [75]. *Research-supported.*"}
+      ],
+      "sources": [75]
+    },
+    {
+      "id": "6.4",
+      "title": "Move together",
+      "blocks": [
+        {"type": "p", "italic": true, "text": "Do together with an adult."},
+        {"type": "p", "text": "Try ball games, walks, or other activities the person enjoys."},
+        {"type": "p", "text": "Why: exercise and movement are rated evidence-based [75]. A review of 23 trials found exercise improved behavior problems and motor skills in autistic children. Social skills didn't improve overall, though ball games did show a social benefit. The trials were small [77]. *Research-supported.*"}
+      ],
+      "sources": [75, 77]
+    },
+    {
+      "id": "6.5",
+      "title": "Make music",
+      "blocks": [
+        {"type": "p", "italic": true, "text": "Do together with an adult."},
+        {"type": "p", "text": "Sing favorite songs, make a playlist together, or play simple instruments."},
+        {"type": "p", "text": "Why: music-based approaches are rated evidence-based [75]. A Cochrane review of 26 studies found that music therapy with a trained therapist probably improves overall functioning and quality of life, with moderate-certainty evidence [78]. Music at home isn't the same as music therapy. *Some evidence.*"}
+      ],
+      "sources": [75, 78]
+    },
+    {
+      "id": "6.6",
+      "title": "Make a calm space",
+      "blocks": [
+        {"type": "p", "italic": true, "text": "Do together with an adult."},
+        {"type": "p", "text": "Set up a quiet spot together. Use the sensory profile (screen 4.7) to choose what goes in it, such as headphones or dim light."},
+        {"type": "p", "text": "Why: autistic adults say retreating to a safe space helps during overwhelm [43]. *Lived experience.*"}
+      ],
+      "sources": [43],
+      "related": ["4.7"]
+    },
+    {
+      "id": "6.7",
+      "title": "For adults: find your people",
+      "blocks": [
+        {"type": "p", "text": "Look for groups built around your interests, or for autistic-led communities."},
+        {"type": "p", "text": "Why: in a small UK study, autistic adults described time with autistic friends as much easier than time with non-autistic friends and family [70]. *Some evidence.*"}
+      ],
+      "sources": [70]
+    }
+  ]
+}

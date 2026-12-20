@@ -9,6 +9,9 @@ permissions:
 
 jobs:
   check:
+    # This name must match the required check in the repository's rule
+    # for main ("check content"), or pull requests can never merge.
+    name: check content
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

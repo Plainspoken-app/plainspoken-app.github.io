@@ -1,8 +1,8 @@
 {
-  "contentVersion": 1,
+  "contentVersion": 2,
   "minAppVersion": "1.0.0",
   "files": {
-    "what_is_autism.json": "07f9e137fc0a7620d2a7455e594d1dde779caa587894b34f6f3aa3c05a82379c",
+    "what_is_autism.json": "6ee5d435060134c41b0044711f9055d40500f78baef125da2483190c11fcc717",
     "myths.json": "c5b8b24a605bd07c04dc05e23fd9b6728da292cc5e201ce5a6040c90bf673421",
     "sources.json": "d29b590fe526ffbcf82774e6b9dc8cf6fcee346e2a03a6edf479235424a83e31",
     "videos.json": "2891067e89a4aa72f6b571c0dae79ed48151b44cdbba6b7d579a82c945634037",

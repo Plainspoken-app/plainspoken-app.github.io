@@ -63,11 +63,17 @@
         },
         {
           "type": "p",
-          "text": "Autism isn't a mental illness, isn't caused by vaccines or parenting (see Cards 2.1 and 2.2), and doesn't come with a single profile of skills."
+          "text": "Autism is not an illness [72], [73]. It isn't caused by vaccines [8], [9] or parenting [59] (see cards 2.1 and 2.2), and it doesn't come with a single profile of skills [5]."
         }
       ],
       "sources": [
         4,
+        5,
+        8,
+        9,
+        59,
+        72,
+        73,
         80,
         82,
         83
@@ -98,7 +104,7 @@
         },
         {
           "type": "p",
-          "text": "If you suspect autism, refer for a diagnostic assessment (see Screen 3.7 for US pathways). The trait checklists in this app aren't screening tools.",
+          "text": "If you suspect autism, refer for a diagnostic assessment (see screen 3.7 for US pathways). The trait checklists in this app aren't screening tools.",
           "label": "What to do."
         }
       ],
@@ -315,7 +321,7 @@
             },
             {
               "label": "Intellectual disability:",
-              "text": "33% (CDC's 2022 data on 8-year-olds with IQ scores put it at about 4 in 10; see Screen 1.5)"
+              "text": "33% (CDC's 2022 data on 8-year-olds with IQ scores put it at about 4 in 10; see screen 1.5)"
             },
             {
               "label": "Overweight or obesity:",
@@ -333,7 +339,7 @@
         },
         {
           "type": "p",
-          "text": "Rates vary by age, setting and how conditions were measured [101]. An earlier review of 96 studies found lower rates, for example about 28% for ADHD and 20% for anxiety (see Screen 3.6). Estimates differ with the studies included and how each condition was measured [25], [101]. Because these conditions are common, screen for them, and don't attribute their symptoms to autism (see Screen 8.3)."
+          "text": "Rates vary by age, setting and how conditions were measured [101]. An earlier review of 96 studies found lower rates, for example about 28% for ADHD and 20% for anxiety (see screen 3.6). Estimates differ with the studies included and how each condition was measured [25], [101]. Because these conditions are common, screen for them, and don't attribute their symptoms to autism (see screen 8.3)."
         },
         {
           "type": "p",
@@ -366,12 +372,12 @@
         },
         {
           "type": "p",
-          "text": "The AAP recommends developmental surveillance at every well-child visit, plus autism-specific screening at 18 and 24 months, for example with the M-CHAT-R/F [23], [30]. For adults, see Screen 8.2 for when to consider an assessment [26].",
+          "text": "The AAP recommends developmental surveillance at every well-child visit, plus autism-specific screening at 18 and 24 months, for example with the M-CHAT-R/F [23], [30]. For adults, see screen 8.2 for when to consider an assessment [26].",
           "label": "Screening and referral."
         },
         {
           "type": "p",
-          "text": "The AAP notes that GI problems in autistic children often show up as behavior problems or poor sleep. About 1 in 16 autistic children has seizures, and for some people the first seizure happens in adulthood [23]. Sleep problems are common, and melatonin has evidence for improving sleep [23], [101].",
+          "text": "The AAP notes that GI problems in autistic children often show up as behavior problems or poor sleep. About 1 in 16 autistic children has seizures, and for some people the first seizure happens in adulthood [23]. Sleep problems are common, and melatonin has evidence for improving sleep [23], [152].",
           "label": "Watch for medical causes of behavior change."
         },
         {
@@ -409,7 +415,7 @@
         {
           "type": "callout",
           "kind": "disagreement",
-          "text": "in 2025, the administration promoted links between autism and both vaccines and acetaminophen, and promoted leucovorin for autism. The research above doesn't support these claims [15], [52] (see Cards 2.1 and 2.8, and Screen 5.7).",
+          "text": "in 2025, the administration promoted links between autism and both vaccines and acetaminophen, and promoted leucovorin for autism [15], [52]. Large studies found no link to vaccines [8], [9] or to acetaminophen [17]. The Child Neurology Society found no well-designed trial showing leucovorin helps autism [201] (see cards 2.1 and 2.8, and screen 5.7).",
           "label": "Where official sources disagree:"
         },
         {
@@ -449,11 +455,12 @@
         30,
         52,
         53,
-        101,
         104,
         106,
         109,
-        112
+        112,
+        152,
+        201
       ],
       "reviewed": "2026-12",
       "related": ["8.2", "2.1", "2.8", "5.7"]
@@ -483,7 +490,7 @@
         },
         {
           "type": "p",
-          "text": "The National Association of School Nurses says the school nurse is an essential member of IEP and Section 504 teams, which plan supports for students with disabilities [116]. That role includes helping identify, evaluate and monitor students who may need these services [116]. See Screen 3.7 for how school evaluations work.",
+          "text": "The National Association of School Nurses says the school nurse is an essential member of IEP and Section 504 teams, which plan supports for students with disabilities [116]. That role includes helping identify, evaluate and monitor students who may need these services [116]. See screen 3.7 for how school evaluations work.",
           "label": "School nurses."
         },
         {
@@ -595,7 +602,7 @@
         },
         {
           "type": "p",
-          "text": "These conditions are common in autistic people [25], [101]. Some autistic people find it hard to put feelings into words, so use concrete questions and more than one way of asking (see Screen 8.4) [104], [105].",
+          "text": "These conditions are common in autistic people [25], [101]. Some autistic people find it hard to put feelings into words, so use concrete questions and more than one way of asking (see screen 8.4) [104], [105].",
           "label": "Know how anxiety and depression can present."
         },
         {
@@ -605,17 +612,17 @@
         },
         {
           "type": "p",
-          "text": "Ask about suicidal thoughts. Rates of suicidal thoughts and attempts are far higher than in the general population (see Screen 8.7) [102]. Crisis support: 988 [62].",
+          "text": "Ask about suicidal thoughts. Rates of suicidal thoughts and attempts are far higher than in the general population (see screen 8.7) [102]. Crisis support: 988 [62].",
           "label": "Suicide risk."
         },
         {
           "type": "p",
-          "text": "Diagnostic assessment combines a developmental history and observation. Common tools include the ADOS-2 Module 4 for verbally fluent adults and the ADI-R interview [61], [67]. See Screen 8.2 for when to refer [26].",
+          "text": "Diagnostic assessment combines a developmental history and observation. Common tools include the ADOS-2 Module 4 for verbally fluent adults and the ADI-R interview [61], [67]. See screen 8.2 for when to refer [26].",
           "label": "Adult assessment."
         },
         {
           "type": "p",
-          "text": "Families may ask you about ABA. The evidence and the concerns on both sides are in Screen 5.5, with questions to ask providers in Screen 5.6.",
+          "text": "Families may ask you about ABA. The evidence and the concerns on both sides are in screen 5.5, with questions to ask providers in screen 5.6.",
           "label": "Behavioral therapies."
         },
         {

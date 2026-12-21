@@ -10,34 +10,66 @@
       "blocks": [
         {
           "type": "p",
-          "text": "These are US groups and services. This app isn't connected to any of them. Listing one doesn't mean we agree with everything it does. Services and phone numbers can change, so check each site."
+          "text": "These are US groups and services. This app isn't tied to any of them. Being on this list doesn't mean we agree with all that a group does. Services and phone numbers can change, so check each site."
         },
         {"type": "h", "text": "If you're in crisis"},
         {
           "type": "list",
           "ordered": false,
           "items": [
-            {"label": "988 Suicide & Crisis Lifeline.", "text": "Call or text 988, any time. It's free and private crisis support [62]."},
-            {"label": "Crisis Text Line.", "text": "Text HOME to 741741 to reach a trained volunteer crisis counselor, 24/7 [177]."},
-            {"label": "The Trevor Project.", "text": "Crisis support for LGBTQ+ young people, 24/7. Call 1-866-488-7386, text START to 678-678, or chat online [176]."}
+            {"label": "988 Suicide & Crisis Lifeline.", "text": "Call or text 988, any time. It's free and private help in a crisis [62]."},
+            {"label": "Crisis Text Line.", "text": "Text HOME to 741741 to reach a trained volunteer who helps in a crisis. It's open 24/7 [177]."},
+            {"label": "The Trevor Project.", "text": "Help in a crisis for LGBTQ+ young people, 24/7. Call 1-866-488-7386, text START to 678-678, or chat online [176]."}
           ]
         },
+        {
+          "type": "contact",
+          "items": [
+            {
+              "kind": "call",
+              "number": "988",
+              "label": "Call 988"
+            },
+                {
+                  "kind": "text",
+                  "number": "988",
+                  "label": "Text 988"
+                },
+                {
+                  "kind": "text",
+                  "number": "741741",
+                  "message": "HOME",
+                  "label": "Text HOME to 741741"
+                },
+                {
+                  "kind": "call",
+                  "number": "18664887386",
+                  "label": "Call the Trevor Project"
+                },
+                {
+                  "kind": "text",
+                  "number": "678678",
+                  "message": "START",
+                  "label": "Text START to 678-678"
+                }
+              ]
+            },
         {
           "type": "callout",
           "kind": "disagreement",
           "label": "A federal change:",
           "text": "in July 2025, the federal government ended 988's separate option for LGBTQ+ young people [178]. The Trevor Project still runs its own line."
         },
-        {"type": "h", "text": "Getting evaluated"},
+        {"type": "h", "text": "Getting tested"},
         {
           "type": "list",
           "ordered": false,
           "items": [
-            {"label": "Your child's doctor.", "text": "The AAP (American Academy of Pediatrics) says to check for autism at 18 and 24 months. It also says to check any time a parent has concerns [23]."},
-            {"label": "Your state's early intervention program (under age 3).", "text": "Free evaluations for babies and toddlers. Parents can ask for one themselves [29]."},
+            {"label": "Your child's doctor.", "text": "The AAP (American Academy of Pediatrics) says to check for autism at 18 and 24 months. It also says to check any time a parent is worried [23]."},
+            {"label": "Your state's early intervention program (under age 3).", "text": "Free tests for babies and toddlers. Parents can ask for one on their own [29]."},
             {"label": "Your local public school district (age 3 and up).", "text": "You can ask in writing for a special education evaluation [138]."},
-            {"label": "University Centers for Excellence in Developmental Disabilities (UCEDDs).", "text": "Disability centers based at universities. There is at least one in every state and territory. Some run clinics, so ask yours what it offers [182]."},
-            {"label": "ASHA ProFind.", "text": "A list of certified speech therapists (speech-language pathologists). It includes those who work with AAC (alternative and augmentative communication) [183]."}
+            {"label": "University Centers for Excellence in Developmental Disabilities (UCEDDs).", "text": "Disability centers based at colleges. There is at least one in every state and territory. Some run clinics, so ask yours what it does [182]."},
+            {"label": "ASHA ProFind.", "text": "A list of certified speech therapists (speech-language pathologists). Some on the list work with AAC, which means ways to communicate besides talking [183]."}
           ]
         },
         {"type": "h", "text": "School and legal rights"},
@@ -45,9 +77,9 @@
           "type": "list",
           "ordered": false,
           "items": [
-            {"label": "Parent Training and Information Centers.", "text": "Nearly 100 centers paid for by the US government. They help families of children and youth with disabilities, from birth to age 26, take part in school and services. Find yours on the Center for Parent Information and Resources site [180]."},
-            {"label": "Protection and Advocacy agencies (P&As).", "text": "There is one in every state and territory. These lawyers and advocates, paid for by the federal government, protect the rights of people with disabilities [181]."},
-            {"label": "ADA.gov.", "text": "The US Justice Department's site about the Americans with Disabilities Act. This law bans disability discrimination in many parts of public life [184]."}
+            {"label": "Parent Training and Information Centers.", "text": "Nearly 100 centers paid for by the US government. They help families of young people with disabilities, from birth to age 26. They help families take part in school and services. Find yours on the Center for Parent Information and Resources site [180]."},
+            {"label": "Protection and Advocacy agencies (P&As).", "text": "There is one in every state and territory. Their lawyers and advocates are paid by the US government. They protect the rights of people with disabilities [181]."},
+            {"label": "ADA.gov.", "text": "The US Justice Department's site about the Americans with Disabilities Act. This law bans unfair treatment of disabled people in many parts of public life [184]."}
           ]
         },
         {"type": "h", "text": "Work and benefits"},
@@ -55,20 +87,20 @@
           "type": "list",
           "ordered": false,
           "items": [
-            {"label": "Job Accommodation Network (JAN).", "text": "Free, expert and private advice on changes at work (accommodations), for workers and employers [162]."},
-            {"label": "EEOC.", "text": "The federal agency that enforces the ADA at work. This includes your right to ask for accommodations [161]."},
+            {"label": "Job Accommodation Network (JAN).", "text": "Free, expert, and private advice on changes at work (accommodations). It's for workers and bosses [162]."},
+            {"label": "EEOC.", "text": "The US agency that enforces the ADA at work. That includes your right to ask for changes at work [161]."},
             {"label": "Social Security (SSDI and SSI).", "text": "Disability benefits, explained on USA.gov [165]."},
-            {"label": "Vocational Rehabilitation (VR).", "text": "State job programs for people with disabilities [166]."}
+            {"label": "Vocational Rehabilitation (VR).", "text": "State job programs for people with disabilities. They help people find and keep work [166]."}
           ]
         },
-        {"type": "h", "text": "Autistic-led community"},
+        {"type": "h", "text": "Run by autistic people"},
         {
           "type": "list",
           "ordered": false,
           "items": [
-            {"label": "Autistic Self Advocacy Network (ASAN).", "text": "A national nonprofit run by and for autistic people. It works on disability rights and policy [169]."},
-            {"label": "Autistic Women & Nonbinary Network (AWN).", "text": "Community support and resources for autistic women, girls, nonbinary and trans people, and people of other marginalized genders [179]."},
-            {"label": "AASPIRE.", "text": "A research partnership where autistic and non-autistic researchers work together. It makes the AASPIRE Healthcare Toolkit for autistic adults and their doctors [109]."}
+            {"label": "Autistic Self Advocacy Network (ASAN).", "text": "A national nonprofit run by and for autistic people. It works on disability rights and laws [169]."},
+            {"label": "Autistic Women & Nonbinary Network (AWN).", "text": "Support and resources for autistic women, girls, nonbinary and trans people, and people of other genders that are often left out [179]."},
+            {"label": "AASPIRE.", "text": "A research team where autistic and non-autistic researchers work together. It makes the AASPIRE Healthcare Toolkit for autistic adults and their doctors [109]."}
           ]
         },
         {"type": "h", "text": "Books"},
@@ -76,7 +108,7 @@
           "type": "list",
           "ordered": false,
           "items": [
-            {"label": "Welcome to the Autistic Community (ASAN, 2020).", "text": "A plain-language book by autistic people about autistic identity, history, community and rights. It's for autistic people, people who think they might be autistic, and anyone who wants to understand them. Some chapters are free online [185]."}
+            {"label": "Welcome to the Autistic Community (ASAN, 2020).", "text": "A book in plain words by autistic people. It's about autistic identity, history, community, and rights. It's for autistic people and people who think they might be autistic. It's also for anyone who wants to understand them. Some chapters are free online [185]."}
           ]
         }
       ],

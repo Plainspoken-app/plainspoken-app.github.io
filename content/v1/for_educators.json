@@ -10,16 +10,16 @@
       "blocks": [
         {
           "type": "p",
-          "text": "In 2022, about 1 in 31 eight-year-olds in the US was identified as autistic [5]. In the 2022-23 school year, 7.5 million students ages 3 to 21 got special education under IDEA, the federal special education law. Autism was the main disability for 13% of them [136]."
+          "text": "In 2022, about 1 in 31 eight-year-olds in the US was found to be autistic [5]. In the 2022-23 school year, 7.5 million students ages 3 to 21 got special education under IDEA. IDEA is the US law on special education. Autism was the main disability for 13% of them [136]."
         },
         {
           "type": "p",
-          "text": "This section covers your role, school plans, classroom supports, sensory needs, communication, meltdowns, bullying, and working with families. It's educational. It doesn't replace your school's policies or a student's plan."
+          "text": "This section covers your role, school plans, and class supports. It also covers senses, communication, meltdowns, bullying, and working with families. It is for learning. It doesn't replace your school's rules or a student's plan."
         },
         {
           "type": "p",
           "label": "What students say.",
-          "text": "A review of 33 studies, mostly from the UK and Ireland, of autistic secondary students' own accounts found that school often felt noisy and chaotic, and many students didn't feel they belonged. Students valued teachers who understood their needs, showed interest in them, and kept high expectations [133]."
+          "text": "A review of 33 studies looked at what autistic middle and high school students said about school. Most studies were from the UK and Ireland. School often felt noisy and chaotic, and many students didn't feel they belonged. Students valued teachers who understood their needs, took an interest in them, and kept high hopes for them [133]."
         }
       ],
       "sources": [
@@ -35,17 +35,17 @@
         {
           "type": "p",
           "label": "You can't diagnose.",
-          "text": "Clinicians diagnose autism using the DSM-5-TR [80]. A school evaluation is different. It decides whether a student qualifies for special education, using IDEA's own definition of autism. That definition requires that autism affect the student's educational performance [137]. A medical diagnosis doesn't automatically qualify a student for services under Section 504 either [142]."
+          "text": "Clinicians diagnose autism using the DSM-5-TR, the main US guide to diagnosis [80]. A school evaluation is different. It decides if a student can get special education. It uses IDEA's own meaning of autism. Under that meaning, autism must affect how the student does in school [137]. A medical diagnosis doesn't on its own get a student services under Section 504 either [142]."
         },
         {
           "type": "p",
           "label": "What you can do.",
-          "text": "Write down specifics: what you saw, when, and what helped. Share them with the family and your school's student support or evaluation team. Describe what you've seen, not a suspected diagnosis."
+          "text": "Write down details: what you saw, when, and what helped. Share them with the family and your school's student support team. Describe what you saw. Don't name a diagnosis you suspect."
         },
         {
           "type": "p",
-          "label": "How evaluations start.",
-          "text": "A parent or the school can ask for an initial special education evaluation. It must be finished within 60 days of the parent's consent, or within the state's own timeline [138]. Schools must also find and evaluate children who may need services, which is called Child Find [63]."
+          "label": "How testing starts.",
+          "text": "A parent or the school can ask for a first special education evaluation. It must be done within 60 days after the parent says yes, or within the state's own time limit [138]. Schools must also find and test children who may need services. This is called Child Find [63]."
         }
       ],
       "sources": [
@@ -66,22 +66,22 @@
         {
           "type": "p",
           "label": "IEP (Individualized Education Program).",
-          "text": "This is a written plan under IDEA. It lists the student's current performance, measurable yearly goals, how progress will be reported to the family, and the services, supports and testing accommodations the student will get [139]. Planning for life after high school must start by the first IEP in effect when the student turns 16 [139]."
+          "text": "This is a written plan under IDEA. It lists how the student is doing now and yearly goals that can be measured. It says how progress will be shared with the family. It lists the services, supports, and test changes the student will get [139]. Planning for life after high school must start by the first IEP in effect when the student turns 16 [139]."
         },
         {
           "type": "p",
           "label": "Who is on the IEP team.",
-          "text": "The parents, at least one general education teacher if the student is or may be in general education, a special education teacher, a district representative, someone who can explain evaluation results, and the student when appropriate [140]."
+          "text": "The parents are on the team. So is a special education teacher. At least one general education teacher joins if the student is or may be in general classes. A district staff member and someone who can explain test results join too. The student joins when it makes sense [140]."
         },
         {
           "type": "p",
           "label": "504 plan.",
-          "text": "Section 504 is a civil rights law, not a funding law. It covers students with a physical or mental impairment that substantially limits a major life activity, such as learning [142]."
+          "text": "Section 504 is a civil rights law, not a funding law. It covers students with a physical or mental condition that greatly limits a major life activity, such as learning [142]."
         },
         {
           "type": "p",
           "label": "Your part.",
-          "text": "The school must give each teacher who works with the student access to the IEP. It must also tell you what you're responsible for and which accommodations, changes and supports you must provide [141]."
+          "text": "The school must let each teacher who works with the student see the IEP. It must also tell you what your part is. That includes which changes and supports you must give [141]."
         },
         {
           "type": "p",
@@ -104,7 +104,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "The largest US review of teaching practices for autistic children and youth looked at 972 studies from 1990 to 2017. It named 28 practices with enough evidence to count as evidence-based [75]. Ones that fit easily into a classroom include:"
+          "text": "The largest US review of teaching methods for autistic children and teens looked at 972 studies from 1990 to 2017. It named 28 methods with enough evidence to count as evidence-based [75]. Ones that fit well in a classroom include:"
         },
         {
           "type": "list",
@@ -112,18 +112,18 @@
           "items": [
             {
               "label": "Visual supports,",
-              "text": "such as picture schedules, written steps and visual cues [75]. A separate review of 95 studies found strong evidence for visual supports in preventing distress [85]."
+              "text": "such as picture schedules, written steps, and visual cues [75]. Another review of 95 studies found strong evidence that visual supports help prevent distress [85]."
             },
             {
-              "label": "Peer-based instruction,",
-              "text": "where classmates learn how to include and support an autistic student [75]."
+              "label": "Peer-based teaching,",
+              "text": "where classmates learn how to include and help an autistic student [75]."
             },
             {
               "label": "Video modeling,",
               "text": "showing a video of a skill before the student tries it [75]."
             },
             {
-              "label": "Technology-aided instruction,",
+              "label": "Teaching with technology,",
               "text": "such as tablets and apps [75]."
             },
             {
@@ -137,12 +137,12 @@
         },
         {
           "type": "p",
-          "text": "A review of 20 small studies found that building a student's strong interests into lessons was linked to gains in learning, social engagement, or both [76]. A review of 108 qualitative studies found that visual supports, structure and timetables helped autistic students learn [134]."
+          "text": "A review of 20 small studies looked at using a student's strong interests in lessons. It was linked to gains in learning, social skills, or both [76]. A review of 108 studies based on interviews found that visual supports, structure, and timetables helped autistic students learn [134]."
         },
         {
           "type": "p",
           "label": "Limits of the evidence.",
-          "text": "In the 28-practice review, 83% of studies followed small numbers of students one at a time, most sessions were one-on-one with research staff rather than in real classrooms, and 84% of participants were male [75]. Several of the 28 practices, such as discrete trial training, reinforcement and extinction, are behavioral techniques, and how they're used with autistic people is debated."
+          "text": "In the 28-method review, 83% of studies followed small numbers of students one at a time. Most sessions were one-on-one with research staff, not in real classrooms. And 84% of the students were male [75]. Some of the 28 methods, such as discrete trial training, reinforcement, and extinction, are behavioral methods. How they are used with autistic people is debated."
         }
       ],
       "sources": [
@@ -161,16 +161,16 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Differences in how people respond to sound, light, touch and other senses are part of the DSM-5-TR criteria for autism [80]. A 2019 review that combined 55 studies found large sensory differences between autistic and non-autistic groups [31]. A review of 67 studies found that about 41% of autistic people currently have reduced tolerance for sound [32]."
+          "text": "Differences in how people react to sound, light, touch, and other senses are part of the DSM-5-TR criteria for autism [80]. A 2019 review that pooled 55 studies found large sensory differences between autistic and non-autistic groups [31]. A review of 67 studies found that about 41% of autistic people now find everyday sounds hard to bear [32]."
         },
         {
           "type": "p",
-          "text": "Autistic secondary students described school as crowded, chaotic and noisy, and noise made it harder to concentrate. One student skipped eating all day to avoid the crowded cafeteria [133]."
+          "text": "Autistic middle and high school students said school was crowded, chaotic, and noisy. Noise made it harder to focus. One student skipped eating all day to avoid the crowded lunchroom [133]."
         },
         {
           "type": "p",
           "label": "What helps.",
-          "text": "Warn before loud events like fire drills, offer a quiet space, dim or change lighting, and allow breaks. Autistic adults report using adaptations like these [33], [34]. In a small study of 6 children with sound sensitivity, headphones lowered physical signs of stress [36]. Autistic adults describe stimming as calming [41], so let students stim when it isn't harmful."
+          "text": "Warn before loud events like fire drills. Offer a quiet space, dim or change the lights, and allow breaks. Autistic adults say they use changes like these [33], [34]. In a small study of 6 children who were sensitive to sound, headphones lowered body signs of stress [36]. Autistic adults say stimming calms them [41], so let students stim when it isn't harmful."
         }
       ],
       "sources": [
@@ -195,32 +195,32 @@
         {
           "type": "p",
           "label": "Speech isn't the same as understanding.",
-          "text": "Some autistic students speak little or not at all, and how much a student says doesn't show how much they understand [56]. AAC (augmentative and alternative communication), such as tablets, letter boards or picture systems, is real communication [54]."
+          "text": "Some autistic students speak little or not at all. How much a student says doesn't show how much they understand [56]. AAC means augmentative and alternative communication. It includes tablets, letter boards, and picture systems. AAC is real communication [54]."
         },
         {
           "type": "p",
           "label": "AAC doesn't hold back speech.",
-          "text": "Two reviews found that no one's speech got worse after AAC, and most people's speech grew a little. The studies were small [122], [123]."
+          "text": "Two reviews found that no one's speech got worse after AAC. Most people's speech grew a little. The studies were small [122], [123]."
         },
         {
           "type": "p",
           "label": "Say what you mean.",
-          "text": "On average, autistic people find figurative language, like metaphors, harder to interpret, though the difference is tied to overall language skills [65]. Plain, literal instructions are clearer."
+          "text": "On average, autistic people find figures of speech, like metaphors, harder to understand. But the gap is tied to language skills in general [65]. Plain, literal words are clearer."
         },
         {
           "type": "p",
           "label": "Give time to answer.",
-          "text": "Across 44 studies, autistic groups responded more slowly on average on timed tasks [66]. Those were button-press tasks, not conversation, so wait time is a reasonable inference rather than a tested strategy."
+          "text": "In 44 studies, autistic groups were slower on average on timed tasks [66]. Those tasks used button presses, not talking. So wait time is a fair guess from the data, not a tested method."
         },
         {
           "type": "p",
           "label": "Don't require eye contact.",
-          "text": "In first-hand accounts, many autistic people described eye contact as causing anxiety, discomfort or sensory overload, and some said it made listening harder [42]."
+          "text": "In their own words, many autistic people said eye contact made them anxious, uneasy, or overloaded. Some said it made listening harder [42]."
         },
         {
           "type": "p",
           "label": "Under stress, speech can drop.",
-          "text": "During distress, many autistic people become less able to speak [79]. Offer pictures, writing or AAC then."
+          "text": "When upset, many autistic people find it harder to speak [79]. Offer pictures, writing, or AAC then."
         }
       ],
       "sources": [
@@ -243,27 +243,27 @@
       "blocks": [
         {
           "type": "p",
-          "text": "A meltdown is a response to overwhelm, described by autistic people as complete overwhelm and loss of control [79]. Triggers such as noise, social demands, information overload and unexpected change often build up over time [43]."
+          "text": "A meltdown is a response to overwhelm. Autistic people describe it as complete overwhelm and loss of control [79]. Triggers like noise, social demands, too much information, and sudden change often build up over time [43]."
         },
         {
           "type": "p",
           "label": "Before.",
-          "text": "A review of 95 studies recommends easing known stressors ahead of time and found strong evidence for visual supports [85]. Warn about changes to the schedule."
+          "text": "A review of 95 studies says to ease known stressors ahead of time. It found strong evidence for visual supports [85]. Warn about changes to the schedule."
         },
         {
           "type": "p",
           "label": "During.",
-          "text": "Lower noise and light, use fewer words, keep demands low, and help the student get to a quieter place. This advice comes from autistic people's accounts, not from trials [79]."
+          "text": "Lower noise and light, use fewer words, and keep demands low. Help the student get to a quieter place. This advice comes from what autistic people say, not from trials [79]."
         },
         {
           "type": "p",
           "label": "Restraint and seclusion.",
-          "text": "Restraint means holding a student so they can't move. Seclusion means shutting a student alone in a room they can't leave. The US Department of Education says these should be used only when a student's behavior poses imminent danger of serious physical harm. It says there's no evidence they reduce problem behavior, and they can have very serious consequences, including death [96]."
+          "text": "Restraint means holding a student so they can't move. Seclusion means shutting a student alone in a room they can't leave. The US Department of Education says to use these only when a student's behavior puts someone in imminent danger (about to happen) of serious physical harm. It says there's no evidence they reduce problem behavior. They can have very serious results, including death [96]."
         },
         {
           "type": "p",
           "label": "Who it happens to.",
-          "text": "In the 2020-21 school year, students served under IDEA were 14% of US students but 81% of students who were physically restrained and 75% of students who were secluded [135]. Follow your state's rules and your school's policy."
+          "text": "In the 2020-21 school year, students served under IDEA were 14% of US students. But they were 81% of students who were physically restrained, and 75% of students who were secluded [135]. Follow your state's rules and your school's policy."
         }
       ],
       "sources": [
@@ -284,22 +284,22 @@
         {
           "type": "p",
           "label": "Bullying is common.",
-          "text": "A review of 17 studies found that about 44% of autistic youth had been bullied at school. Their risk was higher than that of non-autistic peers, especially for verbal bullying [132]."
+          "text": "A review of 17 studies found that about 44% of autistic youth had been bullied at school. Their risk was higher than for non-autistic peers, most of all for bullying with words [132]."
         },
         {
           "type": "p",
           "label": "Belonging.",
-          "text": "In a review of 33 studies, autistic secondary students often described bullying, trouble making friends, and not feeling they belonged. Some autistic girls hid their differences to fit in or avoid bullying, which the authors link to anxiety and depression [133]."
+          "text": "In a review of 33 studies, autistic middle and high school students often talked about bullying. They talked about trouble making friends and not feeling they belonged. Some autistic girls hid their differences to fit in or avoid bullying. The authors link this to anxiety and depression [133]."
         },
         {
           "type": "p",
           "label": "Social difficulty goes both ways.",
-          "text": "The \"double empathy problem\" is the idea that autistic and non-autistic people can misread each other [12]. In the largest test so far, autistic, non-autistic and mixed groups passed information along equally well [119]."
+          "text": "The \"double empathy problem\" is the idea that autistic and non-autistic people can misread each other [12]. The largest test so far used autistic, non-autistic, and mixed groups. All passed along facts equally well. Groups of only non-autistic people felt the most at ease with each other [119]."
         },
         {
           "type": "p",
           "label": "What may help.",
-          "text": "Peer-based instruction is one of the 28 evidence-based practices [75]. A review of 13 studies found that programs that teach classmates about autism and include contact with autistic peers improved attitudes, though the size of the effect is unclear [144]."
+          "text": "Peer-based teaching is one of the 28 evidence-based methods [75]. A review of 13 studies looked at programs that teach classmates about autism and include time with autistic peers. They improved attitudes, but by how much is unclear [144]."
         }
       ],
       "sources": [
@@ -321,22 +321,22 @@
         {
           "type": "p",
           "label": "Families are part of the team.",
-          "text": "Parents are required members of the IEP team [140]. In a review of 108 studies on including autistic students, the parent-teacher relationship came up as crucial [134]."
+          "text": "Parents must be on the IEP team [140]. In a review of 108 studies on including autistic students, the bond between parents and teachers came up as key [134]."
         },
         {
           "type": "p",
           "label": "Ask the student.",
-          "text": "Only 12 of those 108 studies centered on autistic students' own views [134]. The student should join IEP meetings when appropriate, and must be invited when the team plans for life after high school. If the student doesn't come, the team must still consider their preferences and interests [140]."
+          "text": "Only 12 of those 108 studies focused on what autistic students themselves think [134]. The student should join IEP meetings when it makes sense. The student must be invited when the team plans for life after high school. If the student doesn't come, the team must still think about what they like and want [140]."
         },
         {
           "type": "p",
           "label": "Know your students.",
-          "text": "Students valued teachers who understood their needs, took an interest in them, and kept high expectations [133]. Building in a student's strong interests may help learning [76]."
+          "text": "Students valued teachers who understood their needs, took an interest in them, and kept high hopes for them [133]. Using a student's strong interests may help them learn [76]."
         },
         {
           "type": "p",
           "label": "Training helps.",
-          "text": "Limited autism knowledge among staff was the most common barrier to inclusion, found in 31 studies, and teachers' attitudes improved after autism training [134]."
+          "text": "Staff not knowing much about autism was the most common barrier to inclusion. It came up in 31 studies. Teachers' attitudes got better after autism training [134]."
         }
       ],
       "sources": [

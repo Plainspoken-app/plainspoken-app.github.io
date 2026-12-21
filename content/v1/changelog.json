@@ -1,6 +1,7 @@
 {
   "_readme": "\"What changed\" on the About tab: corrections and updates, newest first. One entry per change: date (YYYY-MM-DD), screen (screen id such as \"1.1\", or a link id such as \"video:v7\"), the screen's title, and one plain sentence saying what changed. Add an entry with every content fix that reaches readers.",
   "entries": [
+    {"date": "2026-12-21", "screen": "5.7", "title": "Treatments to be cautious about", "text": "Replaced a source for the chlorine dioxide (MMS) warning, because the FDA removed its warning page. The item now cites US poison center data and notes that removal."},
     {"date": "2026-12-21", "screen": "1.1", "title": "A different way of experiencing the world", "text": "Rewrote the What autism is section in plainer words (about a 6th-grade reading level). The facts, figures, and sources did not change."},
     {"date": "2026-12-21", "screen": "3.0", "title": "Before you start", "text": "Rewrote the Signs and traits section in plainer words (about a 6th-grade reading level). The facts, figures, and sources did not change."},
     {"date": "2026-12-21", "screen": "5.0", "title": "Communication", "text": "Rewrote the Supports, do's and don'ts section in plainer words (about a 6th-grade reading level). The facts, figures, and sources did not change."},

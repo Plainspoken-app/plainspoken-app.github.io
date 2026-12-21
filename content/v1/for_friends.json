@@ -44,7 +44,7 @@
         {
           "type": "p",
           "label": "Misunderstanding goes both ways.",
-          "text": "The \"double empathy problem\" is the idea that autistic and non-autistic people can misread each other [12]. In the largest test so far, autistic, non-autistic and mixed groups passed information along equally well [119]."
+          "text": "The \"double empathy problem\" is the idea that autistic and non-autistic people can misread each other [12]. In the largest test so far, autistic, non-autistic and mixed groups passed information along equally well, though groups of only non-autistic people reported the most rapport [119]."
         },
         {
           "type": "h",
@@ -94,20 +94,21 @@
         },
         {
           "type": "p",
-          "label": "Words most autistic people dislike.",
+          "label": "Words few autistic people are happy with.",
           "text": "In the same 30-country survey, very few were happy with \"disease\" (2%), \"deficits\" (12%) or \"Aspie\" (18%) [167]."
         },
         {
           "type": "p",
           "label": "Things not to say.",
-          "text": "Avoid calling autism a disease or a superpower. Autism isn't defined by special talents [80], and it isn't something to cure [60]."
+          "text": "Avoid calling autism a disease or a superpower. Autism isn't defined by special talents [80]. There's no cure [171], and many autistic people see autism as part of who they are [60]."
         }
       ],
       "sources": [
         60,
         80,
         167,
-        168
+        168,
+        171
       ],
       "related": [
         "2.7",

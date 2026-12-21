@@ -19,6 +19,21 @@
         {
           "type": "p",
           "text": "If you're in crisis, call or text 988, the Suicide & Crisis Lifeline [62]."
+        },
+        {
+          "type": "contact",
+          "items": [
+            {
+              "kind": "call",
+              "number": "988",
+              "label": "Call 988"
+            },
+            {
+              "kind": "text",
+              "number": "988",
+              "label": "Text 988"
+            }
+          ]
         }
       ],
       "sources": [
@@ -104,7 +119,7 @@
         {
           "type": "p",
           "label": "Accommodation ideas.",
-          "text": "The Job Accommodation Network lists examples for autistic employees. These include noise-canceling headphones, written instructions, checklists, a flexible schedule, changed break times, working from home, and a job coach [162]."
+          "text": "The Job Accommodation Network lists examples for autistic employees. These include noise-cancelling headphones, written instructions, checklists, a flexible schedule, changed break times, working from home, and a job coach [162]."
         },
         {
           "type": "p",
@@ -168,6 +183,21 @@
           "text": "A review of 96 studies looked at mental health in autistic people. It estimated that about 20% have an anxiety disorder and about 11% have depression [25]. Rates of suicidal thoughts and attempts are far higher than in the general population [102]. If you're in crisis, call or text 988 [62]."
         },
         {
+          "type": "contact",
+          "items": [
+            {
+              "kind": "call",
+              "number": "988",
+              "label": "Call 988"
+            },
+            {
+              "kind": "text",
+              "number": "988",
+              "label": "Text 988"
+            }
+          ]
+        },
+        {
           "type": "p",
           "label": "Therapy.",
           "text": "A review of 71 trials looked at autistic adults. Some adapted forms of CBT (a kind of talk therapy) and skills training lowered anxiety or depression. But the certainty of that evidence was low to very low. All the trials had a high risk of bias, which means flaws that could skew results [159]."
@@ -193,7 +223,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "The \"double empathy problem\" is the idea that autistic and non-autistic people can misread each other [12]. The largest test so far compared autistic, non-autistic and mixed groups. They passed information along equally well [119]."
+          "text": "The \"double empathy problem\" is the idea that autistic and non-autistic people can misread each other [12]. The largest test so far compared autistic, non-autistic and mixed groups. They passed information along equally well. Groups of only non-autistic people reported the most rapport (feeling in sync) [119]."
         },
         {
           "type": "p",

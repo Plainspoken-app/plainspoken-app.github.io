@@ -15,8 +15,8 @@
       "id": "2.1",
       "claim": "Vaccines cause autism.",
       "verdict": "Myth",
-      "explanation": "This has been studied more than almost any other question about autism. A study looked at more than 650,000 children in Denmark. Children who got the MMR vaccine were no more likely to be autistic than those who didn't. This was true even for children with autistic brothers or sisters [8]. A large independent review of vaccine studies reached the same conclusion [9]. The AAP (American Academy of Pediatrics) agrees [10].",
-      "disagreement": "In November 2025, the CDC changed its vaccine safety webpage. It now says the claim that vaccines don't cause autism is not evidence-based. This contradicts the research above and the position of the AAP [10], [15]. This app follows the published evidence.",
+      "explanation": "Few questions about autism have been studied more than this one. One study looked at more than 650,000 children in Denmark. Kids who got the MMR vaccine were not more likely to be autistic than kids who didn't. This was true even for kids with autistic brothers or sisters [8]. A large, independent review of vaccine studies found the same thing [9]. So does the AAP. That's the American Academy of Pediatrics. It's a group of US children's doctors [10].",
+      "disagreement": "In November 2025, the CDC changed its vaccine safety webpage. It now says the claim that vaccines don't cause autism is not evidence-based. This goes against the research above and against the AAP's position [10], [15]. This app follows the published evidence.",
       "sources": [8, 9, 10, 15],
       "reviewed": "2026-12"
     },
@@ -24,7 +24,7 @@
       "id": "2.2",
       "claim": "Bad parenting causes autism.",
       "verdict": "Myth",
-      "explanation": "In 1943, psychiatrist Leo Kanner linked autism to cold, distant parenting. This was later called the \"refrigerator mother\" theory. Researchers rejected it. In 1969, Kanner himself said autism was innate, meaning present from birth [59]. Today we know autism is strongly genetic. A study of more than 2 million people in five countries estimated that about 80% of the variation in autism risk comes from inherited genes [11].",
+      "explanation": "In 1943, Leo Kanner, a psychiatrist, linked autism to cold, distant parents. People later called this the \"refrigerator mother\" idea. Researchers threw it out. In 1969, Kanner himself said autism was innate. That means it's there from birth [59]. Today we know genes play a big part in autism. One study looked at more than 2 million people in five countries. It estimated that about 80% of the differences in autism risk come from genes. These are genes passed down in families [11].",
       "disagreement": null,
       "sources": [11, 59]
     },
@@ -32,21 +32,21 @@
       "id": "2.3",
       "claim": "Autistic people don't have empathy.",
       "verdict": "Misleading",
-      "explanation": "On average, autistic groups score lower on some empathy measures. This is most true for questionnaires and tasks about understanding what others think or feel. But not on all of them. On tasks that measure how well someone reads another person's feelings in the moment, autistic groups did no worse [55]. Some researchers argue that misunderstanding goes both ways. This idea is called the \"double empathy problem\" [12]. The evidence is mixed. The largest test so far had 311 people. Autistic, non-autistic and mixed groups passed information along equally well. Groups of only non-autistic people reported the most rapport (feeling in sync). Being told a partner's diagnosis helped [119]. So \"autistic people don't have empathy\" isn't accurate.",
+      "explanation": "On average, autistic groups score lower on some empathy tests. This is most true for surveys and tasks about knowing what others think or feel. But it's not true for all of them. Some tasks test how well someone reads another person's feelings in the moment. On those, autistic groups did no worse [55]. Some researchers say that misunderstanding goes both ways. This idea is called the \"double empathy problem\" [12]. The evidence is mixed. The largest test so far had 311 people. Autistic, non-autistic, and mixed groups all passed information along just as well. Groups of only non-autistic people said they felt the most rapport. Rapport means feeling in sync. It helped to be told a partner's diagnosis [119]. So \"autistic people don't have empathy\" isn't correct.",
       "sources": [12, 55, 119]
     },
     {
       "id": "2.4",
       "claim": "Everyone's a little bit autistic.",
       "verdict": "Myth",
-      "explanation": "Having one trait, like liking routines or disliking loud noises, isn't the same as being autistic. Autism is a set of differences in both social communication and behavior. They are present from early development, and they are big enough to affect daily life [80].",
+      "explanation": "Having one trait isn't the same as being autistic. Liking routines or not liking loud noises are examples of one trait. Autism means differences in two areas. One is social communication: how people talk and connect with others. The other is behavior. These differences start early in life. And they are big enough to affect daily life [80].",
       "sources": [80]
     },
     {
       "id": "2.5",
       "claim": "All autistic people have an intellectual disability.",
       "verdict": "Myth",
-      "explanation": "In CDC data, about 4 in 10 autistic 8-year-olds who had an IQ test scored in the intellectual disability range. About 1 in 4 scored just below average. About 1 in 3 scored average or higher [5]. Speech isn't the same as understanding, either. A study looked at nearly 1,600 autistic children and teens who spoke few or no words. About 1 in 4 understood a lot more language than they could say [56]. Many communicate in other ways, such as AAC (augmentative and alternative communication: any way of communicating besides talking, like pictures, writing, or a speech app) [54].",
+      "explanation": "CDC data looked at autistic 8-year-olds who had an IQ test. About 4 in 10 scored in the intellectual disability range. About 1 in 4 scored just below average. About 1 in 3 scored average or higher [5]. Talking isn't the same as understanding, either. One study looked at nearly 1,600 autistic kids and teens. They spoke few or no words. About 1 in 4 understood a lot more language than they could say [56]. Many use other ways to communicate. One is AAC. The letters stand for augmentative and alternative communication. It means any way to get a message across besides talking, like pictures, writing, or a speech app [54].",
       "sources": [5, 54, 56]
     },
     {
@@ -60,15 +60,15 @@
       "id": "2.7",
       "claim": "Kids grow out of autism.",
       "verdict": "Myth",
-      "explanation": "Autism is a lifelong neurodevelopmental condition with no cure [72], [73]. Some children diagnosed very young no longer meet the criteria later. A review looked at 34 studies of more than 11,000 children diagnosed before age 6. About 9 in 10 still met the criteria a year or more later. The evidence is low certainty, and researchers debate why some children no longer meet the criteria [74]. Some autistic people become harder to recognize because they've learned to hide their traits (masking). Masking can be exhausting [14]. It is linked to anxiety [98] and to autistic burnout [27].",
+      "explanation": "Autism is a lifelong neurodevelopmental condition with no cure [72], [73]. Neurodevelopmental means it has to do with how the brain grows. Some kids diagnosed very young no longer meet the criteria later. The criteria are the rules for a diagnosis. A review looked at 34 studies. Together they had more than 11,000 kids diagnosed before age 6. About 9 in 10 still met the criteria a year or more later. The evidence is low certainty. That means we can't be sure of it yet. Researchers debate why some kids no longer meet the criteria [74]. Some autistic people get harder to spot because they've learned to hide their traits. This is called masking. Masking can wear people out [14]. It is linked to anxiety [98] and to autistic burnout [27].",
       "sources": [14, 27, 72, 73, 74, 98]
     },
     {
       "id": "2.8",
       "claim": "Taking Tylenol (acetaminophen) during pregnancy causes autism.",
       "verdict": "Not supported by the evidence",
-      "explanation": "Some earlier studies found a small link. But a study of about 2.5 million children in Sweden compared brothers and sisters: one exposed before birth and one not. It found no difference in autism risk [17]. That points to shared family factors, such as genetics, rather than the medicine.",
-      "disagreement": "In September 2025, the administration announced that acetaminophen in pregnancy may cause autism. ACOG, the leading US group of obstetricians, said the evidence doesn't show this. ACOG said acetaminophen remains an appropriate option when it's needed [18]. Anyone who is pregnant should ask their own clinician before starting or stopping any medicine.",
+      "explanation": "Some earlier studies found a small link. But a study in Sweden looked at about 2.5 million kids. It compared brothers and sisters. In each pair, one was exposed before birth and one was not. There was no difference in autism risk [17]. That points to things families share, such as genes. It doesn't point to the medicine.",
+      "disagreement": "In September 2025, the administration said that taking acetaminophen while pregnant may cause autism. ACOG, the leading US group of obstetricians (doctors who care for pregnant people), said the evidence doesn't show this. ACOG said the medicine is still an appropriate choice when it's needed [18]. Anyone who is pregnant should ask their own clinician before starting or stopping any medicine.",
       "sources": [17, 18],
       "reviewed": "2026-12"
     },
@@ -76,7 +76,7 @@
       "id": "2.9",
       "claim": "Autistic people are geniuses.",
       "verdict": "Myth",
-      "explanation": "Autism is defined by differences in social communication and by restricted (narrow) or repetitive patterns of behavior. These are present from early development [80]. Special talents and high intelligence aren't part of the criteria. In CDC data, autistic 8-year-olds who had an IQ test scored across the whole range. Scores ran from the intellectual disability range to average or higher [5].",
+      "explanation": "Autism is defined by two kinds of differences. One is in social communication: how people talk and connect with others. The other is in behavior: patterns that are restricted (narrow) or repetitive. Both are there from early in life [80]. Special talents and being very smart aren't part of the rules for a diagnosis. CDC data looked at autistic 8-year-olds who had an IQ test. Their scores covered the whole range. Some were in the intellectual disability range. Others were average or higher [5].",
       "sources": [5, 80]
     }
   ]
